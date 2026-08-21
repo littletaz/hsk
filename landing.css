@@ -1,0 +1,287 @@
+/* Landing page only. The wall page keeps its own style.css -- the two
+   never load together, so selectors here are free to be generic.
+   Palette and type match the wall: cream ground, near-black ink, Quicksand
+   for latin text, Resource Han Rounded for hanzi. */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f1ece0;
+  color: #1c1712;
+  font-family: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Hero ---------- */
+
+#hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px 96px;
+  overflow: hidden;
+}
+
+/* Placeholder layer for the centerpiece animation. Sits behind the content
+   and spans the hero, so a <canvas> can replace it without touching layout. */
+#hero-visual {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#hero-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 720px;
+}
+
+/* ---------- Logo ---------- */
+
+#logo {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-hanzi {
+  font-family: 'Resource Han Rounded', 'Noto Sans SC', sans-serif;
+  font-weight: 900;
+  /* Scales with the viewport but stops growing on wide screens. */
+  font-size: clamp(76px, 18vw, 168px);
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+}
+
+.logo-latin {
+  font-weight: 700;
+  font-size: clamp(13px, 2.4vw, 16px);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #8a7f6b;
+  padding-left: 0.34em; /* optically centre against the tracking */
+}
+
+#tagline {
+  margin: 20px 0 0;
+  font-size: clamp(15px, 2.6vw, 18px);
+  font-weight: 500;
+  color: #6f6553;
+  max-width: 30ch;
+}
+
+/* ---------- Entries ---------- */
+
+#entries {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  text-align: left;
+  background: #fdfbf6;
+  border-radius: 22px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 2px 3px rgba(72, 47, 5, 0.04),
+              0 12px 28px rgba(72, 47, 5, 0.06);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+a.entry:hover,
+a.entry:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 6px rgba(72, 47, 5, 0.05),
+              0 18px 40px rgba(72, 47, 5, 0.10);
+}
+
+a.entry:focus-visible {
+  outline: 3px solid #1c1712;
+  outline-offset: 3px;
+}
+
+a.entry:active {
+  transform: translateY(-1px);
+}
+
+/* The hanzi chip echoes a card from the wall, using that level's colour. */
+.entry-hanzi {
+  flex: 0 0 auto;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  font-family: 'Resource Han Rounded', 'Noto Sans SC', sans-serif;
+  font-weight: 900;
+  font-size: 32px;
+  color: #fdfbf6;
+}
+
+.entry-wall .entry-hanzi { background: #F8B51E; } /* HSK1 gold */
+.entry-game .entry-hanzi { background: #1D7E89; } /* HSK2 teal */
+
+.entry-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.entry-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.entry-desc {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #8a7f6b;
+  line-height: 1.35;
+}
+
+.entry-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: #e5ddc9;
+  color: #8a7f6b;
+}
+
+/* Coming-soon entry: visibly present, clearly not actionable. */
+.is-soon {
+  cursor: default;
+  box-shadow: none;
+  background: rgba(253, 251, 246, 0.5);
+}
+
+.is-soon .entry-hanzi {
+  background: #c9c0ad;
+}
+
+.is-soon .entry-title {
+  color: #8a7f6b;
+}
+
+/* ---------- Scroll cue ---------- */
+
+#scroll-cue {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a7f6b;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+#scroll-cue:hover,
+#scroll-cue:focus-visible {
+  color: #1c1712;
+}
+
+#scroll-cue svg {
+  animation: nudge 2.2s ease-in-out infinite;
+}
+
+@keyframes nudge {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #scroll-cue svg { animation: none; }
+  .entry { transition: none; }
+}
+
+/* ---------- About ---------- */
+
+#about {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 96px 24px;
+  background: #ebe5d6;
+}
+
+.about-inner {
+  width: 100%;
+  max-width: 640px;
+}
+
+#about h2 {
+  margin: 0 0 24px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #8a7f6b;
+}
+
+.about-lede {
+  margin: 0;
+  font-size: clamp(20px, 3.6vw, 27px);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.about-placeholder {
+  margin: 24px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #8a7f6b;
+}
+
+/* ---------- Narrow screens ---------- */
+
+@media (max-width: 620px) {
+  #entries {
+    grid-template-columns: 1fr;
+  }
+
+  #hero {
+    padding-bottom: 112px;
+  }
+}
