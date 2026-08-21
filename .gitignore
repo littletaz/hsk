@@ -1,0 +1,19 @@
+# Claude Code configuration
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if ever used)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Local environment
+.env
+.env.local
