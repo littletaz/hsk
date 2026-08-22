@@ -864,5 +864,17 @@ function drawCardBorder(screenX, screenY, w, h, offsetX, offsetY, rotationDeg, a
   resize();
   render();
 
-  return { setActiveWords, centerCameraOnWordIndex };
+  // Throws away every cached card bitmap so they redraw from scratch. Needed
+  // when something global to text rendering changes underneath us -- notably
+  // the hanzi webfont arriving after the wall has already drawn in a fallback
+  // face (see boot() in app.js). Clears all three caches, since every one of
+  // them bakes hanzi into a bitmap.
+  function invalidateBitmaps() {
+    bitmapCache.clear();
+    openBitmapCache.clear();
+    dimBitmapCache.clear();
+    render();
+  }
+
+  return { setActiveWords, centerCameraOnWordIndex, invalidateBitmaps };
 }

@@ -1,6 +1,15 @@
 async function boot() {
+    // Deliberately NOT waiting on the hanzi font here. It's the unsubsetted
+    // 27MB Resource Han Rounded, and canvas text can't swap the way DOM text
+    // can -- a card is drawn once into a bitmap with whatever face is
+    // available at that moment. Blocking on it left the canvas completely
+    // blank until the font arrived: unnoticeable on localhost, but seconds of
+    // empty screen over a real network, which reads as a broken page.
+    //
+    // Everything below is cheap enough to block on: the mask and border are
+    // required before a card can be drawn at all, and the latin faces are
+    // subsetted woff2 in the low kilobytes.
     await Promise.all([
-    document.fonts.load('900 60px "Resource Han Rounded"'),
     document.fonts.load('600 15px "Quicksand"'),
     document.fonts.load('400 53px "Noto Sans SC"'),
     loadCardMask('assets/card-mask.png'),
@@ -14,6 +23,12 @@ async function boot() {
     setupFilterPanel(ALL_WORDS, wall);
     setupFilterToggle();
     setupSearch(wall);
+
+    // The wall is now live, with hanzi in a system CJK fallback. Once the real
+    // font lands, drop every cached bitmap so the cards redraw in it.
+    document.fonts.load('900 60px "Resource Han Rounded"')
+    .then(() => wall.invalidateBitmaps())
+    .catch(() => {}); // fallback face is a perfectly usable end state
 }
 
 // Updated by setupFilterPanel every time Level/Type changes -- search
