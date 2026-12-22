@@ -100,8 +100,8 @@ async function play() {
     onStart: index => { active.value = index },
     onEnd: index => { heard.add(index) },
   })
-  if (!completed) return
   active.value = -1
+  if (!completed) return
   finished.value = true
 }
 

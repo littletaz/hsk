@@ -2,7 +2,7 @@
   <div class="sound-button">
     <button
       class="sound-button__main"
-      :class="{ 'sound-button__main--playing': playing }"
+      :class="{ 'sound-button__main--playing': playing || needsTap }"
       type="button"
       aria-label="Listen"
       @click="$emit('play', false)"
@@ -12,11 +12,14 @@
         <path d="M34 17q5 7 0 14M39 11q10 13 0 26" />
       </svg>
     </button>
-    <button class="sound-button__slow" type="button" @click="$emit('play', true)">Slow</button>
+    <span v-if="needsTap" role="status">Tap to listen</span>
+    <button v-else class="sound-button__slow" type="button" @click="$emit('play', true)">Slow</button>
   </div>
 </template>
 
 <script setup>
+import { needsTap } from '../audio/speech.js'
+
 defineProps({ playing: { type: Boolean, default: false } })
 defineEmits(['play'])
 </script>

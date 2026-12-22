@@ -25,7 +25,11 @@
 
     <dialog ref="dialog" class="phrases-view__dialog" aria-label="Phrase" @close="close">
       <div v-if="shown" class="phrases-view__shown">
-        <p class="phrases-view__hanzi" lang="zh-Hant">{{ shown.trad }}</p>
+        <p
+          class="phrases-view__hanzi"
+          :class="{ 'phrases-view__hanzi--long': shown.trad.length > LONG_PHRASE }"
+          lang="zh-Hant"
+        >{{ shown.trad }}</p>
         <p class="phrases-view__pinyin">{{ shown.pinyin }}</p>
         <p>{{ shown.en }}</p>
         <p v-if="shown.note" class="phrases-view__note">{{ shown.note }}</p>
@@ -43,6 +47,9 @@ import PhraseList from '../components/PhraseList.vue'
 import SoundButton from '../components/SoundButton.vue'
 import { phraseGroups, searchPhrases } from '../content/phrasebook.js'
 import { useSpeech } from '../exercises/useSpeech.js'
+
+// From this number of characters, the largest size no longer fits a small phone.
+const LONG_PHRASE = 8
 
 const { playing, say } = useSpeech()
 const query = ref('')
@@ -148,6 +155,10 @@ function close() {
     // Breaks at the punctuation, and inside a word only when the line is too long.
     word-break: keep-all;
     overflow-wrap: anywhere;
+
+    &--long {
+      font-size: clamp(32px, 10.5vw, 48px);
+    }
   }
 
   &__pinyin {
