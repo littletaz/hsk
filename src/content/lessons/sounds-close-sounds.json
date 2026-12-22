@@ -1,0 +1,124 @@
+{
+	"id": "sounds-close-sounds",
+	"situation": "First sounds",
+	"title": "Sounds that look alike",
+	"goal": "Hear the difference between close sounds.",
+	"newWords": [],
+	"recallWords": [],
+	"dialogue": [],
+	"steps": [
+		{
+			"type": "sounds",
+			"title": "Smile or curl?",
+			"text": "q, x: smile, tongue low. ch, sh: curl the tongue back a little.",
+			"items": [
+				{
+					"trad": "七",
+					"pinyin": "qī",
+					"label": "seven"
+				},
+				{
+					"trad": "吃",
+					"pinyin": "chī",
+					"label": "to eat"
+				},
+				{
+					"trad": "四",
+					"pinyin": "sì",
+					"label": "four"
+				},
+				{
+					"trad": "十",
+					"pinyin": "shí",
+					"label": "ten"
+				}
+			]
+		},
+		{
+			"type": "tell",
+			"title": "Seven or eat? Four or ten?",
+			"items": [
+				{
+					"trad": "七",
+					"pinyin": "qī",
+					"label": "seven"
+				},
+				{
+					"trad": "吃",
+					"pinyin": "chī",
+					"label": "to eat"
+				},
+				{
+					"trad": "四",
+					"pinyin": "sì",
+					"label": "four"
+				},
+				{
+					"trad": "十",
+					"pinyin": "shí",
+					"label": "ten"
+				}
+			]
+		},
+		{
+			"type": "sounds",
+			"title": "Close pairs",
+			"text": "The u after q is \"ee\" said with round lips.",
+			"items": [
+				{
+					"trad": "去",
+					"pinyin": "qù",
+					"label": "to go"
+				},
+				{
+					"trad": "住",
+					"pinyin": "zhù",
+					"label": "to live"
+				},
+				{
+					"trad": "小",
+					"pinyin": "xiǎo",
+					"label": "small"
+				},
+				{
+					"trad": "少",
+					"pinyin": "shǎo",
+					"label": "few"
+				}
+			]
+		},
+		{
+			"type": "tell",
+			"title": "Go or live? Small or few?",
+			"items": [
+				{
+					"trad": "去",
+					"pinyin": "qù",
+					"label": "to go"
+				},
+				{
+					"trad": "住",
+					"pinyin": "zhù",
+					"label": "to live"
+				},
+				{
+					"trad": "小",
+					"pinyin": "xiǎo",
+					"label": "small"
+				},
+				{
+					"trad": "少",
+					"pinyin": "shǎo",
+					"label": "few"
+				}
+			]
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

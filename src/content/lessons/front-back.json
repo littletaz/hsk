@@ -1,0 +1,89 @@
+{
+	"id": "front-back",
+	"situation": "Getting around",
+	"title": "In front or behind",
+	"goal": "Follow simple directions.",
+	"setting": "You can't find your bus stop.",
+	"partner": "A passer-by",
+	"newWords": [
+		"qian2mian4-前面",
+		"hou4mian4-後面",
+		"zhe4bian1-這邊",
+		"na4bian1-那邊"
+	],
+	"recallWords": [
+		"qing3wen4-請問",
+		"zai4-在",
+		"ma-嗎",
+		"bu4-不"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "front-back-1"
+		},
+		{
+			"who": "them",
+			"phrase": "front-back-2"
+		},
+		{
+			"who": "me",
+			"phrase": "front-back-3"
+		},
+		{
+			"who": "them",
+			"phrase": "front-back-4"
+		},
+		{
+			"who": "me",
+			"phrase": "front-back-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "qian2mian4-前面",
+				"text": "Listen for qiánmiàn (in front). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "front-back-1",
+			"replies": [
+				{
+					"phrase": "front-back-2",
+					"outcome": "It's on the other side"
+				},
+				{
+					"phrase": "front-back-reply-2",
+					"outcome": "It's straight ahead"
+				},
+				{
+					"phrase": "front-back-reply-3",
+					"outcome": "It's behind you"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"id": "children",
+	"situation": "Family",
+	"title": "Children",
+	"goal": "Talk about someone's children.",
+	"setting": "You meet a family in a park.",
+	"partner": "The parent",
+	"newWords": [
+		"hai2zi-孩子",
+		"er2zi-兒子",
+		"nv3er2-女兒",
+		"xiao3peng2you3-小朋友"
+	],
+	"recallWords": [
+		"zhe4-這",
+		"shi4-是",
+		"ni3-你",
+		"de-的"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "children-1"
+		},
+		{
+			"who": "them",
+			"phrase": "children-2"
+		},
+		{
+			"who": "me",
+			"phrase": "children-3"
+		},
+		{
+			"who": "them",
+			"phrase": "children-4"
+		},
+		{
+			"who": "me",
+			"phrase": "children-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xiao3peng2you3-小朋友",
+				"text": "Listen for xiǎopéngyǒu (kid). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "children-1",
+			"replies": [
+				{
+					"phrase": "children-2",
+					"outcome": "It's their son"
+				},
+				{
+					"phrase": "children-reply-2",
+					"outcome": "It's their daughter"
+				},
+				{
+					"phrase": "children-reply-3",
+					"outcome": "It's their sister's child"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

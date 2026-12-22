@@ -1,0 +1,89 @@
+{
+	"id": "see-a-doctor",
+	"situation": "Daily life",
+	"title": "See a doctor",
+	"goal": "Explain a simple problem to a doctor.",
+	"setting": "You're at a clinic.",
+	"partner": "The doctor",
+	"newWords": [
+		"yi1sheng1-醫生",
+		"kan4bing4-看病",
+		"tou2-頭",
+		"tong4-痛"
+	],
+	"recallWords": [
+		"wo3-我",
+		"ji3-幾",
+		"tian1-天",
+		"le-了"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "see-a-doctor-1"
+		},
+		{
+			"who": "them",
+			"phrase": "see-a-doctor-2"
+		},
+		{
+			"who": "me",
+			"phrase": "see-a-doctor-3"
+		},
+		{
+			"who": "them",
+			"phrase": "see-a-doctor-4"
+		},
+		{
+			"who": "me",
+			"phrase": "see-a-doctor-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "yi1sheng1-醫生",
+				"text": "Listen for yīshēng (doctor). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "see-a-doctor-1",
+			"replies": [
+				{
+					"phrase": "see-a-doctor-2",
+					"outcome": "They ask for how long"
+				},
+				{
+					"phrase": "see-a-doctor-reply-2",
+					"outcome": "They ask if it hurts here"
+				},
+				{
+					"phrase": "see-a-doctor-reply-3",
+					"outcome": "They ask about medicine"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,90 @@
+{
+	"id": "so-tired",
+	"situation": "How are you?",
+	"title": "I want to sleep",
+	"goal": "Say that you are tired.",
+	"setting": "It's late at a friend's home.",
+	"partner": "A friend",
+	"newWords": [
+		"lei4-累",
+		"shui4jiao4-睡覺",
+		"shui4-睡",
+		"hui2-回",
+		"ba-吧"
+	],
+	"recallWords": [
+		"ni3-你",
+		"le-了",
+		"ma-嗎",
+		"dui4-對"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "so-tired-1"
+		},
+		{
+			"who": "me",
+			"phrase": "so-tired-2"
+		},
+		{
+			"who": "them",
+			"phrase": "so-tired-3"
+		},
+		{
+			"who": "me",
+			"phrase": "so-tired-4"
+		},
+		{
+			"who": "them",
+			"phrase": "so-tired-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shui4jiao4-睡覺",
+				"text": "Listen for shuìjiào (to sleep). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "so-tired-2",
+			"replies": [
+				{
+					"phrase": "so-tired-3",
+					"outcome": "They tell you to go home"
+				},
+				{
+					"phrase": "so-tired-reply-2",
+					"outcome": "You can stay"
+				},
+				{
+					"phrase": "so-tired-reply-3",
+					"outcome": "They're not tired"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

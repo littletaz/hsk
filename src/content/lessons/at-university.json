@@ -1,0 +1,89 @@
+{
+	"id": "at-university",
+	"situation": "Family",
+	"title": "At university",
+	"goal": "Talk about studies.",
+	"setting": "You talk with a young person on the train.",
+	"partner": "A student",
+	"newWords": [
+		"da4xue2-大學",
+		"da4xue2sheng1-大學生",
+		"xue2sheng1-學生",
+		"du2shu1-讀書"
+	],
+	"recallWords": [
+		"ni3-你",
+		"shi4-是",
+		"ma-嗎",
+		"dui4-對"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "yes-no-3"
+		},
+		{
+			"who": "them",
+			"phrase": "at-university-2"
+		},
+		{
+			"who": "me",
+			"phrase": "at-university-3"
+		},
+		{
+			"who": "them",
+			"phrase": "at-university-4"
+		},
+		{
+			"who": "me",
+			"phrase": "at-university-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "da4xue2sheng1-大學生",
+				"text": "Listen for dàxuéshēng (university student). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "yes-no-3",
+			"replies": [
+				{
+					"phrase": "at-university-2",
+					"outcome": "They're at university"
+				},
+				{
+					"phrase": "at-university-reply-2",
+					"outcome": "They have a job"
+				},
+				{
+					"phrase": "at-university-reply-3",
+					"outcome": "They're in secondary school"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

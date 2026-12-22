@@ -1,0 +1,89 @@
+{
+	"id": "watch-a-movie",
+	"situation": "What I like",
+	"title": "Watch a movie",
+	"goal": "Say what you think of a movie.",
+	"setting": "You talk about movies with a friend.",
+	"partner": "A friend",
+	"newWords": [
+		"dian4ying3-電影",
+		"hao3kan4-好看",
+		"fei1chang2-非常",
+		"dian4ying3yuan4-電影院"
+	],
+	"recallWords": [
+		"ni3-你",
+		"xi3huan1-喜歡",
+		"kan4-看",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "watch-a-movie-1"
+		},
+		{
+			"who": "me",
+			"phrase": "watch-a-movie-2"
+		},
+		{
+			"who": "them",
+			"phrase": "watch-a-movie-3"
+		},
+		{
+			"who": "me",
+			"phrase": "watch-a-movie-4"
+		},
+		{
+			"who": "them",
+			"phrase": "watch-a-movie-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "dian4ying3-電影",
+				"text": "Listen for diànyǐng (movie). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "watch-a-movie-2",
+			"replies": [
+				{
+					"phrase": "watch-a-movie-3",
+					"outcome": "They ask if a movie is good"
+				},
+				{
+					"phrase": "watch-a-movie-reply-2",
+					"outcome": "They invite you to the cinema"
+				},
+				{
+					"phrase": "watch-a-movie-reply-3",
+					"outcome": "They don't like movies"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

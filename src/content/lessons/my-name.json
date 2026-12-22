@@ -1,0 +1,89 @@
+{
+	"id": "my-name",
+	"situation": "Introducing myself",
+	"title": "My name is",
+	"goal": "Say your name and ask for theirs.",
+	"setting": "You meet someone at a friend's party.",
+	"partner": "A guest",
+	"newWords": [
+		"jiao4-叫",
+		"ming2zi4-名字",
+		"ren4shi4-認識",
+		"gao1xing4-高興"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"ni3-你",
+		"shen2me-什麼",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "my-name-1"
+		},
+		{
+			"who": "me",
+			"phrase": "my-name-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-name-3"
+		},
+		{
+			"who": "me",
+			"phrase": "my-name-4"
+		},
+		{
+			"who": "them",
+			"phrase": "yes-no-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ming2zi4-名字",
+				"text": "Listen for míngzì (name). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "my-name-2",
+			"replies": [
+				{
+					"phrase": "my-name-3",
+					"outcome": "They tell you their name"
+				},
+				{
+					"phrase": "my-name-reply-2",
+					"outcome": "They like your name"
+				},
+				{
+					"phrase": "my-name-reply-3",
+					"outcome": "They didn't catch your name"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"id": "phone-call",
+	"situation": "My work",
+	"title": "Make a phone call",
+	"goal": "Answer the phone and say who you want.",
+	"setting": "You call an office.",
+	"partner": "The office",
+	"newWords": [
+		"wei2-喂",
+		"dian4hua4-電話",
+		"da3dian4hua4-打電話",
+		"gei3-給"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"xian1sheng1-先生",
+		"zai4-在",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "phone-call-1"
+		},
+		{
+			"who": "me",
+			"phrase": "phone-call-2"
+		},
+		{
+			"who": "them",
+			"phrase": "phone-call-3"
+		},
+		{
+			"who": "me",
+			"phrase": "phone-call-4"
+		},
+		{
+			"who": "them",
+			"phrase": "phone-call-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "dian4hua4-電話",
+				"text": "Listen for diànhuà (telephone). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "phone-call-2",
+			"replies": [
+				{
+					"phrase": "phone-call-3",
+					"outcome": "He's on another call"
+				},
+				{
+					"phrase": "phone-call-reply-2",
+					"outcome": "He's not there today"
+				},
+				{
+					"phrase": "be-formal-3",
+					"outcome": "They ask who you are"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

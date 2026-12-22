@@ -1,0 +1,3926 @@
+[
+	{
+		"id": "yao4-要",
+		"trad": "要",
+		"simp": "要",
+		"pinyin": "yào",
+		"hsk": 1,
+		"senses": [
+			"to want"
+		],
+		"picture": "want",
+		"phrase": "order-bubble-tea"
+	},
+	{
+		"id": "cha2-茶",
+		"trad": "茶",
+		"simp": "茶",
+		"pinyin": "chá",
+		"hsk": 1,
+		"senses": [
+			"tea"
+		],
+		"picture": "tea",
+		"phrase": "order-bubble-tea"
+	},
+	{
+		"id": "ban4-半",
+		"trad": "半",
+		"simp": "半",
+		"pinyin": "bàn",
+		"hsk": 1,
+		"senses": [
+			"half"
+		],
+		"picture": "half",
+		"phrase": "half-sugar"
+	},
+	{
+		"id": "shao3-少",
+		"trad": "少",
+		"simp": "少",
+		"pinyin": "shǎo",
+		"hsk": 1,
+		"senses": [
+			"few",
+			"little",
+			"less"
+		],
+		"picture": "few",
+		"phrase": "less-ice"
+	},
+	{
+		"id": "wo3-我",
+		"trad": "我",
+		"simp": "我",
+		"pinyin": "wǒ",
+		"hsk": 1,
+		"senses": [
+			"I",
+			"me"
+		],
+		"emoji": "🙋",
+		"phrase": "yes-no-4"
+	},
+	{
+		"id": "yi1-一",
+		"trad": "一",
+		"simp": "一",
+		"pinyin": "yī",
+		"hsk": 1,
+		"senses": [
+			"one"
+		],
+		"emoji": "1️⃣",
+		"phrase": "numbers-1-5-4"
+	},
+	{
+		"id": "da4-大",
+		"trad": "大",
+		"simp": "大",
+		"pinyin": "dà",
+		"hsk": 1,
+		"senses": [
+			"big"
+		],
+		"emoji": "🐘",
+		"phrase": "buy-clothes-3"
+	},
+	{
+		"id": "hao3-好",
+		"trad": "好",
+		"simp": "好",
+		"pinyin": "hǎo",
+		"hsk": 1,
+		"senses": [
+			"good",
+			"ok"
+		],
+		"emoji": "👍",
+		"phrase": "say-hello-3"
+	},
+	{
+		"id": "ma-嗎",
+		"trad": "嗎",
+		"simp": "吗",
+		"pinyin": "ma",
+		"hsk": 1,
+		"senses": [
+			"question marker"
+		],
+		"emoji": "❓",
+		"phrase": "yes-no-1"
+	},
+	{
+		"id": "mei2you3-沒有",
+		"trad": "沒有",
+		"simp": "没有",
+		"pinyin": "méiyǒu",
+		"hsk": 1,
+		"senses": [
+			"to not have"
+		],
+		"emoji": "🈳",
+		"phrase": "this-one-2"
+	},
+	{
+		"id": "xie4xie-謝謝",
+		"trad": "謝謝",
+		"simp": "谢谢",
+		"pinyin": "xièxie",
+		"hsk": 1,
+		"senses": [
+			"thank you"
+		],
+		"emoji": "🙏",
+		"phrase": "ok-thanks"
+	},
+	{
+		"id": "ni3hao3-你好",
+		"trad": "你好",
+		"simp": "你好",
+		"pinyin": "nǐ hǎo",
+		"hsk": 1,
+		"senses": [
+			"hello"
+		],
+		"emoji": "👋",
+		"phrase": "say-hello-1"
+	},
+	{
+		"id": "zai4jian4-再見",
+		"trad": "再見",
+		"simp": "再见",
+		"pinyin": "zàijiàn",
+		"hsk": 1,
+		"senses": [
+			"goodbye"
+		],
+		"emoji": "🚪",
+		"phrase": "say-hello-5"
+	},
+	{
+		"id": "dui4bu4qi3-對不起",
+		"trad": "對不起",
+		"simp": "对不起",
+		"pinyin": "duìbùqǐ",
+		"hsk": 1,
+		"senses": [
+			"sorry"
+		],
+		"emoji": "🙇",
+		"phrase": "be-polite-1"
+	},
+	{
+		"id": "mei2guan1xi-沒關係",
+		"trad": "沒關係",
+		"simp": "没关系",
+		"pinyin": "méi guānxi",
+		"hsk": 1,
+		"senses": [
+			"it's okay",
+			"never mind"
+		],
+		"emoji": "😌",
+		"phrase": "be-polite-2"
+	},
+	{
+		"id": "qing3-請",
+		"trad": "請",
+		"simp": "请",
+		"pinyin": "qǐng",
+		"hsk": 1,
+		"senses": [
+			"please"
+		],
+		"emoji": "🤲",
+		"phrase": "be-polite-3"
+	},
+	{
+		"id": "bu2ke4qi4-不客氣",
+		"trad": "不客氣",
+		"simp": "不客气",
+		"pinyin": "bú kèqì",
+		"hsk": 1,
+		"senses": [
+			"you're welcome"
+		],
+		"emoji": "😊",
+		"phrase": "be-polite-5"
+	},
+	{
+		"id": "ni3-你",
+		"trad": "你",
+		"simp": "你",
+		"pinyin": "nǐ",
+		"hsk": 1,
+		"senses": [
+			"you"
+		],
+		"emoji": "🫵",
+		"phrase": "yes-no-1"
+	},
+	{
+		"id": "shi4-是",
+		"trad": "是",
+		"simp": "是",
+		"pinyin": "shì",
+		"hsk": 1,
+		"senses": [
+			"to be",
+			"yes"
+		],
+		"emoji": "✅",
+		"phrase": "yes-no-1"
+	},
+	{
+		"id": "bu4-不",
+		"trad": "不",
+		"simp": "不",
+		"pinyin": "bù",
+		"hsk": 1,
+		"senses": [
+			"not",
+			"no"
+		],
+		"emoji": "❌",
+		"phrase": "yes-no-2"
+	},
+	{
+		"id": "zhe4-這",
+		"trad": "這",
+		"simp": "这",
+		"pinyin": "zhè",
+		"hsk": 1,
+		"senses": [
+			"this"
+		],
+		"emoji": "👇",
+		"phrase": "this-that-1"
+	},
+	{
+		"id": "na4-那",
+		"trad": "那",
+		"simp": "那",
+		"pinyin": "nà",
+		"hsk": 1,
+		"senses": [
+			"that"
+		],
+		"emoji": "👉",
+		"phrase": "this-that-3"
+	},
+	{
+		"id": "shen2me-什麼",
+		"trad": "什麼",
+		"simp": "什么",
+		"pinyin": "shénme",
+		"hsk": 1,
+		"senses": [
+			"what"
+		],
+		"emoji": "🤔",
+		"phrase": "this-that-1"
+	},
+	{
+		"id": "dui4-對",
+		"trad": "對",
+		"simp": "对",
+		"pinyin": "duì",
+		"hsk": 1,
+		"senses": [
+			"correct",
+			"right"
+		],
+		"emoji": "✅",
+		"phrase": "this-that-4"
+	},
+	{
+		"id": "you3-有",
+		"trad": "有",
+		"simp": "有",
+		"pinyin": "yǒu",
+		"hsk": 1,
+		"senses": [
+			"to have",
+			"there is"
+		],
+		"emoji": "📦",
+		"phrase": "this-one-1"
+	},
+	{
+		"id": "zhe4ge-這個",
+		"trad": "這個",
+		"simp": "这个",
+		"pinyin": "zhège",
+		"hsk": 1,
+		"senses": [
+			"this one"
+		],
+		"emoji": "👇",
+		"phrase": "this-one-1"
+	},
+	{
+		"id": "na4ge-那個",
+		"trad": "那個",
+		"simp": "那个",
+		"pinyin": "nàge",
+		"hsk": 1,
+		"senses": [
+			"that one"
+		],
+		"emoji": "👉",
+		"phrase": "this-one-3"
+	},
+	{
+		"id": "er4-二",
+		"trad": "二",
+		"simp": "二",
+		"pinyin": "èr",
+		"hsk": 1,
+		"senses": [
+			"two"
+		],
+		"emoji": "2️⃣",
+		"phrase": "numbers-1-5-example-2"
+	},
+	{
+		"id": "san1-三",
+		"trad": "三",
+		"simp": "三",
+		"pinyin": "sān",
+		"hsk": 1,
+		"senses": [
+			"three"
+		],
+		"emoji": "3️⃣",
+		"phrase": "numbers-1-5-1"
+	},
+	{
+		"id": "si4-四",
+		"trad": "四",
+		"simp": "四",
+		"pinyin": "sì",
+		"hsk": 1,
+		"senses": [
+			"four"
+		],
+		"emoji": "4️⃣",
+		"phrase": "numbers-1-5-2"
+	},
+	{
+		"id": "wu3-五",
+		"trad": "五",
+		"simp": "五",
+		"pinyin": "wǔ",
+		"hsk": 1,
+		"senses": [
+			"five"
+		],
+		"emoji": "5️⃣",
+		"phrase": "numbers-1-5-example-5"
+	},
+	{
+		"id": "liu4-六",
+		"trad": "六",
+		"simp": "六",
+		"pinyin": "liù",
+		"hsk": 1,
+		"senses": [
+			"six"
+		],
+		"emoji": "6️⃣",
+		"phrase": "numbers-6-10-2"
+	},
+	{
+		"id": "qi1-七",
+		"trad": "七",
+		"simp": "七",
+		"pinyin": "qī",
+		"hsk": 1,
+		"senses": [
+			"seven"
+		],
+		"emoji": "7️⃣",
+		"phrase": "numbers-6-10-example-2"
+	},
+	{
+		"id": "ba1-八",
+		"trad": "八",
+		"simp": "八",
+		"pinyin": "bā",
+		"hsk": 1,
+		"senses": [
+			"eight"
+		],
+		"emoji": "8️⃣",
+		"phrase": "numbers-6-10-1"
+	},
+	{
+		"id": "jiu3-九",
+		"trad": "九",
+		"simp": "九",
+		"pinyin": "jiǔ",
+		"hsk": 1,
+		"senses": [
+			"nine"
+		],
+		"emoji": "9️⃣",
+		"phrase": "numbers-6-10-example-4"
+	},
+	{
+		"id": "shi2-十",
+		"trad": "十",
+		"simp": "十",
+		"pinyin": "shí",
+		"hsk": 1,
+		"senses": [
+			"ten"
+		],
+		"emoji": "🔟",
+		"phrase": "numbers-6-10-5"
+	},
+	{
+		"id": "duo1shao3-多少",
+		"trad": "多少",
+		"simp": "多少",
+		"pinyin": "duōshǎo",
+		"hsk": 1,
+		"senses": [
+			"how many",
+			"how much"
+		],
+		"emoji": "🔢",
+		"phrase": "how-much-1"
+	},
+	{
+		"id": "qian2-錢",
+		"trad": "錢",
+		"simp": "钱",
+		"pinyin": "qián",
+		"hsk": 1,
+		"senses": [
+			"money"
+		],
+		"emoji": "💰",
+		"phrase": "how-much-1"
+	},
+	{
+		"id": "kuai4-塊",
+		"trad": "塊",
+		"simp": "块",
+		"pinyin": "kuài",
+		"hsk": 1,
+		"senses": [
+			"dollar",
+			"piece"
+		],
+		"emoji": "🪙",
+		"phrase": "how-much-2"
+	},
+	{
+		"id": "bai3-百",
+		"trad": "百",
+		"simp": "百",
+		"pinyin": "bǎi",
+		"hsk": 1,
+		"senses": [
+			"hundred"
+		],
+		"emoji": "💯",
+		"phrase": "how-much-2"
+	},
+	{
+		"id": "bu2yao4-不要",
+		"trad": "不要",
+		"simp": "不要",
+		"pinyin": "búyào",
+		"hsk": 1,
+		"senses": [
+			"don't want",
+			"don't"
+		],
+		"emoji": "🙅",
+		"phrase": "not-want-2"
+	},
+	{
+		"id": "ke3yi3-可以",
+		"trad": "可以",
+		"simp": "可以",
+		"pinyin": "kěyǐ",
+		"hsk": 1,
+		"senses": [
+			"can",
+			"may",
+			"okay"
+		],
+		"emoji": "🆗",
+		"phrase": "not-want-4"
+	},
+	{
+		"id": "yi2xia4-一下",
+		"trad": "一下",
+		"simp": "一下",
+		"pinyin": "yíxià",
+		"hsk": 1,
+		"senses": [
+			"briefly",
+			"for a moment"
+		],
+		"emoji": "⏱️",
+		"phrase": "not-want-4"
+	},
+	{
+		"id": "hai2-還",
+		"trad": "還",
+		"simp": "还",
+		"pinyin": "hái",
+		"hsk": 1,
+		"senses": [
+			"still",
+			"also"
+		],
+		"emoji": "➕",
+		"phrase": "not-want-3"
+	},
+	{
+		"id": "hui4-會",
+		"trad": "會",
+		"simp": "会",
+		"pinyin": "huì",
+		"hsk": 1,
+		"senses": [
+			"can",
+			"know how to"
+		],
+		"emoji": "💪",
+		"phrase": "speak-chinese-1"
+	},
+	{
+		"id": "shuo1-說",
+		"trad": "說",
+		"simp": "说",
+		"pinyin": "shuō",
+		"hsk": 1,
+		"senses": [
+			"to speak",
+			"to say"
+		],
+		"emoji": "🗣️",
+		"phrase": "speak-chinese-1"
+	},
+	{
+		"id": "zhong1wen2-中文",
+		"trad": "中文",
+		"simp": "中文",
+		"pinyin": "Zhōngwén",
+		"hsk": 1,
+		"senses": [
+			"Chinese language"
+		],
+		"emoji": "🈶",
+		"phrase": "speak-chinese-1"
+	},
+	{
+		"id": "yi4dian3-一點",
+		"trad": "一點",
+		"simp": "一点",
+		"pinyin": "yìdiǎn",
+		"senses": [
+			"a little"
+		],
+		"emoji": "🤏",
+		"phrase": "speak-chinese-2"
+	},
+	{
+		"id": "zai4-再",
+		"trad": "再",
+		"simp": "再",
+		"pinyin": "zài",
+		"hsk": 1,
+		"senses": [
+			"again"
+		],
+		"emoji": "🔁",
+		"phrase": "speak-chinese-4"
+	},
+	{
+		"id": "chi1-吃",
+		"trad": "吃",
+		"simp": "吃",
+		"pinyin": "chī",
+		"hsk": 1,
+		"senses": [
+			"to eat"
+		],
+		"emoji": "😋",
+		"phrase": "order-noodles-1"
+	},
+	{
+		"id": "he1-喝",
+		"trad": "喝",
+		"simp": "喝",
+		"pinyin": "hē",
+		"hsk": 1,
+		"senses": [
+			"to drink"
+		],
+		"emoji": "🥤",
+		"phrase": "order-noodles-3"
+	},
+	{
+		"id": "mian4-麵",
+		"trad": "麵",
+		"simp": "面",
+		"pinyin": "miàn",
+		"senses": [
+			"noodles"
+		],
+		"emoji": "🍜",
+		"phrase": "order-noodles-2"
+	},
+	{
+		"id": "shui3-水",
+		"trad": "水",
+		"simp": "水",
+		"pinyin": "shuǐ",
+		"hsk": 1,
+		"senses": [
+			"water"
+		],
+		"emoji": "💧",
+		"phrase": "order-noodles-4"
+	},
+	{
+		"id": "ji3-幾",
+		"trad": "幾",
+		"simp": "几",
+		"pinyin": "jǐ",
+		"hsk": 1,
+		"senses": [
+			"how many"
+		],
+		"emoji": "🔢",
+		"phrase": "how-many-2"
+	},
+	{
+		"id": "ge-個",
+		"trad": "個",
+		"simp": "个",
+		"pinyin": "ge",
+		"hsk": 1,
+		"senses": [
+			"counting word for most things"
+		],
+		"emoji": "🧮",
+		"phrase": "how-many-2"
+	},
+	{
+		"id": "liang3-兩",
+		"trad": "兩",
+		"simp": "两",
+		"pinyin": "liǎng",
+		"hsk": 1,
+		"senses": [
+			"two (of something)"
+		],
+		"emoji": "✌️",
+		"phrase": "how-many-3"
+	},
+	{
+		"id": "bao1zi-包子",
+		"trad": "包子",
+		"simp": "包子",
+		"pinyin": "bāozi",
+		"hsk": 1,
+		"senses": [
+			"steamed bun"
+		],
+		"emoji": "🥟",
+		"phrase": "how-many-1"
+	},
+	{
+		"id": "zao3can1-早餐",
+		"trad": "早餐",
+		"simp": "早餐",
+		"pinyin": "zǎocān",
+		"senses": [
+			"breakfast"
+		],
+		"emoji": "🍳",
+		"phrase": "breakfast-example-1"
+	},
+	{
+		"id": "dan4-蛋",
+		"trad": "蛋",
+		"simp": "蛋",
+		"pinyin": "dàn",
+		"senses": [
+			"egg"
+		],
+		"emoji": "🥚",
+		"phrase": "breakfast-2"
+	},
+	{
+		"id": "niu2nai3-牛奶",
+		"trad": "牛奶",
+		"simp": "牛奶",
+		"pinyin": "niúnǎi",
+		"hsk": 1,
+		"senses": [
+			"milk"
+		],
+		"emoji": "🥛",
+		"phrase": "breakfast-4"
+	},
+	{
+		"id": "leng3-冷",
+		"trad": "冷",
+		"simp": "冷",
+		"pinyin": "lěng",
+		"hsk": 1,
+		"senses": [
+			"cold"
+		],
+		"emoji": "🧊",
+		"phrase": "breakfast-example-4"
+	},
+	{
+		"id": "re4-熱",
+		"trad": "熱",
+		"simp": "热",
+		"pinyin": "rè",
+		"hsk": 1,
+		"senses": [
+			"hot"
+		],
+		"emoji": "🔥",
+		"phrase": "breakfast-4"
+	},
+	{
+		"id": "jiao3zi-餃子",
+		"trad": "餃子",
+		"simp": "饺子",
+		"pinyin": "jiǎozi",
+		"hsk": 1,
+		"senses": [
+			"dumplings"
+		],
+		"emoji": "🥟",
+		"phrase": "dumplings-1"
+	},
+	{
+		"id": "fan4-飯",
+		"trad": "飯",
+		"simp": "饭",
+		"pinyin": "fàn",
+		"hsk": 1,
+		"senses": [
+			"rice",
+			"meal"
+		],
+		"emoji": "🍚",
+		"phrase": "dumplings-2"
+	},
+	{
+		"id": "he2-和",
+		"trad": "和",
+		"simp": "和",
+		"pinyin": "hé",
+		"hsk": 1,
+		"senses": [
+			"and",
+			"with"
+		],
+		"emoji": "➕",
+		"phrase": "dumplings-2"
+	},
+	{
+		"id": "cai4-菜",
+		"trad": "菜",
+		"simp": "菜",
+		"pinyin": "cài",
+		"hsk": 1,
+		"senses": [
+			"dish",
+			"vegetable"
+		],
+		"emoji": "🥬",
+		"phrase": "dumplings-3"
+	},
+	{
+		"id": "de-的",
+		"trad": "的",
+		"simp": "的",
+		"pinyin": "de",
+		"hsk": 1,
+		"senses": [
+			"links a word to a noun",
+			"'s"
+		],
+		"emoji": "🔗",
+		"phrase": "no-onions-example-1"
+	},
+	{
+		"id": "duo1-多",
+		"trad": "多",
+		"simp": "多",
+		"pinyin": "duō",
+		"hsk": 1,
+		"senses": [
+			"many",
+			"more"
+		],
+		"emoji": "📈",
+		"phrase": "no-onions-example-2"
+	},
+	{
+		"id": "yang2cong1-洋蔥",
+		"trad": "洋蔥",
+		"simp": "洋葱",
+		"pinyin": "yángcōng",
+		"senses": [
+			"onion"
+		],
+		"emoji": "🧅",
+		"phrase": "no-onions-1"
+	},
+	{
+		"id": "fang4-放",
+		"trad": "放",
+		"simp": "放",
+		"pinyin": "fàng",
+		"senses": [
+			"to put"
+		],
+		"emoji": "🫳",
+		"phrase": "no-onions-3"
+	},
+	{
+		"id": "hao3chi1-好吃",
+		"trad": "好吃",
+		"simp": "好吃",
+		"pinyin": "hǎochī",
+		"hsk": 1,
+		"senses": [
+			"delicious"
+		],
+		"emoji": "😋",
+		"phrase": "its-tasty-1"
+	},
+	{
+		"id": "hen3-很",
+		"trad": "很",
+		"simp": "很",
+		"pinyin": "hěn",
+		"hsk": 1,
+		"senses": [
+			"very"
+		],
+		"emoji": "⬆️",
+		"phrase": "its-tasty-2"
+	},
+	{
+		"id": "tai4-太",
+		"trad": "太",
+		"simp": "太",
+		"pinyin": "tài",
+		"hsk": 1,
+		"senses": [
+			"too",
+			"extremely"
+		],
+		"emoji": "🔝",
+		"phrase": "its-tasty-4"
+	},
+	{
+		"id": "le-了",
+		"trad": "了",
+		"simp": "了",
+		"pinyin": "le",
+		"hsk": 1,
+		"senses": [
+			"shows a change or something finished"
+		],
+		"emoji": "✔️",
+		"phrase": "its-tasty-4"
+	},
+	{
+		"id": "mai3-買",
+		"trad": "買",
+		"simp": "买",
+		"pinyin": "mǎi",
+		"hsk": 1,
+		"senses": [
+			"to buy"
+		],
+		"emoji": "🛒",
+		"phrase": "buy-fruit-1"
+	},
+	{
+		"id": "shui3guo3-水果",
+		"trad": "水果",
+		"simp": "水果",
+		"pinyin": "shuǐguǒ",
+		"hsk": 1,
+		"senses": [
+			"fruit"
+		],
+		"emoji": "🍇",
+		"phrase": "buy-fruit-1"
+	},
+	{
+		"id": "ping2guo3-蘋果",
+		"trad": "蘋果",
+		"simp": "苹果",
+		"pinyin": "píngguǒ",
+		"hsk": 1,
+		"senses": [
+			"apple"
+		],
+		"emoji": "🍎",
+		"phrase": "buy-fruit-2"
+	},
+	{
+		"id": "gui4-貴",
+		"trad": "貴",
+		"simp": "贵",
+		"pinyin": "guì",
+		"hsk": 1,
+		"senses": [
+			"expensive"
+		],
+		"emoji": "💸",
+		"phrase": "buy-fruit-4"
+	},
+	{
+		"id": "pian2yi2-便宜",
+		"trad": "便宜",
+		"simp": "便宜",
+		"pinyin": "piányí",
+		"hsk": 1,
+		"senses": [
+			"cheap"
+		],
+		"emoji": "🏷️",
+		"phrase": "buy-fruit-5"
+	},
+	{
+		"id": "mian4bao1-麵包",
+		"trad": "麵包",
+		"simp": "面包",
+		"pinyin": "miànbāo",
+		"hsk": 1,
+		"senses": [
+			"bread"
+		],
+		"emoji": "🍞",
+		"phrase": "bakery-1"
+	},
+	{
+		"id": "mai4-賣",
+		"trad": "賣",
+		"simp": "卖",
+		"pinyin": "mài",
+		"hsk": 1,
+		"senses": [
+			"to sell"
+		],
+		"emoji": "🏪",
+		"phrase": "bakery-4"
+	},
+	{
+		"id": "zhe4xie1-這些",
+		"trad": "這些",
+		"simp": "这些",
+		"pinyin": "zhèxiē",
+		"hsk": 1,
+		"senses": [
+			"these"
+		],
+		"emoji": "👇",
+		"phrase": "bakery-1"
+	},
+	{
+		"id": "yi4xie1-一些",
+		"trad": "一些",
+		"simp": "一些",
+		"pinyin": "yìxiē",
+		"hsk": 1,
+		"senses": [
+			"some",
+			"a few"
+		],
+		"emoji": "🤏",
+		"phrase": "bakery-example-4"
+	},
+	{
+		"id": "yi2ban4-一半",
+		"trad": "一半",
+		"simp": "一半",
+		"pinyin": "yíbàn",
+		"hsk": 1,
+		"senses": [
+			"half"
+		],
+		"emoji": "🌓",
+		"phrase": "bakery-3"
+	},
+	{
+		"id": "qian1-千",
+		"trad": "千",
+		"simp": "千",
+		"pinyin": "qiān",
+		"hsk": 1,
+		"senses": [
+			"thousand"
+		],
+		"emoji": "🧾",
+		"phrase": "big-prices-2"
+	},
+	{
+		"id": "ling2-零",
+		"trad": "零",
+		"simp": "零",
+		"pinyin": "líng",
+		"hsk": 1,
+		"senses": [
+			"zero"
+		],
+		"emoji": "0️⃣",
+		"phrase": "big-prices-example-2"
+	},
+	{
+		"id": "yuan2-元",
+		"trad": "元",
+		"simp": "元",
+		"pinyin": "yuán",
+		"hsk": 1,
+		"senses": [
+			"dollar (written on prices)"
+		],
+		"emoji": "💴",
+		"phrase": "big-prices-example-3"
+	},
+	{
+		"id": "na4xie1-那些",
+		"trad": "那些",
+		"simp": "那些",
+		"pinyin": "nàxiē",
+		"hsk": 1,
+		"senses": [
+			"those"
+		],
+		"emoji": "👉",
+		"phrase": "big-prices-1"
+	},
+	{
+		"id": "ren2-人",
+		"trad": "人",
+		"simp": "人",
+		"pinyin": "rén",
+		"hsk": 1,
+		"senses": [
+			"person",
+			"people"
+		],
+		"emoji": "🧑",
+		"phrase": "table-for-two-2"
+	},
+	{
+		"id": "zuo4-坐",
+		"trad": "坐",
+		"simp": "坐",
+		"pinyin": "zuò",
+		"hsk": 1,
+		"senses": [
+			"to sit",
+			"to ride"
+		],
+		"emoji": "🪑",
+		"phrase": "table-for-two-3"
+	},
+	{
+		"id": "zhuo1zi-桌子",
+		"trad": "桌子",
+		"simp": "桌子",
+		"pinyin": "zhuōzi",
+		"hsk": 1,
+		"senses": [
+			"table"
+		],
+		"emoji": "🍽️",
+		"phrase": "table-for-two-example-3"
+	},
+	{
+		"id": "yi3zi-椅子",
+		"trad": "椅子",
+		"simp": "椅子",
+		"pinyin": "yǐzi",
+		"hsk": 1,
+		"senses": [
+			"chair"
+		],
+		"emoji": "🪑",
+		"phrase": "table-for-two-4"
+	},
+	{
+		"id": "bei1zi-杯子",
+		"trad": "杯子",
+		"simp": "杯子",
+		"pinyin": "bēizi",
+		"hsk": 1,
+		"senses": [
+			"cup",
+			"glass"
+		],
+		"emoji": "🥛",
+		"phrase": "table-for-two-example-5"
+	},
+	{
+		"id": "qing3wen4-請問",
+		"trad": "請問",
+		"simp": "请问",
+		"pinyin": "qǐngwèn",
+		"hsk": 1,
+		"senses": [
+			"may I ask",
+			"excuse me"
+		],
+		"emoji": "🙋",
+		"phrase": "where-is-it-1"
+	},
+	{
+		"id": "zai4-在",
+		"trad": "在",
+		"simp": "在",
+		"pinyin": "zài",
+		"hsk": 1,
+		"senses": [
+			"to be at",
+			"in"
+		],
+		"emoji": "📍",
+		"phrase": "where-is-it-1"
+	},
+	{
+		"id": "na3li3-哪裡",
+		"trad": "哪裡",
+		"simp": "哪里",
+		"pinyin": "nǎlǐ",
+		"hsk": 1,
+		"senses": [
+			"where"
+		],
+		"emoji": "🗺️",
+		"phrase": "where-is-it-1"
+	},
+	{
+		"id": "na4li3-那裡",
+		"trad": "那裡",
+		"simp": "那里",
+		"pinyin": "nàlǐ",
+		"hsk": 1,
+		"senses": [
+			"there"
+		],
+		"emoji": "👉",
+		"phrase": "where-is-it-2"
+	},
+	{
+		"id": "zhe4li3-這裡",
+		"trad": "這裡",
+		"simp": "这里",
+		"pinyin": "zhèlǐ",
+		"hsk": 1,
+		"senses": [
+			"here"
+		],
+		"emoji": "👇",
+		"phrase": "where-is-it-4"
+	},
+	{
+		"id": "qian2mian4-前面",
+		"trad": "前面",
+		"simp": "前面",
+		"pinyin": "qiánmiàn",
+		"senses": [
+			"in front",
+			"ahead"
+		],
+		"emoji": "⬆️",
+		"phrase": "front-back-3"
+	},
+	{
+		"id": "hou4mian4-後面",
+		"trad": "後面",
+		"simp": "后面",
+		"pinyin": "hòumiàn",
+		"senses": [
+			"behind",
+			"at the back"
+		],
+		"emoji": "⬇️",
+		"phrase": "front-back-4"
+	},
+	{
+		"id": "zhe4bian1-這邊",
+		"trad": "這邊",
+		"simp": "这边",
+		"pinyin": "zhèbiān",
+		"hsk": 1,
+		"senses": [
+			"this side",
+			"this way"
+		],
+		"emoji": "👈",
+		"phrase": "front-back-1"
+	},
+	{
+		"id": "na4bian1-那邊",
+		"trad": "那邊",
+		"simp": "那边",
+		"pinyin": "nàbiān",
+		"hsk": 1,
+		"senses": [
+			"that side",
+			"over there"
+		],
+		"emoji": "👉",
+		"phrase": "front-back-2"
+	},
+	{
+		"id": "qu4-去",
+		"trad": "去",
+		"simp": "去",
+		"pinyin": "qù",
+		"hsk": 1,
+		"senses": [
+			"to go"
+		],
+		"emoji": "🚶",
+		"phrase": "how-to-get-there-1"
+	},
+	{
+		"id": "xiang3-想",
+		"trad": "想",
+		"simp": "想",
+		"pinyin": "xiǎng",
+		"hsk": 1,
+		"senses": [
+			"would like to",
+			"to think"
+		],
+		"emoji": "💭",
+		"phrase": "how-to-get-there-1"
+	},
+	{
+		"id": "zen3me-怎麼",
+		"trad": "怎麼",
+		"simp": "怎么",
+		"pinyin": "zěnme",
+		"hsk": 1,
+		"senses": [
+			"how"
+		],
+		"emoji": "🤷",
+		"phrase": "how-to-get-there-2"
+	},
+	{
+		"id": "dao4-到",
+		"trad": "到",
+		"simp": "到",
+		"pinyin": "dào",
+		"hsk": 1,
+		"senses": [
+			"to arrive",
+			"to reach"
+		],
+		"emoji": "🏁",
+		"phrase": "how-to-get-there-4"
+	},
+	{
+		"id": "ji4cheng2che1-計程車",
+		"trad": "計程車",
+		"simp": "计程车",
+		"pinyin": "jìchéngchē",
+		"senses": [
+			"taxi"
+		],
+		"emoji": "🚕",
+		"phrase": "take-a-taxi-example-1"
+	},
+	{
+		"id": "che1-車",
+		"trad": "車",
+		"simp": "车",
+		"pinyin": "chē",
+		"hsk": 1,
+		"senses": [
+			"car",
+			"vehicle"
+		],
+		"emoji": "🚗",
+		"phrase": "take-a-taxi-2"
+	},
+	{
+		"id": "kai1-開",
+		"trad": "開",
+		"simp": "开",
+		"pinyin": "kāi",
+		"hsk": 1,
+		"senses": [
+			"to drive",
+			"to open",
+			"to turn on"
+		],
+		"emoji": "🔑",
+		"phrase": "take-a-taxi-4"
+	},
+	{
+		"id": "kai1che1-開車",
+		"trad": "開車",
+		"simp": "开车",
+		"pinyin": "kāichē",
+		"hsk": 1,
+		"senses": [
+			"to drive a car"
+		],
+		"emoji": "🚘",
+		"phrase": "take-a-taxi-example-4"
+	},
+	{
+		"id": "zhan4-站",
+		"trad": "站",
+		"simp": "站",
+		"pinyin": "zhàn",
+		"senses": [
+			"station",
+			"stop"
+		],
+		"emoji": "🚏",
+		"phrase": "take-a-taxi-2"
+	},
+	{
+		"id": "huo3che1-火車",
+		"trad": "火車",
+		"simp": "火车",
+		"pinyin": "huǒchē",
+		"hsk": 1,
+		"senses": [
+			"train"
+		],
+		"emoji": "🚆",
+		"phrase": "take-the-train-1"
+	},
+	{
+		"id": "dian3-點",
+		"trad": "點",
+		"simp": "点",
+		"pinyin": "diǎn",
+		"hsk": 1,
+		"senses": [
+			"o'clock"
+		],
+		"emoji": "🕐",
+		"phrase": "take-the-train-2"
+	},
+	{
+		"id": "zao3-早",
+		"trad": "早",
+		"simp": "早",
+		"pinyin": "zǎo",
+		"hsk": 1,
+		"senses": [
+			"early"
+		],
+		"emoji": "🌅",
+		"phrase": "take-the-train-4"
+	},
+	{
+		"id": "wan3-晚",
+		"trad": "晚",
+		"simp": "晚",
+		"pinyin": "wǎn",
+		"hsk": 1,
+		"senses": [
+			"late"
+		],
+		"emoji": "🌙",
+		"phrase": "take-the-train-example-4"
+	},
+	{
+		"id": "piao4-票",
+		"trad": "票",
+		"simp": "票",
+		"pinyin": "piào",
+		"senses": [
+			"ticket"
+		],
+		"emoji": "🎫",
+		"phrase": "take-the-train-1"
+	},
+	{
+		"id": "dian4-店",
+		"trad": "店",
+		"simp": "店",
+		"pinyin": "diàn",
+		"hsk": 1,
+		"senses": [
+			"shop"
+		],
+		"emoji": "🏪",
+		"phrase": "find-a-shop-3"
+	},
+	{
+		"id": "shang1dian4-商店",
+		"trad": "商店",
+		"simp": "商店",
+		"pinyin": "shāngdiàn",
+		"hsk": 1,
+		"senses": [
+			"store"
+		],
+		"emoji": "🏬",
+		"phrase": "find-a-shop-example-2"
+	},
+	{
+		"id": "chao1shi4-超市",
+		"trad": "超市",
+		"simp": "超市",
+		"pinyin": "chāoshì",
+		"hsk": 1,
+		"senses": [
+			"supermarket"
+		],
+		"emoji": "🛒",
+		"phrase": "find-a-shop-1"
+	},
+	{
+		"id": "li3-裡",
+		"trad": "裡",
+		"simp": "里",
+		"pinyin": "lǐ",
+		"hsk": 1,
+		"senses": [
+			"in",
+			"inside"
+		],
+		"emoji": "📥",
+		"phrase": "find-a-shop-2"
+	},
+	{
+		"id": "yi1fu2-衣服",
+		"trad": "衣服",
+		"simp": "衣服",
+		"pinyin": "yīfú",
+		"hsk": 1,
+		"senses": [
+			"clothes"
+		],
+		"emoji": "👕",
+		"phrase": "buy-clothes-example-1"
+	},
+	{
+		"id": "jian4-件",
+		"trad": "件",
+		"simp": "件",
+		"pinyin": "jiàn",
+		"hsk": 1,
+		"senses": [
+			"counting word for clothes"
+		],
+		"emoji": "👔",
+		"phrase": "buy-clothes-1"
+	},
+	{
+		"id": "chuan1-穿",
+		"trad": "穿",
+		"simp": "穿",
+		"pinyin": "chuān",
+		"hsk": 1,
+		"senses": [
+			"to wear",
+			"to put on"
+		],
+		"emoji": "🧥",
+		"phrase": "buy-clothes-1"
+	},
+	{
+		"id": "xiao3-小",
+		"trad": "小",
+		"simp": "小",
+		"pinyin": "xiǎo",
+		"hsk": 1,
+		"senses": [
+			"small"
+		],
+		"emoji": "🐜",
+		"phrase": "buy-clothes-3"
+	},
+	{
+		"id": "kan4-看",
+		"trad": "看",
+		"simp": "看",
+		"pinyin": "kàn",
+		"hsk": 1,
+		"senses": [
+			"to look",
+			"to watch",
+			"to read"
+		],
+		"emoji": "👀",
+		"phrase": "just-looking-2"
+	},
+	{
+		"id": "dong1xi1-東西",
+		"trad": "東西",
+		"simp": "东西",
+		"pinyin": "dōngxī",
+		"hsk": 1,
+		"senses": [
+			"thing",
+			"stuff"
+		],
+		"emoji": "📦",
+		"phrase": "just-looking-1"
+	},
+	{
+		"id": "na3ge-哪個",
+		"trad": "哪個",
+		"simp": "哪个",
+		"pinyin": "nǎge",
+		"hsk": 1,
+		"senses": [
+			"which one"
+		],
+		"emoji": "🤔",
+		"phrase": "just-looking-5"
+	},
+	{
+		"id": "na3xie1-哪些",
+		"trad": "哪些",
+		"simp": "哪些",
+		"pinyin": "nǎxiē",
+		"hsk": 1,
+		"senses": [
+			"which ones"
+		],
+		"emoji": "🧐",
+		"phrase": "just-looking-example-4"
+	},
+	{
+		"id": "piao4liang4-漂亮",
+		"trad": "漂亮",
+		"simp": "漂亮",
+		"pinyin": "piàoliàng",
+		"hsk": 1,
+		"senses": [
+			"pretty",
+			"beautiful"
+		],
+		"emoji": "✨",
+		"phrase": "just-looking-4"
+	},
+	{
+		"id": "fan4dian4-飯店",
+		"trad": "飯店",
+		"simp": "饭店",
+		"pinyin": "fàndiàn",
+		"hsk": 1,
+		"senses": [
+			"hotel"
+		],
+		"emoji": "🏨",
+		"phrase": "at-the-hotel-example-1"
+	},
+	{
+		"id": "fang2jian1-房間",
+		"trad": "房間",
+		"simp": "房间",
+		"pinyin": "fángjiān",
+		"hsk": 1,
+		"senses": [
+			"room"
+		],
+		"emoji": "🛏️",
+		"phrase": "at-the-hotel-3"
+	},
+	{
+		"id": "zhu4-住",
+		"trad": "住",
+		"simp": "住",
+		"pinyin": "zhù",
+		"hsk": 1,
+		"senses": [
+			"to stay",
+			"to live"
+		],
+		"emoji": "🏠",
+		"phrase": "at-the-hotel-1"
+	},
+	{
+		"id": "tian1-天",
+		"trad": "天",
+		"simp": "天",
+		"pinyin": "tiān",
+		"hsk": 1,
+		"senses": [
+			"day",
+			"sky"
+		],
+		"emoji": "☀️",
+		"phrase": "at-the-hotel-1"
+	},
+	{
+		"id": "shang4-上",
+		"trad": "上",
+		"simp": "上",
+		"pinyin": "shàng",
+		"hsk": 1,
+		"senses": [
+			"up",
+			"on",
+			"to get on"
+		],
+		"emoji": "🔼",
+		"phrase": "up-or-down-example-1"
+	},
+	{
+		"id": "xia4-下",
+		"trad": "下",
+		"simp": "下",
+		"pinyin": "xià",
+		"hsk": 1,
+		"senses": [
+			"down",
+			"below",
+			"to get off"
+		],
+		"emoji": "🔽",
+		"phrase": "up-or-down-2"
+	},
+	{
+		"id": "wai4mian4-外面",
+		"trad": "外面",
+		"simp": "外面",
+		"pinyin": "wàimiàn",
+		"senses": [
+			"outside"
+		],
+		"emoji": "🌳",
+		"phrase": "up-or-down-3"
+	},
+	{
+		"id": "chu1kou3-出口",
+		"trad": "出口",
+		"simp": "出口",
+		"pinyin": "chūkǒu",
+		"senses": [
+			"exit"
+		],
+		"emoji": "🚪",
+		"phrase": "up-or-down-1"
+	},
+	{
+		"id": "zhao3-找",
+		"trad": "找",
+		"simp": "找",
+		"pinyin": "zhǎo",
+		"hsk": 1,
+		"senses": [
+			"to look for"
+		],
+		"emoji": "🔍",
+		"phrase": "lost-phone-1"
+	},
+	{
+		"id": "shou3ji1-手機",
+		"trad": "手機",
+		"simp": "手机",
+		"pinyin": "shǒujī",
+		"hsk": 1,
+		"senses": [
+			"phone"
+		],
+		"emoji": "📱",
+		"phrase": "lost-phone-1"
+	},
+	{
+		"id": "kan4jian4-看見",
+		"trad": "看見",
+		"simp": "看见",
+		"pinyin": "kànjiàn",
+		"hsk": 1,
+		"senses": [
+			"to see",
+			"to catch sight of"
+		],
+		"emoji": "👁️",
+		"phrase": "lost-phone-3"
+	},
+	{
+		"id": "shei2-誰",
+		"trad": "誰",
+		"simp": "谁",
+		"pinyin": "shéi",
+		"hsk": 1,
+		"senses": [
+			"who"
+		],
+		"emoji": "🕵️",
+		"phrase": "lost-phone-4"
+	},
+	{
+		"id": "fei1ji1-飛機",
+		"trad": "飛機",
+		"simp": "飞机",
+		"pinyin": "fēijī",
+		"hsk": 1,
+		"senses": [
+			"plane"
+		],
+		"emoji": "✈️",
+		"phrase": "at-the-airport-1"
+	},
+	{
+		"id": "fen1zhong1-分鐘",
+		"trad": "分鐘",
+		"simp": "分钟",
+		"pinyin": "fēnzhōng",
+		"hsk": 1,
+		"senses": [
+			"minute"
+		],
+		"emoji": "⏱️",
+		"phrase": "at-the-airport-2"
+	},
+	{
+		"id": "fen1-分",
+		"trad": "分",
+		"simp": "分",
+		"pinyin": "fēn",
+		"hsk": 1,
+		"senses": [
+			"minute (on a clock)"
+		],
+		"emoji": "🕧",
+		"phrase": "at-the-airport-example-3"
+	},
+	{
+		"id": "di4-第",
+		"trad": "第",
+		"simp": "第",
+		"pinyin": "dì",
+		"hsk": 1,
+		"senses": [
+			"makes first",
+			"second..."
+		],
+		"emoji": "🥇",
+		"phrase": "at-the-airport-3"
+	},
+	{
+		"id": "jiao4-叫",
+		"trad": "叫",
+		"simp": "叫",
+		"pinyin": "jiào",
+		"hsk": 1,
+		"senses": [
+			"to be called",
+			"to call"
+		],
+		"emoji": "🏷️",
+		"phrase": "my-name-1"
+	},
+	{
+		"id": "ming2zi4-名字",
+		"trad": "名字",
+		"simp": "名字",
+		"pinyin": "míngzì",
+		"hsk": 1,
+		"senses": [
+			"name"
+		],
+		"emoji": "📛",
+		"phrase": "my-name-1"
+	},
+	{
+		"id": "ren4shi4-認識",
+		"trad": "認識",
+		"simp": "认识",
+		"pinyin": "rènshì",
+		"hsk": 1,
+		"senses": [
+			"to know",
+			"to meet (someone)"
+		],
+		"emoji": "🤝",
+		"phrase": "my-name-4"
+	},
+	{
+		"id": "gao1xing4-高興",
+		"trad": "高興",
+		"simp": "高兴",
+		"pinyin": "gāoxìng",
+		"hsk": 1,
+		"senses": [
+			"happy",
+			"glad"
+		],
+		"emoji": "😄",
+		"phrase": "my-name-4"
+	},
+	{
+		"id": "guo2-國",
+		"trad": "國",
+		"simp": "国",
+		"pinyin": "guó",
+		"hsk": 1,
+		"senses": [
+			"country"
+		],
+		"emoji": "🌍",
+		"phrase": "speak-chinese-3"
+	},
+	{
+		"id": "na3-哪",
+		"trad": "哪",
+		"simp": "哪",
+		"pinyin": "nǎ",
+		"hsk": 1,
+		"senses": [
+			"which"
+		],
+		"emoji": "🤔",
+		"phrase": "speak-chinese-3"
+	},
+	{
+		"id": "fa4guo2-法國",
+		"trad": "法國",
+		"simp": "法国",
+		"pinyin": "Fàguó",
+		"senses": [
+			"France"
+		],
+		"emoji": "🇫🇷",
+		"phrase": "where-from-2"
+	},
+	{
+		"id": "ye3-也",
+		"trad": "也",
+		"simp": "也",
+		"pinyin": "yě",
+		"hsk": 1,
+		"senses": [
+			"also",
+			"too"
+		],
+		"emoji": "➕",
+		"phrase": "where-from-4"
+	},
+	{
+		"id": "ne-呢",
+		"trad": "呢",
+		"simp": "呢",
+		"pinyin": "ne",
+		"hsk": 1,
+		"senses": [
+			"and...? what about...?"
+		],
+		"emoji": "↩️",
+		"phrase": "where-from-2"
+	},
+	{
+		"id": "zhong1guo2-中國",
+		"trad": "中國",
+		"simp": "中国",
+		"pinyin": "Zhōngguó",
+		"hsk": 1,
+		"senses": [
+			"China"
+		],
+		"emoji": "🇨🇳",
+		"phrase": "where-from-example-6"
+	},
+	{
+		"id": "jia1-家",
+		"trad": "家",
+		"simp": "家",
+		"pinyin": "jiā",
+		"hsk": 1,
+		"senses": [
+			"home",
+			"family"
+		],
+		"emoji": "🏠",
+		"phrase": "where-live-1"
+	},
+	{
+		"id": "da4jia1-大家",
+		"trad": "大家",
+		"simp": "大家",
+		"pinyin": "dàjiā",
+		"hsk": 1,
+		"senses": [
+			"everyone"
+		],
+		"emoji": "👥",
+		"phrase": "where-live-example-2"
+	},
+	{
+		"id": "ta1-他",
+		"trad": "他",
+		"simp": "他",
+		"pinyin": "tā",
+		"hsk": 1,
+		"senses": [
+			"he",
+			"him"
+		],
+		"emoji": "👤",
+		"phrase": "where-live-4"
+	},
+	{
+		"id": "peng2you3-朋友",
+		"trad": "朋友",
+		"simp": "朋友",
+		"pinyin": "péngyǒu",
+		"hsk": 1,
+		"senses": [
+			"friend"
+		],
+		"emoji": "🧑‍🤝‍🧑",
+		"phrase": "where-live-4"
+	},
+	{
+		"id": "nin2-您",
+		"trad": "您",
+		"simp": "您",
+		"pinyin": "nín",
+		"hsk": 1,
+		"senses": [
+			"you (polite)"
+		],
+		"emoji": "🎩",
+		"phrase": "be-formal-1"
+	},
+	{
+		"id": "xian1sheng1-先生",
+		"trad": "先生",
+		"simp": "先生",
+		"pinyin": "xiānshēng",
+		"hsk": 1,
+		"senses": [
+			"Mr.",
+			"sir",
+			"husband"
+		],
+		"emoji": "👨",
+		"phrase": "be-formal-2"
+	},
+	{
+		"id": "xiao3jie3-小姐",
+		"trad": "小姐",
+		"simp": "小姐",
+		"pinyin": "xiǎojiě",
+		"senses": [
+			"Miss",
+			"Ms."
+		],
+		"emoji": "👩",
+		"phrase": "be-formal-example-3"
+	},
+	{
+		"id": "nv3shi4-女士",
+		"trad": "女士",
+		"simp": "女士",
+		"pinyin": "nǚshì",
+		"hsk": 1,
+		"senses": [
+			"Ms.",
+			"lady (formal)"
+		],
+		"emoji": "👩‍💼",
+		"phrase": "be-formal-example-4"
+	},
+	{
+		"id": "sui4-歲",
+		"trad": "歲",
+		"simp": "岁",
+		"pinyin": "suì",
+		"hsk": 1,
+		"senses": [
+			"years old"
+		],
+		"emoji": "🎂",
+		"phrase": "how-old-1"
+	},
+	{
+		"id": "jin1nian2-今年",
+		"trad": "今年",
+		"simp": "今年",
+		"pinyin": "jīnnián",
+		"hsk": 1,
+		"senses": [
+			"this year"
+		],
+		"emoji": "📅",
+		"phrase": "how-old-1"
+	},
+	{
+		"id": "qu4nian2-去年",
+		"trad": "去年",
+		"simp": "去年",
+		"pinyin": "qùnián",
+		"hsk": 1,
+		"senses": [
+			"last year"
+		],
+		"emoji": "⏮️",
+		"phrase": "how-old-3"
+	},
+	{
+		"id": "ming2nian2-明年",
+		"trad": "明年",
+		"simp": "明年",
+		"pinyin": "míngnián",
+		"hsk": 1,
+		"senses": [
+			"next year"
+		],
+		"emoji": "⏭️",
+		"phrase": "how-old-4"
+	},
+	{
+		"id": "nian2-年",
+		"trad": "年",
+		"simp": "年",
+		"pinyin": "nián",
+		"hsk": 1,
+		"senses": [
+			"year"
+		],
+		"emoji": "🗓️",
+		"phrase": "how-old-example-5"
+	},
+	{
+		"id": "xue2-學",
+		"trad": "學",
+		"simp": "学",
+		"pinyin": "xué",
+		"hsk": 1,
+		"senses": [
+			"to learn"
+		],
+		"emoji": "📖",
+		"phrase": "learn-chinese-1"
+	},
+	{
+		"id": "xue2xi2-學習",
+		"trad": "學習",
+		"simp": "学习",
+		"pinyin": "xuéxí",
+		"hsk": 1,
+		"senses": [
+			"to study (formal)"
+		],
+		"emoji": "🎓",
+		"phrase": "learn-chinese-example-2"
+	},
+	{
+		"id": "xie3-寫",
+		"trad": "寫",
+		"simp": "写",
+		"pinyin": "xiě",
+		"hsk": 1,
+		"senses": [
+			"to write"
+		],
+		"emoji": "✍️",
+		"phrase": "learn-chinese-3"
+	},
+	{
+		"id": "zi4-字",
+		"trad": "字",
+		"simp": "字",
+		"pinyin": "zì",
+		"hsk": 1,
+		"senses": [
+			"character",
+			"word"
+		],
+		"emoji": "🔤",
+		"phrase": "learn-chinese-3"
+	},
+	{
+		"id": "han4zi4-漢字",
+		"trad": "漢字",
+		"simp": "汉字",
+		"pinyin": "Hànzì",
+		"hsk": 1,
+		"senses": [
+			"Chinese character"
+		],
+		"emoji": "🉐",
+		"phrase": "learn-chinese-example-5"
+	},
+	{
+		"id": "nan2peng2you3-男朋友",
+		"trad": "男朋友",
+		"simp": "男朋友",
+		"pinyin": "nánpéngyǒu",
+		"hsk": 1,
+		"senses": [
+			"boyfriend"
+		],
+		"emoji": "👦",
+		"phrase": "my-friends-example-1"
+	},
+	{
+		"id": "nv3peng2you3-女朋友",
+		"trad": "女朋友",
+		"simp": "女朋友",
+		"pinyin": "nǚpéngyǒu",
+		"hsk": 1,
+		"senses": [
+			"girlfriend"
+		],
+		"emoji": "👧",
+		"phrase": "my-friends-1"
+	},
+	{
+		"id": "nan2-男",
+		"trad": "男",
+		"simp": "男",
+		"pinyin": "nán",
+		"hsk": 1,
+		"senses": [
+			"male"
+		],
+		"emoji": "🚹",
+		"phrase": "my-friends-example-3"
+	},
+	{
+		"id": "nv3-女",
+		"trad": "女",
+		"simp": "女",
+		"pinyin": "nǚ",
+		"hsk": 1,
+		"senses": [
+			"female"
+		],
+		"emoji": "🚺",
+		"phrase": "my-friends-example-4"
+	},
+	{
+		"id": "wo3men-我們",
+		"trad": "我們",
+		"simp": "我们",
+		"pinyin": "wǒmen",
+		"hsk": 1,
+		"senses": [
+			"we",
+			"us"
+		],
+		"emoji": "👨‍👩‍👧",
+		"phrase": "we-and-they-2"
+	},
+	{
+		"id": "ni3men-你們",
+		"trad": "你們",
+		"simp": "你们",
+		"pinyin": "nǐmen",
+		"hsk": 1,
+		"senses": [
+			"you (plural)"
+		],
+		"emoji": "🫵",
+		"phrase": "we-and-they-1"
+	},
+	{
+		"id": "ta1men-他們",
+		"trad": "他們",
+		"simp": "他们",
+		"pinyin": "tāmen",
+		"hsk": 1,
+		"senses": [
+			"they",
+			"them (also 她們, 它們)"
+		],
+		"emoji": "👥",
+		"phrase": "we-and-they-3"
+	},
+	{
+		"id": "dou1-都",
+		"trad": "都",
+		"simp": "都",
+		"pinyin": "dōu",
+		"hsk": 1,
+		"senses": [
+			"all",
+			"both"
+		],
+		"emoji": "💯",
+		"phrase": "we-and-they-4"
+	},
+	{
+		"id": "xi3huan1-喜歡",
+		"trad": "喜歡",
+		"simp": "喜欢",
+		"pinyin": "xǐhuān",
+		"hsk": 1,
+		"senses": [
+			"to like"
+		],
+		"emoji": "❤️",
+		"phrase": "i-like-1"
+	},
+	{
+		"id": "chang4-唱",
+		"trad": "唱",
+		"simp": "唱",
+		"pinyin": "chàng",
+		"hsk": 1,
+		"senses": [
+			"to sing"
+		],
+		"emoji": "🎤",
+		"phrase": "i-like-1"
+	},
+	{
+		"id": "ge1-歌",
+		"trad": "歌",
+		"simp": "歌",
+		"pinyin": "gē",
+		"hsk": 1,
+		"senses": [
+			"song"
+		],
+		"emoji": "🎵",
+		"phrase": "i-like-1"
+	},
+	{
+		"id": "ting1-聽",
+		"trad": "聽",
+		"simp": "听",
+		"pinyin": "tīng",
+		"hsk": 1,
+		"senses": [
+			"to listen"
+		],
+		"emoji": "🎧",
+		"phrase": "i-like-2"
+	},
+	{
+		"id": "dian4ying3-電影",
+		"trad": "電影",
+		"simp": "电影",
+		"pinyin": "diànyǐng",
+		"hsk": 1,
+		"senses": [
+			"movie"
+		],
+		"emoji": "🎬",
+		"phrase": "watch-a-movie-1"
+	},
+	{
+		"id": "hao3kan4-好看",
+		"trad": "好看",
+		"simp": "好看",
+		"pinyin": "hǎokàn",
+		"hsk": 1,
+		"senses": [
+			"good to watch",
+			"good-looking"
+		],
+		"emoji": "🤩",
+		"phrase": "watch-a-movie-3"
+	},
+	{
+		"id": "fei1chang2-非常",
+		"trad": "非常",
+		"simp": "非常",
+		"pinyin": "fēicháng",
+		"hsk": 1,
+		"senses": [
+			"very",
+			"extremely"
+		],
+		"emoji": "💥",
+		"phrase": "watch-a-movie-2"
+	},
+	{
+		"id": "dian4ying3yuan4-電影院",
+		"trad": "電影院",
+		"simp": "电影院",
+		"pinyin": "diànyǐngyuàn",
+		"hsk": 1,
+		"senses": [
+			"cinema"
+		],
+		"emoji": "🍿",
+		"phrase": "watch-a-movie-example-4"
+	},
+	{
+		"id": "wan2-玩",
+		"trad": "玩",
+		"simp": "玩",
+		"pinyin": "wán",
+		"hsk": 1,
+		"senses": [
+			"to play"
+		],
+		"emoji": "🎮",
+		"phrase": "play-games-1"
+	},
+	{
+		"id": "hao3wan2-好玩",
+		"trad": "好玩",
+		"simp": "好玩",
+		"pinyin": "hǎowán",
+		"senses": [
+			"fun"
+		],
+		"emoji": "🎉",
+		"phrase": "play-games-3"
+	},
+	{
+		"id": "zhen1-真",
+		"trad": "真",
+		"simp": "真",
+		"pinyin": "zhēn",
+		"hsk": 1,
+		"senses": [
+			"really"
+		],
+		"emoji": "💎",
+		"phrase": "play-games-4"
+	},
+	{
+		"id": "dian4nao3-電腦",
+		"trad": "電腦",
+		"simp": "电脑",
+		"pinyin": "diànnǎo",
+		"hsk": 1,
+		"senses": [
+			"computer"
+		],
+		"emoji": "💻",
+		"phrase": "play-games-2"
+	},
+	{
+		"id": "shu1-書",
+		"trad": "書",
+		"simp": "书",
+		"pinyin": "shū",
+		"hsk": 1,
+		"senses": [
+			"book"
+		],
+		"emoji": "📕",
+		"phrase": "read-books-1"
+	},
+	{
+		"id": "shu1dian4-書店",
+		"trad": "書店",
+		"simp": "书店",
+		"pinyin": "shūdiàn",
+		"hsk": 1,
+		"senses": [
+			"bookstore"
+		],
+		"emoji": "📚",
+		"phrase": "read-books-example-2"
+	},
+	{
+		"id": "ben3-本",
+		"trad": "本",
+		"simp": "本",
+		"pinyin": "běn",
+		"hsk": 1,
+		"senses": [
+			"counting word for books"
+		],
+		"emoji": "🔖",
+		"phrase": "read-books-1"
+	},
+	{
+		"id": "du2-讀",
+		"trad": "讀",
+		"simp": "读",
+		"pinyin": "dú",
+		"hsk": 1,
+		"senses": [
+			"to read",
+			"to study"
+		],
+		"emoji": "📖",
+		"phrase": "read-books-2"
+	},
+	{
+		"id": "dian4shi4-電視",
+		"trad": "電視",
+		"simp": "电视",
+		"pinyin": "diànshì",
+		"hsk": 1,
+		"senses": [
+			"television"
+		],
+		"emoji": "📺",
+		"phrase": "what-do-you-think-1"
+	},
+	{
+		"id": "jue2de-覺得",
+		"trad": "覺得",
+		"simp": "觉得",
+		"pinyin": "juéde",
+		"hsk": 1,
+		"senses": [
+			"to think",
+			"to feel"
+		],
+		"emoji": "💭",
+		"phrase": "what-do-you-think-1"
+	},
+	{
+		"id": "you3de-有的",
+		"trad": "有的",
+		"simp": "有的",
+		"pinyin": "yǒude",
+		"hsk": 1,
+		"senses": [
+			"some (of them)"
+		],
+		"emoji": "🔹",
+		"phrase": "what-do-you-think-2"
+	},
+	{
+		"id": "you3xie1-有些",
+		"trad": "有些",
+		"simp": "有些",
+		"pinyin": "yǒuxiē",
+		"hsk": 1,
+		"senses": [
+			"some"
+		],
+		"emoji": "🔸",
+		"phrase": "what-do-you-think-example-4"
+	},
+	{
+		"id": "zuo4-做",
+		"trad": "做",
+		"simp": "做",
+		"pinyin": "zuò",
+		"hsk": 1,
+		"senses": [
+			"to do",
+			"to make"
+		],
+		"emoji": "🛠️",
+		"phrase": "i-cook-3"
+	},
+	{
+		"id": "zuo4fan4-做飯",
+		"trad": "做飯",
+		"simp": "做饭",
+		"pinyin": "zuòfàn",
+		"hsk": 1,
+		"senses": [
+			"to cook"
+		],
+		"emoji": "🧑‍🍳",
+		"phrase": "i-cook-1"
+	},
+	{
+		"id": "wan3can1-晚餐",
+		"trad": "晚餐",
+		"simp": "晚餐",
+		"pinyin": "wǎncān",
+		"senses": [
+			"dinner"
+		],
+		"emoji": "🌙",
+		"phrase": "i-cook-3"
+	},
+	{
+		"id": "ji1rou4-雞肉",
+		"trad": "雞肉",
+		"simp": "鸡肉",
+		"pinyin": "jīròu",
+		"senses": [
+			"chicken (meat)"
+		],
+		"emoji": "🍗",
+		"phrase": "i-cook-4"
+	},
+	{
+		"id": "gou3-狗",
+		"trad": "狗",
+		"simp": "狗",
+		"pinyin": "gǒu",
+		"hsk": 1,
+		"senses": [
+			"dog"
+		],
+		"emoji": "🐶",
+		"phrase": "cats-and-dogs-1"
+	},
+	{
+		"id": "mao1-貓",
+		"trad": "貓",
+		"simp": "猫",
+		"pinyin": "māo",
+		"hsk": 1,
+		"senses": [
+			"cat"
+		],
+		"emoji": "🐱",
+		"phrase": "cats-and-dogs-4"
+	},
+	{
+		"id": "zhi1-隻",
+		"trad": "隻",
+		"simp": "只",
+		"pinyin": "zhī",
+		"hsk": 1,
+		"senses": [
+			"counting word for animals"
+		],
+		"emoji": "🐾",
+		"phrase": "cats-and-dogs-1"
+	},
+	{
+		"id": "hao3ting1-好聽",
+		"trad": "好聽",
+		"simp": "好听",
+		"pinyin": "hǎotīng",
+		"hsk": 1,
+		"senses": [
+			"nice to listen to"
+		],
+		"emoji": "🎶",
+		"phrase": "cats-and-dogs-3"
+	},
+	{
+		"id": "zui4jin4-最近",
+		"trad": "最近",
+		"simp": "最近",
+		"pinyin": "zuìjìn",
+		"senses": [
+			"recently"
+		],
+		"emoji": "📆",
+		"phrase": "how-are-you-1"
+	},
+	{
+		"id": "zen3meyang4-怎麼樣",
+		"trad": "怎麼樣",
+		"simp": "怎么样",
+		"pinyin": "zěnmeyàng",
+		"hsk": 1,
+		"senses": [
+			"how is it",
+			"how about"
+		],
+		"emoji": "🤷",
+		"phrase": "how-are-you-1"
+	},
+	{
+		"id": "mang2-忙",
+		"trad": "忙",
+		"simp": "忙",
+		"pinyin": "máng",
+		"hsk": 1,
+		"senses": [
+			"busy"
+		],
+		"emoji": "🏃",
+		"phrase": "how-are-you-3"
+	},
+	{
+		"id": "bu2cuo4-不錯",
+		"trad": "不錯",
+		"simp": "不错",
+		"pinyin": "búcuò",
+		"senses": [
+			"not bad",
+			"pretty good"
+		],
+		"emoji": "👌",
+		"phrase": "how-are-you-2"
+	},
+	{
+		"id": "shi4-事",
+		"trad": "事",
+		"simp": "事",
+		"pinyin": "shì",
+		"hsk": 1,
+		"senses": [
+			"matter",
+			"thing to do"
+		],
+		"emoji": "📋",
+		"phrase": "are-you-ok-1"
+	},
+	{
+		"id": "mei2shi4-沒事",
+		"trad": "沒事",
+		"simp": "没事",
+		"pinyin": "méishì",
+		"hsk": 1,
+		"senses": [
+			"it's nothing",
+			"I'm fine"
+		],
+		"emoji": "🙂",
+		"phrase": "are-you-ok-1"
+	},
+	{
+		"id": "zhi1dao4-知道",
+		"trad": "知道",
+		"simp": "知道",
+		"pinyin": "zhīdào",
+		"hsk": 1,
+		"senses": [
+			"to know"
+		],
+		"emoji": "💡",
+		"phrase": "are-you-ok-3"
+	},
+	{
+		"id": "you3dian3-有點",
+		"trad": "有點",
+		"simp": "有点",
+		"pinyin": "yǒudiǎn",
+		"senses": [
+			"a bit",
+			"somewhat"
+		],
+		"emoji": "🤏",
+		"phrase": "are-you-ok-2"
+	},
+	{
+		"id": "lei4-累",
+		"trad": "累",
+		"simp": "累",
+		"pinyin": "lèi",
+		"senses": [
+			"tired"
+		],
+		"emoji": "🥱",
+		"phrase": "so-tired-1"
+	},
+	{
+		"id": "shui4jiao4-睡覺",
+		"trad": "睡覺",
+		"simp": "睡觉",
+		"pinyin": "shuìjiào",
+		"hsk": 1,
+		"senses": [
+			"to sleep",
+			"to go to bed"
+		],
+		"emoji": "😴",
+		"phrase": "so-tired-2"
+	},
+	{
+		"id": "shui4-睡",
+		"trad": "睡",
+		"simp": "睡",
+		"pinyin": "shuì",
+		"hsk": 1,
+		"senses": [
+			"to sleep"
+		],
+		"emoji": "💤",
+		"phrase": "so-tired-5"
+	},
+	{
+		"id": "hui2-回",
+		"trad": "回",
+		"simp": "回",
+		"pinyin": "huí",
+		"hsk": 1,
+		"senses": [
+			"to go back"
+		],
+		"emoji": "↩️",
+		"phrase": "so-tired-3"
+	},
+	{
+		"id": "ba-吧",
+		"trad": "吧",
+		"simp": "吧",
+		"pinyin": "ba",
+		"hsk": 1,
+		"senses": [
+			"makes a suggestion softer"
+		],
+		"emoji": "🫱",
+		"phrase": "so-tired-3"
+	},
+	{
+		"id": "lai2-來",
+		"trad": "來",
+		"simp": "来",
+		"pinyin": "lái",
+		"hsk": 1,
+		"senses": [
+			"to come"
+		],
+		"emoji": "🛬",
+		"phrase": "when-did-you-come-1"
+	},
+	{
+		"id": "shi2hou4-時候",
+		"trad": "時候",
+		"simp": "时候",
+		"pinyin": "shíhòu",
+		"hsk": 1,
+		"senses": [
+			"time",
+			"moment"
+		],
+		"emoji": "⏰",
+		"phrase": "when-did-you-come-1"
+	},
+	{
+		"id": "zuo2tian1-昨天",
+		"trad": "昨天",
+		"simp": "昨天",
+		"pinyin": "zuótiān",
+		"hsk": 1,
+		"senses": [
+			"yesterday"
+		],
+		"emoji": "⏪",
+		"phrase": "when-did-you-come-2"
+	},
+	{
+		"id": "tai2wan1-台灣",
+		"trad": "台灣",
+		"simp": "台湾",
+		"pinyin": "Táiwān",
+		"senses": [
+			"Taiwan"
+		],
+		"emoji": "🇹🇼",
+		"phrase": "when-did-you-come-3"
+	},
+	{
+		"id": "ai4-愛",
+		"trad": "愛",
+		"simp": "爱",
+		"pinyin": "ài",
+		"hsk": 1,
+		"senses": [
+			"to love"
+		],
+		"emoji": "❤️",
+		"phrase": "when-did-you-come-example-5"
+	},
+	{
+		"id": "gong1zuo4-工作",
+		"trad": "工作",
+		"simp": "工作",
+		"pinyin": "gōngzuò",
+		"hsk": 1,
+		"senses": [
+			"work",
+			"job",
+			"to work"
+		],
+		"emoji": "💼",
+		"phrase": "my-job-1"
+	},
+	{
+		"id": "gong1si1-公司",
+		"trad": "公司",
+		"simp": "公司",
+		"pinyin": "gōngsī",
+		"hsk": 1,
+		"senses": [
+			"company"
+		],
+		"emoji": "🏢",
+		"phrase": "my-job-3"
+	},
+	{
+		"id": "she4ji4shi1-設計師",
+		"trad": "設計師",
+		"simp": "设计师",
+		"pinyin": "shèjìshī",
+		"senses": [
+			"designer"
+		],
+		"emoji": "🎨",
+		"phrase": "my-job-2"
+	},
+	{
+		"id": "neng2-能",
+		"trad": "能",
+		"simp": "能",
+		"pinyin": "néng",
+		"hsk": 1,
+		"senses": [
+			"can",
+			"to be able to"
+		],
+		"emoji": "💪",
+		"phrase": "my-job-example-4"
+	},
+	{
+		"id": "shang4ban1-上班",
+		"trad": "上班",
+		"simp": "上班",
+		"pinyin": "shàngbān",
+		"hsk": 1,
+		"senses": [
+			"to go to work",
+			"to be at work"
+		],
+		"emoji": "🏢",
+		"phrase": "start-and-finish-work-1"
+	},
+	{
+		"id": "xia4ban1-下班",
+		"trad": "下班",
+		"simp": "下班",
+		"pinyin": "xiàbān",
+		"hsk": 1,
+		"senses": [
+			"to finish work"
+		],
+		"emoji": "🍻",
+		"phrase": "start-and-finish-work-3"
+	},
+	{
+		"id": "jin1tian1-今天",
+		"trad": "今天",
+		"simp": "今天",
+		"pinyin": "jīntiān",
+		"hsk": 1,
+		"senses": [
+			"today"
+		],
+		"emoji": "📅",
+		"phrase": "start-and-finish-work-1"
+	},
+	{
+		"id": "xian4zai4-現在",
+		"trad": "現在",
+		"simp": "现在",
+		"pinyin": "xiànzài",
+		"hsk": 1,
+		"senses": [
+			"now"
+		],
+		"emoji": "⏰",
+		"phrase": "start-and-finish-work-2"
+	},
+	{
+		"id": "wei2-喂",
+		"trad": "喂",
+		"simp": "喂",
+		"pinyin": "wéi",
+		"hsk": 1,
+		"senses": [
+			"hello (on the phone)"
+		],
+		"emoji": "📞",
+		"phrase": "phone-call-1"
+	},
+	{
+		"id": "dian4hua4-電話",
+		"trad": "電話",
+		"simp": "电话",
+		"pinyin": "diànhuà",
+		"hsk": 1,
+		"senses": [
+			"telephone",
+			"phone call"
+		],
+		"emoji": "☎️",
+		"phrase": "phone-call-3"
+	},
+	{
+		"id": "da3dian4hua4-打電話",
+		"trad": "打電話",
+		"simp": "打电话",
+		"pinyin": "dǎ diànhuà",
+		"hsk": 1,
+		"senses": [
+			"to make a phone call"
+		],
+		"emoji": "📲",
+		"phrase": "phone-call-example-3"
+	},
+	{
+		"id": "gei3-給",
+		"trad": "給",
+		"simp": "给",
+		"pinyin": "gěi",
+		"hsk": 1,
+		"senses": [
+			"to give",
+			"to",
+			"for"
+		],
+		"emoji": "🎁",
+		"phrase": "phone-call-4"
+	},
+	{
+		"id": "wen4ti2-問題",
+		"trad": "問題",
+		"simp": "问题",
+		"pinyin": "wèntí",
+		"hsk": 1,
+		"senses": [
+			"question",
+			"problem"
+		],
+		"emoji": "❓",
+		"phrase": "ask-a-question-1"
+	},
+	{
+		"id": "wen4-問",
+		"trad": "問",
+		"simp": "问",
+		"pinyin": "wèn",
+		"hsk": 1,
+		"senses": [
+			"to ask"
+		],
+		"emoji": "🙋",
+		"phrase": "ask-a-question-2"
+	},
+	{
+		"id": "shuo1hua4-說話",
+		"trad": "說話",
+		"simp": "说话",
+		"pinyin": "shuōhuà",
+		"hsk": 1,
+		"senses": [
+			"to talk",
+			"to speak"
+		],
+		"emoji": "💬",
+		"phrase": "ask-a-question-example-3"
+	},
+	{
+		"id": "dong3-懂",
+		"trad": "懂",
+		"simp": "懂",
+		"pinyin": "dǒng",
+		"senses": [
+			"to understand"
+		],
+		"emoji": "🧠",
+		"phrase": "ask-a-question-5"
+	},
+	{
+		"id": "shi2jian1-時間",
+		"trad": "時間",
+		"simp": "时间",
+		"pinyin": "shíjiān",
+		"hsk": 1,
+		"senses": [
+			"time"
+		],
+		"emoji": "⌛",
+		"phrase": "new-project-1"
+	},
+	{
+		"id": "xin1-新",
+		"trad": "新",
+		"simp": "新",
+		"pinyin": "xīn",
+		"hsk": 1,
+		"senses": [
+			"new"
+		],
+		"emoji": "🆕",
+		"phrase": "new-project-5"
+	},
+	{
+		"id": "zheng4zai4-正在",
+		"trad": "正在",
+		"simp": "正在",
+		"pinyin": "zhèngzài",
+		"hsk": 1,
+		"senses": [
+			"in the middle of doing"
+		],
+		"emoji": "🔄",
+		"phrase": "new-project-2"
+	},
+	{
+		"id": "deng3-等",
+		"trad": "等",
+		"simp": "等",
+		"pinyin": "děng",
+		"senses": [
+			"to wait"
+		],
+		"emoji": "⏳",
+		"phrase": "start-and-finish-work-5"
+	},
+	{
+		"id": "ba4ba-爸爸",
+		"trad": "爸爸",
+		"simp": "爸爸",
+		"pinyin": "bàba",
+		"hsk": 1,
+		"senses": [
+			"dad"
+		],
+		"emoji": "👨",
+		"phrase": "my-parents-2"
+	},
+	{
+		"id": "ma1ma-媽媽",
+		"trad": "媽媽",
+		"simp": "妈妈",
+		"pinyin": "māma",
+		"hsk": 1,
+		"senses": [
+			"mom"
+		],
+		"emoji": "👩",
+		"phrase": "my-parents-2"
+	},
+	{
+		"id": "jia1ren2-家人",
+		"trad": "家人",
+		"simp": "家人",
+		"pinyin": "jiārén",
+		"hsk": 1,
+		"senses": [
+			"family"
+		],
+		"emoji": "👨‍👩‍👧‍👦",
+		"phrase": "my-parents-3"
+	},
+	{
+		"id": "kou3-口",
+		"trad": "口",
+		"simp": "口",
+		"pinyin": "kǒu",
+		"hsk": 1,
+		"senses": [
+			"counting word for family members",
+			"mouth"
+		],
+		"emoji": "👄",
+		"phrase": "my-parents-example-4"
+	},
+	{
+		"id": "ge1ge-哥哥",
+		"trad": "哥哥",
+		"simp": "哥哥",
+		"pinyin": "gēge",
+		"hsk": 1,
+		"senses": [
+			"older brother"
+		],
+		"emoji": "👦",
+		"phrase": "brothers-and-sisters-1"
+	},
+	{
+		"id": "jie3jie-姐姐",
+		"trad": "姐姐",
+		"simp": "姐姐",
+		"pinyin": "jiějie",
+		"hsk": 1,
+		"senses": [
+			"older sister"
+		],
+		"emoji": "👧",
+		"phrase": "brothers-and-sisters-3"
+	},
+	{
+		"id": "di4di-弟弟",
+		"trad": "弟弟",
+		"simp": "弟弟",
+		"pinyin": "dìdi",
+		"hsk": 1,
+		"senses": [
+			"younger brother"
+		],
+		"emoji": "🧒",
+		"phrase": "brothers-and-sisters-3"
+	},
+	{
+		"id": "mei4mei-妹妹",
+		"trad": "妹妹",
+		"simp": "妹妹",
+		"pinyin": "mèimei",
+		"hsk": 1,
+		"senses": [
+			"younger sister"
+		],
+		"emoji": "👶",
+		"phrase": "brothers-and-sisters-2"
+	},
+	{
+		"id": "hai2zi-孩子",
+		"trad": "孩子",
+		"simp": "孩子",
+		"pinyin": "háizi",
+		"hsk": 1,
+		"senses": [
+			"child"
+		],
+		"emoji": "🧒",
+		"phrase": "children-1"
+	},
+	{
+		"id": "er2zi-兒子",
+		"trad": "兒子",
+		"simp": "儿子",
+		"pinyin": "érzi",
+		"hsk": 1,
+		"senses": [
+			"son"
+		],
+		"emoji": "👦",
+		"phrase": "children-2"
+	},
+	{
+		"id": "nv3er2-女兒",
+		"trad": "女兒",
+		"simp": "女儿",
+		"pinyin": "nǚ'ér",
+		"hsk": 1,
+		"senses": [
+			"daughter"
+		],
+		"emoji": "👧",
+		"phrase": "children-4"
+	},
+	{
+		"id": "xiao3peng2you3-小朋友",
+		"trad": "小朋友",
+		"simp": "小朋友",
+		"pinyin": "xiǎopéngyǒu",
+		"hsk": 1,
+		"senses": [
+			"kid",
+			"little friend"
+		],
+		"emoji": "🧸",
+		"phrase": "children-3"
+	},
+	{
+		"id": "shang4xue2-上學",
+		"trad": "上學",
+		"simp": "上学",
+		"pinyin": "shàngxué",
+		"hsk": 1,
+		"senses": [
+			"to go to school"
+		],
+		"emoji": "🎒",
+		"phrase": "going-to-school-1"
+	},
+	{
+		"id": "xiao3xue2-小學",
+		"trad": "小學",
+		"simp": "小学",
+		"pinyin": "xiǎoxué",
+		"hsk": 1,
+		"senses": [
+			"primary school"
+		],
+		"emoji": "🏫",
+		"phrase": "going-to-school-3"
+	},
+	{
+		"id": "xiao3xue2sheng1-小學生",
+		"trad": "小學生",
+		"simp": "小学生",
+		"pinyin": "xiǎoxuéshēng",
+		"hsk": 1,
+		"senses": [
+			"primary school student"
+		],
+		"emoji": "🧒",
+		"phrase": "going-to-school-2"
+	},
+	{
+		"id": "zhong1xue2-中學",
+		"trad": "中學",
+		"simp": "中学",
+		"pinyin": "zhōngxué",
+		"hsk": 1,
+		"senses": [
+			"middle and high school"
+		],
+		"emoji": "🏫",
+		"phrase": "going-to-school-example-4"
+	},
+	{
+		"id": "zhong1xue2sheng1-中學生",
+		"trad": "中學生",
+		"simp": "中学生",
+		"pinyin": "zhōngxuéshēng",
+		"hsk": 1,
+		"senses": [
+			"secondary school student"
+		],
+		"emoji": "🧑‍🎓",
+		"phrase": "going-to-school-example-5"
+	},
+	{
+		"id": "da4xue2-大學",
+		"trad": "大學",
+		"simp": "大学",
+		"pinyin": "dàxué",
+		"hsk": 1,
+		"senses": [
+			"university"
+		],
+		"emoji": "🎓",
+		"phrase": "at-university-3"
+	},
+	{
+		"id": "da4xue2sheng1-大學生",
+		"trad": "大學生",
+		"simp": "大学生",
+		"pinyin": "dàxuéshēng",
+		"hsk": 1,
+		"senses": [
+			"university student"
+		],
+		"emoji": "🧑‍🎓",
+		"phrase": "at-university-2"
+	},
+	{
+		"id": "xue2sheng1-學生",
+		"trad": "學生",
+		"simp": "学生",
+		"pinyin": "xuéshēng",
+		"hsk": 1,
+		"senses": [
+			"student"
+		],
+		"emoji": "🧑‍🎓",
+		"phrase": "yes-no-3"
+	},
+	{
+		"id": "du2shu1-讀書",
+		"trad": "讀書",
+		"simp": "读书",
+		"pinyin": "dúshū",
+		"hsk": 1,
+		"senses": [
+			"to study",
+			"to read"
+		],
+		"emoji": "📚",
+		"phrase": "at-university-4"
+	},
+	{
+		"id": "lao3shi1-老師",
+		"trad": "老師",
+		"simp": "老师",
+		"pinyin": "lǎoshī",
+		"hsk": 1,
+		"senses": [
+			"teacher"
+		],
+		"emoji": "🧑‍🏫",
+		"phrase": "my-teacher-1"
+	},
+	{
+		"id": "xue2xiao4-學校",
+		"trad": "學校",
+		"simp": "学校",
+		"pinyin": "xuéxiào",
+		"hsk": 1,
+		"senses": [
+			"school"
+		],
+		"emoji": "🏫",
+		"phrase": "my-teacher-4"
+	},
+	{
+		"id": "tong2xue2-同學",
+		"trad": "同學",
+		"simp": "同学",
+		"pinyin": "tóngxué",
+		"hsk": 1,
+		"senses": [
+			"classmate"
+		],
+		"emoji": "👫",
+		"phrase": "my-teacher-3"
+	},
+	{
+		"id": "ta1-她",
+		"trad": "她",
+		"simp": "她",
+		"pinyin": "tā",
+		"hsk": 1,
+		"senses": [
+			"she",
+			"her"
+		],
+		"emoji": "👩",
+		"phrase": "my-teacher-1"
+	},
+	{
+		"id": "ke4-課",
+		"trad": "課",
+		"simp": "课",
+		"pinyin": "kè",
+		"hsk": 1,
+		"senses": [
+			"class",
+			"lesson"
+		],
+		"emoji": "📓",
+		"phrase": "in-class-1"
+	},
+	{
+		"id": "shang4ke4-上課",
+		"trad": "上課",
+		"simp": "上课",
+		"pinyin": "shàngkè",
+		"hsk": 1,
+		"senses": [
+			"to have class"
+		],
+		"emoji": "🏫",
+		"phrase": "in-class-2"
+	},
+	{
+		"id": "xia4ke4-下課",
+		"trad": "下課",
+		"simp": "下课",
+		"pinyin": "xiàkè",
+		"hsk": 1,
+		"senses": [
+			"to finish class"
+		],
+		"emoji": "🔔",
+		"phrase": "in-class-3"
+	},
+	{
+		"id": "jian4-見",
+		"trad": "見",
+		"simp": "见",
+		"pinyin": "jiàn",
+		"hsk": 1,
+		"senses": [
+			"to see",
+			"to meet"
+		],
+		"emoji": "👋",
+		"phrase": "in-class-5"
+	},
+	{
+		"id": "ming2tian1-明天",
+		"trad": "明天",
+		"simp": "明天",
+		"pinyin": "míngtiān",
+		"hsk": 1,
+		"senses": [
+			"tomorrow"
+		],
+		"emoji": "⏭️",
+		"phrase": "tomorrow-1"
+	},
+	{
+		"id": "yi4qi3-一起",
+		"trad": "一起",
+		"simp": "一起",
+		"pinyin": "yìqǐ",
+		"senses": [
+			"together"
+		],
+		"emoji": "🤝",
+		"phrase": "tomorrow-3"
+	},
+	{
+		"id": "zao3shang4-早上",
+		"trad": "早上",
+		"simp": "早上",
+		"pinyin": "zǎoshàng",
+		"hsk": 1,
+		"senses": [
+			"morning"
+		],
+		"emoji": "🌅",
+		"phrase": "tomorrow-2"
+	},
+	{
+		"id": "wan3shang4-晚上",
+		"trad": "晚上",
+		"simp": "晚上",
+		"pinyin": "wǎnshàng",
+		"hsk": 1,
+		"senses": [
+			"evening",
+			"night"
+		],
+		"emoji": "🌃",
+		"phrase": "tomorrow-2"
+	},
+	{
+		"id": "zhong1wu3-中午",
+		"trad": "中午",
+		"simp": "中午",
+		"pinyin": "zhōngwǔ",
+		"hsk": 1,
+		"senses": [
+			"noon"
+		],
+		"emoji": "🕛",
+		"phrase": "lunch-plan-1"
+	},
+	{
+		"id": "wu3can1-午餐",
+		"trad": "午餐",
+		"simp": "午餐",
+		"pinyin": "wǔcān",
+		"senses": [
+			"lunch"
+		],
+		"emoji": "🍱",
+		"phrase": "lunch-plan-1"
+	},
+	{
+		"id": "shang4wu3-上午",
+		"trad": "上午",
+		"simp": "上午",
+		"pinyin": "shàngwǔ",
+		"hsk": 1,
+		"senses": [
+			"morning (before noon)"
+		],
+		"emoji": "🌤️",
+		"phrase": "lunch-plan-2"
+	},
+	{
+		"id": "xia4wu3-下午",
+		"trad": "下午",
+		"simp": "下午",
+		"pinyin": "xiàwǔ",
+		"hsk": 1,
+		"senses": [
+			"afternoon"
+		],
+		"emoji": "🌇",
+		"phrase": "lunch-plan-3"
+	},
+	{
+		"id": "yue4-月",
+		"trad": "月",
+		"simp": "月",
+		"pinyin": "yuè",
+		"hsk": 1,
+		"senses": [
+			"month",
+			"moon"
+		],
+		"emoji": "🌙",
+		"phrase": "what-date-1"
+	},
+	{
+		"id": "hao4-號",
+		"trad": "號",
+		"simp": "号",
+		"pinyin": "hào",
+		"hsk": 1,
+		"senses": [
+			"day of the month",
+			"number"
+		],
+		"emoji": "📅",
+		"phrase": "what-date-1"
+	},
+	{
+		"id": "ri4-日",
+		"trad": "日",
+		"simp": "日",
+		"pinyin": "rì",
+		"hsk": 1,
+		"senses": [
+			"day (written)",
+			"sun"
+		],
+		"emoji": "☀️",
+		"phrase": "what-date-example-3"
+	},
+	{
+		"id": "sheng1ri4-生日",
+		"trad": "生日",
+		"simp": "生日",
+		"pinyin": "shēngrì",
+		"senses": [
+			"birthday"
+		],
+		"emoji": "🎂",
+		"phrase": "what-date-4"
+	},
+	{
+		"id": "xing1qi2-星期",
+		"trad": "星期",
+		"simp": "星期",
+		"pinyin": "xīngqí",
+		"hsk": 1,
+		"senses": [
+			"week",
+			"day of the week"
+		],
+		"emoji": "🗓️",
+		"phrase": "days-of-the-week-1"
+	},
+	{
+		"id": "xing1qi2tian1-星期天",
+		"trad": "星期天",
+		"simp": "星期天",
+		"pinyin": "xīngqítiān",
+		"hsk": 1,
+		"senses": [
+			"Sunday"
+		],
+		"emoji": "☀️",
+		"phrase": "days-of-the-week-4"
+	},
+	{
+		"id": "xiu1xi2-休息",
+		"trad": "休息",
+		"simp": "休息",
+		"pinyin": "xiūxí",
+		"hsk": 1,
+		"senses": [
+			"to rest"
+		],
+		"emoji": "🛋️",
+		"phrase": "days-of-the-week-4"
+	},
+	{
+		"id": "xing1qi2liu4-星期六",
+		"trad": "星期六",
+		"simp": "星期六",
+		"pinyin": "xīngqíliù",
+		"senses": [
+			"Saturday"
+		],
+		"emoji": "🎉",
+		"phrase": "days-of-the-week-3"
+	},
+	{
+		"id": "xiao3shi2-小時",
+		"trad": "小時",
+		"simp": "小时",
+		"pinyin": "xiǎoshí",
+		"hsk": 1,
+		"senses": [
+			"hour"
+		],
+		"emoji": "⏳",
+		"phrase": "how-long-2"
+	},
+	{
+		"id": "duo1jiu3-多久",
+		"trad": "多久",
+		"simp": "多久",
+		"pinyin": "duōjiǔ",
+		"senses": [
+			"how long"
+		],
+		"emoji": "⏱️",
+		"phrase": "how-long-1"
+	},
+	{
+		"id": "kuai4-快",
+		"trad": "快",
+		"simp": "快",
+		"pinyin": "kuài",
+		"senses": [
+			"fast"
+		],
+		"emoji": "🐇",
+		"phrase": "how-long-4"
+	},
+	{
+		"id": "man4-慢",
+		"trad": "慢",
+		"simp": "慢",
+		"pinyin": "màn",
+		"senses": [
+			"slow"
+		],
+		"emoji": "🐢",
+		"phrase": "how-long-3"
+	},
+	{
+		"id": "qi3chuang2-起床",
+		"trad": "起床",
+		"simp": "起床",
+		"pinyin": "qǐchuáng",
+		"hsk": 1,
+		"senses": [
+			"to get up"
+		],
+		"emoji": "⏰",
+		"phrase": "my-day-1"
+	},
+	{
+		"id": "bai2tian1-白天",
+		"trad": "白天",
+		"simp": "白天",
+		"pinyin": "báitiān",
+		"hsk": 1,
+		"senses": [
+			"daytime"
+		],
+		"emoji": "🌞",
+		"phrase": "my-day-3"
+	},
+	{
+		"id": "mei3tian1-每天",
+		"trad": "每天",
+		"simp": "每天",
+		"pinyin": "měitiān",
+		"senses": [
+			"every day"
+		],
+		"emoji": "🔁",
+		"phrase": "my-day-1"
+	},
+	{
+		"id": "chu1qu4-出去",
+		"trad": "出去",
+		"simp": "出去",
+		"pinyin": "chūqù",
+		"senses": [
+			"to go out"
+		],
+		"emoji": "🚶",
+		"phrase": "my-day-4"
+	},
+	{
+		"id": "tian1qi4-天氣",
+		"trad": "天氣",
+		"simp": "天气",
+		"pinyin": "tiānqì",
+		"hsk": 1,
+		"senses": [
+			"weather"
+		],
+		"emoji": "🌤️",
+		"phrase": "weather-1"
+	},
+	{
+		"id": "xia4yu3-下雨",
+		"trad": "下雨",
+		"simp": "下雨",
+		"pinyin": "xiàyǔ",
+		"hsk": 1,
+		"senses": [
+			"to rain"
+		],
+		"emoji": "🌧️",
+		"phrase": "weather-2"
+	},
+	{
+		"id": "yu3-雨",
+		"trad": "雨",
+		"simp": "雨",
+		"pinyin": "yǔ",
+		"hsk": 1,
+		"senses": [
+			"rain"
+		],
+		"emoji": "☔",
+		"phrase": "weather-example-3"
+	},
+	{
+		"id": "xue3-雪",
+		"trad": "雪",
+		"simp": "雪",
+		"pinyin": "xuě",
+		"hsk": 1,
+		"senses": [
+			"snow"
+		],
+		"emoji": "❄️",
+		"phrase": "weather-example-4"
+	},
+	{
+		"id": "yu3san3-雨傘",
+		"trad": "雨傘",
+		"simp": "雨伞",
+		"pinyin": "yǔsǎn",
+		"senses": [
+			"umbrella"
+		],
+		"emoji": "☂️",
+		"phrase": "weather-3"
+	},
+	{
+		"id": "sheng1bing4-生病",
+		"trad": "生病",
+		"simp": "生病",
+		"pinyin": "shēngbìng",
+		"hsk": 1,
+		"senses": [
+			"to get sick"
+		],
+		"emoji": "🤒",
+		"phrase": "feeling-sick-1"
+	},
+	{
+		"id": "bing4-病",
+		"trad": "病",
+		"simp": "病",
+		"pinyin": "bìng",
+		"hsk": 1,
+		"senses": [
+			"illness"
+		],
+		"emoji": "🦠",
+		"phrase": "feeling-sick-example-2"
+	},
+	{
+		"id": "bu4shu1fu2-不舒服",
+		"trad": "不舒服",
+		"simp": "不舒服",
+		"pinyin": "bù shūfú",
+		"senses": [
+			"to feel unwell"
+		],
+		"emoji": "🤢",
+		"phrase": "feeling-sick-2"
+	},
+	{
+		"id": "yi1yuan4-醫院",
+		"trad": "醫院",
+		"simp": "医院",
+		"pinyin": "yīyuàn",
+		"hsk": 1,
+		"senses": [
+			"hospital"
+		],
+		"emoji": "🏥",
+		"phrase": "feeling-sick-3"
+	},
+	{
+		"id": "yao4-藥",
+		"trad": "藥",
+		"simp": "药",
+		"pinyin": "yào",
+		"senses": [
+			"medicine"
+		],
+		"emoji": "💊",
+		"phrase": "feeling-sick-4"
+	},
+	{
+		"id": "yi1sheng1-醫生",
+		"trad": "醫生",
+		"simp": "医生",
+		"pinyin": "yīshēng",
+		"hsk": 1,
+		"senses": [
+			"doctor"
+		],
+		"emoji": "🧑‍⚕️",
+		"phrase": "see-a-doctor-1"
+	},
+	{
+		"id": "kan4bing4-看病",
+		"trad": "看病",
+		"simp": "看病",
+		"pinyin": "kànbìng",
+		"hsk": 1,
+		"senses": [
+			"to see a doctor"
+		],
+		"emoji": "🩺",
+		"phrase": "see-a-doctor-example-2"
+	},
+	{
+		"id": "tou2-頭",
+		"trad": "頭",
+		"simp": "头",
+		"pinyin": "tóu",
+		"senses": [
+			"head"
+		],
+		"emoji": "🤕",
+		"phrase": "see-a-doctor-1"
+	},
+	{
+		"id": "tong4-痛",
+		"trad": "痛",
+		"simp": "痛",
+		"pinyin": "tòng",
+		"senses": [
+			"to hurt",
+			"pain"
+		],
+		"emoji": "💥",
+		"phrase": "see-a-doctor-1"
+	},
+	{
+		"id": "ting1jian4-聽見",
+		"trad": "聽見",
+		"simp": "听见",
+		"pinyin": "tīngjiàn",
+		"hsk": 1,
+		"senses": [
+			"to hear"
+		],
+		"emoji": "👂",
+		"phrase": "can-you-hear-me-example-1"
+	},
+	{
+		"id": "wai4-外",
+		"trad": "外",
+		"simp": "外",
+		"pinyin": "wài",
+		"hsk": 1,
+		"senses": [
+			"outside",
+			"foreign"
+		],
+		"emoji": "🌏",
+		"phrase": "can-you-hear-me-example-2"
+	},
+	{
+		"id": "da4sheng1-大聲",
+		"trad": "大聲",
+		"simp": "大声",
+		"pinyin": "dàshēng",
+		"senses": [
+			"loud",
+			"loudly"
+		],
+		"emoji": "📢",
+		"phrase": "can-you-hear-me-2"
+	},
+	{
+		"id": "xie1-些",
+		"trad": "些",
+		"simp": "些",
+		"pinyin": "xiē",
+		"hsk": 1,
+		"senses": [
+			"some",
+			"a few"
+		],
+		"emoji": "🤏",
+		"phrase": "can-you-hear-me-example-4"
+	},
+	{
+		"id": "xia4ci4-下次",
+		"trad": "下次",
+		"simp": "下次",
+		"pinyin": "xiàcì",
+		"senses": [
+			"next time"
+		],
+		"emoji": "🔜",
+		"phrase": "see-you-next-time-3"
+	},
+	{
+		"id": "zhao4pian4-照片",
+		"trad": "照片",
+		"simp": "照片",
+		"pinyin": "zhàopiàn",
+		"senses": [
+			"photo"
+		],
+		"emoji": "📷",
+		"phrase": "see-you-next-time-4"
+	},
+	{
+		"id": "pai1-拍",
+		"trad": "拍",
+		"simp": "拍",
+		"pinyin": "pāi",
+		"senses": [
+			"to take (a photo)"
+		],
+		"emoji": "📸",
+		"phrase": "see-you-next-time-4"
+	},
+	{
+		"id": "kai1xin1-開心",
+		"trad": "開心",
+		"simp": "开心",
+		"pinyin": "kāixīn",
+		"senses": [
+			"happy",
+			"having fun"
+		],
+		"emoji": "🥳",
+		"phrase": "see-you-next-time-2"
+	}
+]

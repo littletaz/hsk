@@ -1,0 +1,90 @@
+{
+	"id": "take-a-taxi",
+	"situation": "Getting around",
+	"title": "Take a taxi",
+	"goal": "Tell a driver where to go.",
+	"setting": "You get into a taxi.",
+	"partner": "The driver",
+	"newWords": [
+		"ji4cheng2che1-計程車",
+		"che1-車",
+		"kai1-開",
+		"kai1che1-開車",
+		"zhan4-站"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"qu4-去",
+		"na3li3-哪裡",
+		"dao4-到"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "take-a-taxi-1"
+		},
+		{
+			"who": "me",
+			"phrase": "take-a-taxi-2"
+		},
+		{
+			"who": "them",
+			"phrase": "take-a-taxi-3"
+		},
+		{
+			"who": "me",
+			"phrase": "take-a-taxi-4"
+		},
+		{
+			"who": "them",
+			"phrase": "table-for-two-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "kai1-開",
+				"text": "Listen for kāi (to drive). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "take-a-taxi-2",
+			"replies": [
+				{
+					"phrase": "take-a-taxi-3",
+					"outcome": "There is some traffic"
+				},
+				{
+					"phrase": "take-a-taxi-reply-2",
+					"outcome": "They ask which side"
+				},
+				{
+					"phrase": "take-a-taxi-reply-3",
+					"outcome": "They ask if you're in a hurry"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

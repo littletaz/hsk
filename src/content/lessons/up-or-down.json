@@ -1,0 +1,89 @@
+{
+	"id": "up-or-down",
+	"situation": "Getting around",
+	"title": "Up or down?",
+	"goal": "Find the right floor and the exit.",
+	"setting": "You're lost in a department store.",
+	"partner": "The guard",
+	"newWords": [
+		"shang4-上",
+		"xia4-下",
+		"wai4mian4-外面",
+		"chu1kou3-出口"
+	],
+	"recallWords": [
+		"qing3wen4-請問",
+		"zai4-在",
+		"na3li3-哪裡",
+		"yi1-一"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "up-or-down-1"
+		},
+		{
+			"who": "them",
+			"phrase": "up-or-down-2"
+		},
+		{
+			"who": "me",
+			"phrase": "up-or-down-3"
+		},
+		{
+			"who": "them",
+			"phrase": "front-back-reply-2"
+		},
+		{
+			"who": "me",
+			"phrase": "be-polite-4"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "wai4mian4-外面",
+				"text": "Listen for wàimiàn (outside). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "up-or-down-1",
+			"replies": [
+				{
+					"phrase": "up-or-down-2",
+					"outcome": "You go down"
+				},
+				{
+					"phrase": "up-or-down-reply-2",
+					"outcome": "You go up"
+				},
+				{
+					"phrase": "up-or-down-reply-3",
+					"outcome": "You're already there"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

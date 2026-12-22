@@ -1,0 +1,89 @@
+{
+	"id": "i-cook",
+	"situation": "What I like",
+	"title": "I can cook",
+	"goal": "Talk about cooking.",
+	"setting": "You talk about food with a friend.",
+	"partner": "A friend",
+	"newWords": [
+		"zuo4-做",
+		"zuo4fan4-做飯",
+		"wan3can1-晚餐",
+		"ji1rou4-雞肉"
+	],
+	"recallWords": [
+		"ni3-你",
+		"hui4-會",
+		"ma-嗎",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "i-cook-1"
+		},
+		{
+			"who": "me",
+			"phrase": "i-cook-2"
+		},
+		{
+			"who": "them",
+			"phrase": "i-cook-3"
+		},
+		{
+			"who": "me",
+			"phrase": "i-cook-4"
+		},
+		{
+			"who": "them",
+			"phrase": "i-cook-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "wan3can1-晚餐",
+				"text": "Listen for wǎncān (dinner). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "i-cook-2",
+			"replies": [
+				{
+					"phrase": "i-cook-3",
+					"outcome": "They ask about dinner"
+				},
+				{
+					"phrase": "i-cook-reply-2",
+					"outcome": "They can't cook"
+				},
+				{
+					"phrase": "i-cook-reply-3",
+					"outcome": "They invite themselves"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

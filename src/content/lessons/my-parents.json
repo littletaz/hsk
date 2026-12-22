@@ -1,0 +1,89 @@
+{
+	"id": "my-parents",
+	"situation": "Family",
+	"title": "My family",
+	"goal": "Talk about your family.",
+	"setting": "A friend asks about your family.",
+	"partner": "A friend",
+	"newWords": [
+		"ba4ba-爸爸",
+		"ma1ma-媽媽",
+		"jia1ren2-家人",
+		"kou3-口"
+	],
+	"recallWords": [
+		"ni3-你",
+		"jia1-家",
+		"you3-有",
+		"ji3-幾"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "my-parents-1"
+		},
+		{
+			"who": "me",
+			"phrase": "my-parents-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-parents-3"
+		},
+		{
+			"who": "me",
+			"phrase": "my-parents-4"
+		},
+		{
+			"who": "them",
+			"phrase": "my-parents-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ba4ba-爸爸",
+				"text": "Listen for bàba (dad). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "my-parents-2",
+			"replies": [
+				{
+					"phrase": "my-parents-3",
+					"outcome": "They ask if your family is in Taiwan"
+				},
+				{
+					"phrase": "my-parents-reply-2",
+					"outcome": "They talk about their family"
+				},
+				{
+					"phrase": "my-parents-reply-3",
+					"outcome": "They ask about your dad's job"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

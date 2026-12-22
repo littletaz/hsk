@@ -1,0 +1,93 @@
+{
+	"id": "its-tasty",
+	"situation": "Ordering",
+	"title": "It's delicious",
+	"goal": "Say that the food is good, or too much of something.",
+	"setting": "The owner asks if you like the food.",
+	"partner": "The owner",
+	"newWords": [
+		"hao3chi1-好吃",
+		"hen3-很",
+		"tai4-太",
+		"le-了"
+	],
+	"recallWords": [
+		"ma-嗎",
+		"hai2-還",
+		"yao4-要",
+		"fan4-飯"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "its-tasty-1"
+		},
+		{
+			"who": "me",
+			"phrase": "its-tasty-2"
+		},
+		{
+			"who": "them",
+			"phrase": "its-tasty-3"
+		},
+		{
+			"who": "me",
+			"phrase": "its-tasty-4"
+		},
+		{
+			"who": "them",
+			"phrase": "its-tasty-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "hen3-很",
+				"text": "Listen for hěn (very). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "its-tasty-2",
+			"replies": [
+				{
+					"phrase": "its-tasty-3",
+					"outcome": "They offer more rice"
+				},
+				{
+					"phrase": "its-tasty-reply-2",
+					"outcome": "They ask if it's too much"
+				},
+				{
+					"phrase": "its-tasty-reply-3",
+					"outcome": "They ask if it's too spicy"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "its-tasty-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

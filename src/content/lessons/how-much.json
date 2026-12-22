@@ -1,0 +1,93 @@
+{
+	"id": "how-much",
+	"situation": "Basics",
+	"title": "How much is it?",
+	"goal": "Ask a price and understand it.",
+	"setting": "You want to buy something at a market.",
+	"partner": "The seller",
+	"newWords": [
+		"duo1shao3-多少",
+		"qian2-錢",
+		"kuai4-塊",
+		"bai3-百"
+	],
+	"recallWords": [
+		"zhe4ge-這個",
+		"yi1-一",
+		"na4ge-那個",
+		"ba1-八"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "how-much-1"
+		},
+		{
+			"who": "them",
+			"phrase": "how-much-2"
+		},
+		{
+			"who": "me",
+			"phrase": "this-one-3"
+		},
+		{
+			"who": "them",
+			"phrase": "how-much-4"
+		},
+		{
+			"who": "me",
+			"phrase": "this-one-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "duo1shao3-多少",
+				"text": "Listen for duōshǎo (how many). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "how-much-1",
+			"replies": [
+				{
+					"phrase": "how-much-2",
+					"outcome": "It costs 100"
+				},
+				{
+					"phrase": "how-much-reply-2",
+					"outcome": "It costs 50"
+				},
+				{
+					"phrase": "how-much-reply-3",
+					"outcome": "It costs 300"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "how-much-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

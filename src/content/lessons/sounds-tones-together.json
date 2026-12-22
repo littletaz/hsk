@@ -1,0 +1,98 @@
+{
+	"id": "sounds-tones-together",
+	"situation": "First sounds",
+	"title": "Tones together",
+	"goal": "Hear two tones side by side, as in real words.",
+	"newWords": [],
+	"recallWords": [],
+	"dialogue": [],
+	"steps": [
+		{
+			"type": "sounds",
+			"title": "Tones move together",
+			"text": "Tones change when they meet. Just copy the voice.",
+			"items": [
+				{
+					"trad": "你好",
+					"pinyin": "nǐ hǎo",
+					"label": "Hello. The first tone goes up"
+				},
+				{
+					"trad": "謝謝",
+					"pinyin": "xièxie",
+					"label": "Thank you. The end is light"
+				},
+				{
+					"trad": "不是",
+					"pinyin": "bú shì",
+					"label": "No. bù goes up here"
+				},
+				{
+					"trad": "一個",
+					"pinyin": "yí ge",
+					"label": "One. yī changes too"
+				}
+			]
+		},
+		{
+			"type": "sounds",
+			"title": "Do not mix them up",
+			"text": "In Taiwan, these pairs matter every day.",
+			"items": [
+				{
+					"trad": "買",
+					"pinyin": "mǎi",
+					"label": "to buy"
+				},
+				{
+					"trad": "賣",
+					"pinyin": "mài",
+					"label": "to sell"
+				},
+				{
+					"trad": "水餃",
+					"pinyin": "shuǐjiǎo",
+					"label": "dumplings"
+				},
+				{
+					"trad": "睡覺",
+					"pinyin": "shuìjiào",
+					"label": "to sleep"
+				}
+			]
+		},
+		{
+			"type": "tell",
+			"title": "Buy or sell?",
+			"items": [
+				{
+					"trad": "買",
+					"pinyin": "mǎi",
+					"label": "to buy"
+				},
+				{
+					"trad": "賣",
+					"pinyin": "mài",
+					"label": "to sell"
+				},
+				{
+					"trad": "水餃",
+					"pinyin": "shuǐjiǎo",
+					"label": "dumplings"
+				},
+				{
+					"trad": "睡覺",
+					"pinyin": "shuìjiào",
+					"label": "to sleep"
+				}
+			]
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

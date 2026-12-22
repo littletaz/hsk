@@ -1,0 +1,6688 @@
+[
+	{
+		"id": "what-to-drink",
+		"trad": "你好，要喝什麼？",
+		"pinyin": "Nǐ hǎo, yào hē shénme?",
+		"en": "Hi, what would you like to drink?",
+		"words": [
+			"hao3-好",
+			"yao4-要"
+		]
+	},
+	{
+		"id": "order-bubble-tea",
+		"trad": "我要一杯珍珠奶茶。",
+		"pinyin": "Wǒ yào yì bēi zhēnzhū nǎichá.",
+		"en": "I'd like a bubble tea.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"yi1-一",
+			"cha2-茶"
+		]
+	},
+	{
+		"id": "sweetness-ice",
+		"trad": "甜度冰塊？",
+		"pinyin": "Tiándù bīngkuài?",
+		"en": "How much sugar and ice?",
+		"words": []
+	},
+	{
+		"id": "half-sugar-less-ice",
+		"trad": "半糖少冰。",
+		"pinyin": "Bàn táng shǎo bīng.",
+		"en": "Half sugar, less ice.",
+		"words": [
+			"ban4-半",
+			"shao3-少"
+		]
+	},
+	{
+		"id": "sixty-dollars",
+		"trad": "這樣六十塊。",
+		"pinyin": "Zhèyàng liùshí kuài.",
+		"en": "That's 60 dollars.",
+		"words": []
+	},
+	{
+		"id": "ok-thanks",
+		"trad": "好，謝謝！",
+		"pinyin": "Hǎo, xièxie!",
+		"en": "OK, thank you!",
+		"words": [
+			"hao3-好",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "half-sugar",
+		"trad": "半糖",
+		"pinyin": "bàn táng",
+		"en": "half sugar",
+		"words": [
+			"ban4-半"
+		]
+	},
+	{
+		"id": "less-ice",
+		"trad": "少冰",
+		"pinyin": "shǎo bīng",
+		"en": "less ice",
+		"words": [
+			"shao3-少"
+		]
+	},
+	{
+		"id": "no-more-pearls",
+		"trad": "沒有珍珠了。",
+		"pinyin": "Méiyǒu zhēnzhū le.",
+		"en": "There are no more pearls.",
+		"words": [
+			"mei2you3-沒有"
+		]
+	},
+	{
+		"id": "medium-or-large",
+		"trad": "要中杯還是大杯？",
+		"pinyin": "Yào zhōng bēi háishì dà bēi?",
+		"en": "Medium or large?",
+		"words": [
+			"yao4-要",
+			"da4-大"
+		]
+	},
+	{
+		"id": "ok-wait",
+		"trad": "好，等一下喔。",
+		"pinyin": "Hǎo, děng yíxià o.",
+		"en": "OK, one moment.",
+		"words": [
+			"hao3-好"
+		]
+	},
+	{
+		"id": "order-bubble-tea-casual",
+		"trad": "一杯珍奶，半糖少冰。",
+		"pinyin": "Yì bēi zhēnnǎi, bàn táng shǎo bīng.",
+		"en": "One bubble tea, half sugar, less ice.",
+		"words": [
+			"yi1-一",
+			"ban4-半",
+			"shao3-少"
+		],
+		"register": "casual",
+		"note": "The short way regulars order. 珍奶 is short for 珍珠奶茶. Fine with shop staff and friends."
+	},
+	{
+		"id": "say-hello-1",
+		"trad": "你好！",
+		"pinyin": "Nǐ hǎo!",
+		"en": "Hello!",
+		"words": [
+			"ni3hao3-你好"
+		]
+	},
+	{
+		"id": "say-hello-3",
+		"trad": "這個好嗎？",
+		"pinyin": "Zhège hǎo ma?",
+		"en": "Is this one OK?",
+		"words": [
+			"zhe4ge-這個",
+			"hao3-好",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "say-hello-5",
+		"trad": "再見！",
+		"pinyin": "Zàijiàn!",
+		"en": "Goodbye!",
+		"words": [
+			"zai4jian4-再見"
+		]
+	},
+	{
+		"id": "say-hello-reply-2",
+		"trad": "謝謝！",
+		"pinyin": "Xièxie!",
+		"en": "Thank you!",
+		"words": [
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "say-hello-reply-3",
+		"trad": "好！",
+		"pinyin": "Hǎo!",
+		"en": "OK!",
+		"words": [
+			"hao3-好"
+		]
+	},
+	{
+		"id": "say-hello-casual",
+		"trad": "掰掰！",
+		"pinyin": "Bāibāi!",
+		"en": "Bye-bye!",
+		"words": [],
+		"register": "casual",
+		"note": "From the English \"bye-bye\". Everyone says it in Taiwan, in shops too."
+	},
+	{
+		"id": "be-polite-1",
+		"trad": "對不起！",
+		"pinyin": "Duìbùqǐ!",
+		"en": "Sorry!",
+		"words": [
+			"dui4bu4qi3-對不起"
+		]
+	},
+	{
+		"id": "be-polite-2",
+		"trad": "沒關係。",
+		"pinyin": "Méi guānxi.",
+		"en": "It's okay.",
+		"words": [
+			"mei2guan1xi-沒關係"
+		]
+	},
+	{
+		"id": "be-polite-3",
+		"trad": "請坐。",
+		"pinyin": "Qǐng zuò.",
+		"en": "Please sit.",
+		"words": [
+			"qing3-請",
+			"zuo4-坐"
+		]
+	},
+	{
+		"id": "be-polite-4",
+		"trad": "謝謝你！",
+		"pinyin": "Xièxie nǐ!",
+		"en": "Thank you!",
+		"words": [
+			"xie4xie-謝謝",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "be-polite-5",
+		"trad": "不客氣。",
+		"pinyin": "Bú kèqì.",
+		"en": "You're welcome.",
+		"words": [
+			"bu2ke4qi4-不客氣"
+		]
+	},
+	{
+		"id": "be-polite-reply-2",
+		"trad": "你還好嗎？",
+		"pinyin": "Nǐ hái hǎo ma?",
+		"en": "Are you all right?",
+		"words": [
+			"ni3-你",
+			"hai2-還",
+			"hao3-好",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "be-polite-reply-3",
+		"trad": "小心！",
+		"pinyin": "Xiǎoxīn!",
+		"en": "Careful!",
+		"words": [
+			"xiao3-小"
+		]
+	},
+	{
+		"id": "be-polite-casual",
+		"trad": "不好意思。",
+		"pinyin": "Bùhǎoyìsi.",
+		"en": "Excuse me, sorry.",
+		"words": [
+			"bu4-不",
+			"hao3-好"
+		],
+		"register": "casual",
+		"note": "The everyday \"sorry\" in Taiwan, for small things or to get attention. Fine with everyone."
+	},
+	{
+		"id": "yes-no-1",
+		"trad": "你是老師嗎？",
+		"pinyin": "Nǐ shì lǎoshī ma?",
+		"en": "Are you a teacher?",
+		"words": [
+			"ni3-你",
+			"shi4-是",
+			"lao3shi1-老師",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "yes-no-2",
+		"trad": "不是。",
+		"pinyin": "Bú shì.",
+		"en": "No, I'm not.",
+		"words": [
+			"bu4-不",
+			"shi4-是"
+		]
+	},
+	{
+		"id": "yes-no-3",
+		"trad": "你是學生嗎？",
+		"pinyin": "Nǐ shì xuéshēng ma?",
+		"en": "Are you a student?",
+		"words": [
+			"ni3-你",
+			"shi4-是",
+			"xue2sheng1-學生",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "yes-no-4",
+		"trad": "是，我是學生。",
+		"pinyin": "Shì, wǒ shì xuéshēng.",
+		"en": "Yes, I'm a student.",
+		"words": [
+			"shi4-是",
+			"wo3-我",
+			"xue2sheng1-學生"
+		]
+	},
+	{
+		"id": "yes-no-5",
+		"trad": "我也是！",
+		"pinyin": "Wǒ yě shì!",
+		"en": "Me too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"shi4-是"
+		]
+	},
+	{
+		"id": "yes-no-reply-2",
+		"trad": "我不是。",
+		"pinyin": "Wǒ bú shì.",
+		"en": "I'm not.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"shi4-是"
+		]
+	},
+	{
+		"id": "yes-no-reply-3",
+		"trad": "我是老師。",
+		"pinyin": "Wǒ shì lǎoshī.",
+		"en": "I'm a teacher.",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"lao3shi1-老師"
+		]
+	},
+	{
+		"id": "this-that-1",
+		"trad": "你好，這是什麼？",
+		"pinyin": "Nǐ hǎo, zhè shì shénme?",
+		"en": "Hello, what is this?",
+		"words": [
+			"ni3hao3-你好",
+			"zhe4-這",
+			"shi4-是",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "this-that-2",
+		"trad": "這是茶。",
+		"pinyin": "Zhè shì chá.",
+		"en": "This is tea.",
+		"words": [
+			"zhe4-這",
+			"shi4-是",
+			"cha2-茶"
+		]
+	},
+	{
+		"id": "this-that-3",
+		"trad": "那也是茶嗎？",
+		"pinyin": "Nà yě shì chá ma?",
+		"en": "Is that tea too?",
+		"words": [
+			"na4-那",
+			"ye3-也",
+			"shi4-是",
+			"cha2-茶",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "this-that-4",
+		"trad": "對，也是茶。",
+		"pinyin": "Duì, yě shì chá.",
+		"en": "Right, it's tea too.",
+		"words": [
+			"dui4-對",
+			"ye3-也",
+			"shi4-是",
+			"cha2-茶"
+		]
+	},
+	{
+		"id": "this-that-reply-2",
+		"trad": "這是水。",
+		"pinyin": "Zhè shì shuǐ.",
+		"en": "This is water.",
+		"words": [
+			"zhe4-這",
+			"shi4-是",
+			"shui3-水"
+		]
+	},
+	{
+		"id": "this-that-reply-3",
+		"trad": "這是蛋。",
+		"pinyin": "Zhè shì dàn.",
+		"en": "This is egg.",
+		"words": [
+			"zhe4-這",
+			"shi4-是",
+			"dan4-蛋"
+		]
+	},
+	{
+		"id": "this-that-casual",
+		"trad": "對啊。",
+		"pinyin": "Duì a.",
+		"en": "Yeah, that's right.",
+		"words": [
+			"dui4-對"
+		],
+		"register": "casual",
+		"note": "A relaxed \"yes\". Fine with friends and shop staff."
+	},
+	{
+		"id": "this-one-1",
+		"trad": "你好，有這個嗎？",
+		"pinyin": "Nǐ hǎo, yǒu zhège ma?",
+		"en": "Hello, do you have this one?",
+		"words": [
+			"ni3hao3-你好",
+			"you3-有",
+			"zhe4ge-這個",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "this-one-2",
+		"trad": "沒有，不好意思。",
+		"pinyin": "Méiyǒu, bùhǎoyìsi.",
+		"en": "No, sorry.",
+		"words": [
+			"mei2you3-沒有",
+			"bu4-不",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "this-one-3",
+		"trad": "那個呢？",
+		"pinyin": "Nàge ne?",
+		"en": "And that one?",
+		"words": [
+			"na4ge-那個",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "this-one-4",
+		"trad": "有！",
+		"pinyin": "Yǒu!",
+		"en": "Yes, we do!",
+		"words": [
+			"you3-有"
+		]
+	},
+	{
+		"id": "this-one-5",
+		"trad": "好，我要那個。",
+		"pinyin": "Hǎo, wǒ yào nàge.",
+		"en": "OK, I want that one.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"yao4-要",
+			"na4ge-那個"
+		]
+	},
+	{
+		"id": "this-one-reply-2",
+		"trad": "有，請等一下。",
+		"pinyin": "Yǒu, qǐng děng yíxià.",
+		"en": "Yes, one moment please.",
+		"words": [
+			"you3-有",
+			"qing3-請",
+			"deng3-等",
+			"yi2xia4-一下"
+		]
+	},
+	{
+		"id": "this-one-reply-3",
+		"trad": "有，在那裡。",
+		"pinyin": "Yǒu, zài nàlǐ.",
+		"en": "Yes, it's over there.",
+		"words": [
+			"you3-有",
+			"zai4-在",
+			"na4li3-那裡"
+		]
+	},
+	{
+		"id": "numbers-1-5-1",
+		"trad": "你好，要三個嗎？",
+		"pinyin": "Nǐ hǎo, yào sān ge ma?",
+		"en": "Hello, do you want three?",
+		"words": [
+			"ni3hao3-你好",
+			"yao4-要",
+			"san1-三",
+			"ge-個",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "numbers-1-5-2",
+		"trad": "不是，四個。",
+		"pinyin": "Bú shì, sì ge.",
+		"en": "No, four.",
+		"words": [
+			"bu4-不",
+			"shi4-是",
+			"si4-四",
+			"ge-個"
+		]
+	},
+	{
+		"id": "numbers-1-5-3",
+		"trad": "四個，好。",
+		"pinyin": "Sì ge, hǎo.",
+		"en": "Four, OK.",
+		"words": [
+			"si4-四",
+			"ge-個",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "numbers-1-5-4",
+		"trad": "這個，一個。",
+		"pinyin": "Zhège, yí ge.",
+		"en": "And one of this.",
+		"words": [
+			"zhe4ge-這個",
+			"yi1-一",
+			"ge-個"
+		]
+	},
+	{
+		"id": "numbers-1-5-5",
+		"trad": "好，謝謝。",
+		"pinyin": "Hǎo, xièxie.",
+		"en": "OK, thank you.",
+		"words": [
+			"hao3-好",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "numbers-1-5-example-2",
+		"trad": "一、二、三！",
+		"pinyin": "Yī, èr, sān!",
+		"en": "One, two, three!",
+		"words": [
+			"yi1-一",
+			"er4-二",
+			"san1-三"
+		]
+	},
+	{
+		"id": "numbers-1-5-example-5",
+		"trad": "五個，謝謝。",
+		"pinyin": "Wǔ ge, xièxie.",
+		"en": "Five, thank you.",
+		"words": [
+			"wu3-五",
+			"ge-個",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "numbers-1-5-reply-2",
+		"trad": "只有三個喔。",
+		"pinyin": "Zhǐ yǒu sān ge o.",
+		"en": "There are only three.",
+		"words": [
+			"you3-有",
+			"san1-三",
+			"ge-個"
+		]
+	},
+	{
+		"id": "numbers-1-5-reply-3",
+		"trad": "這個嗎？",
+		"pinyin": "Zhège ma?",
+		"en": "This one?",
+		"words": [
+			"zhe4ge-這個",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "numbers-6-10-1",
+		"trad": "八號！",
+		"pinyin": "Bā hào!",
+		"en": "Number eight!",
+		"words": [
+			"ba1-八",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "numbers-6-10-2",
+		"trad": "我是六號。",
+		"pinyin": "Wǒ shì liù hào.",
+		"en": "I'm number six.",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"liu4-六",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "numbers-6-10-3",
+		"trad": "六號，請等一下。",
+		"pinyin": "Liù hào, qǐng děng yíxià.",
+		"en": "Number six, one moment please.",
+		"words": [
+			"liu4-六",
+			"hao4-號",
+			"qing3-請",
+			"deng3-等",
+			"yi2xia4-一下"
+		]
+	},
+	{
+		"id": "numbers-6-10-5",
+		"trad": "十號！",
+		"pinyin": "Shí hào!",
+		"en": "Number ten!",
+		"words": [
+			"shi2-十",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "numbers-6-10-example-2",
+		"trad": "七號",
+		"pinyin": "qī hào",
+		"en": "number seven",
+		"words": [
+			"qi1-七",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "numbers-6-10-example-4",
+		"trad": "九號",
+		"pinyin": "jiǔ hào",
+		"en": "number nine",
+		"words": [
+			"jiu3-九",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "numbers-6-10-reply-2",
+		"trad": "六號，好了！",
+		"pinyin": "Liù hào, hǎo le!",
+		"en": "Number six, it's ready!",
+		"words": [
+			"liu4-六",
+			"hao4-號",
+			"hao3-好",
+			"le-了"
+		]
+	},
+	{
+		"id": "numbers-6-10-reply-3",
+		"trad": "你是十號。",
+		"pinyin": "Nǐ shì shí hào.",
+		"en": "You are number ten.",
+		"words": [
+			"ni3-你",
+			"shi4-是",
+			"shi2-十",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "how-much-1",
+		"trad": "這個多少錢？",
+		"pinyin": "Zhège duōshǎo qián?",
+		"en": "How much is this one?",
+		"words": [
+			"zhe4ge-這個",
+			"duo1shao3-多少",
+			"qian2-錢"
+		]
+	},
+	{
+		"id": "how-much-2",
+		"trad": "一百塊。",
+		"pinyin": "Yìbǎi kuài.",
+		"en": "One hundred dollars.",
+		"words": [
+			"yi1-一",
+			"bai3-百",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "how-much-4",
+		"trad": "八十塊。",
+		"pinyin": "Bāshí kuài.",
+		"en": "Eighty dollars.",
+		"words": [
+			"ba1-八",
+			"shi2-十",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "how-much-reply-2",
+		"trad": "五十塊。",
+		"pinyin": "Wǔshí kuài.",
+		"en": "Fifty dollars.",
+		"words": [
+			"wu3-五",
+			"shi2-十",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "how-much-reply-3",
+		"trad": "三百塊。",
+		"pinyin": "Sānbǎi kuài.",
+		"en": "Three hundred dollars.",
+		"words": [
+			"san1-三",
+			"bai3-百",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "how-much-casual",
+		"trad": "一共多少？",
+		"pinyin": "Yígòng duōshǎo?",
+		"en": "How much in total?",
+		"words": [
+			"yi1-一",
+			"duo1shao3-多少"
+		],
+		"register": "casual",
+		"note": "Short and normal at a till. The word for money is left out."
+	},
+	{
+		"id": "not-want-1",
+		"trad": "要袋子嗎？",
+		"pinyin": "Yào dàizi ma?",
+		"en": "Do you want a bag?",
+		"words": [
+			"yao4-要",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "not-want-2",
+		"trad": "不要，謝謝。",
+		"pinyin": "Búyào, xièxie.",
+		"en": "No, thank you.",
+		"words": [
+			"bu2yao4-不要",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "not-want-3",
+		"trad": "還要什麼嗎？",
+		"pinyin": "Hái yào shénme ma?",
+		"en": "Would you like anything else?",
+		"words": [
+			"hai2-還",
+			"yao4-要",
+			"shen2me-什麼",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "not-want-4",
+		"trad": "我可以看一下嗎？",
+		"pinyin": "Wǒ kěyǐ kàn yíxià ma?",
+		"en": "Can I have a quick look?",
+		"words": [
+			"wo3-我",
+			"ke3yi3-可以",
+			"kan4-看",
+			"yi2xia4-一下",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "not-want-5",
+		"trad": "可以，沒問題。",
+		"pinyin": "Kěyǐ, méi wèntí.",
+		"en": "Yes, no problem.",
+		"words": [
+			"ke3yi3-可以",
+			"wen4ti2-問題"
+		]
+	},
+	{
+		"id": "not-want-reply-2",
+		"trad": "五十塊，謝謝。",
+		"pinyin": "Wǔshí kuài, xièxie.",
+		"en": "Fifty dollars, thank you.",
+		"words": [
+			"wu3-五",
+			"shi2-十",
+			"kuai4-塊",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "not-want-reply-3",
+		"trad": "請等一下。",
+		"pinyin": "Qǐng děng yíxià.",
+		"en": "One moment please.",
+		"words": [
+			"qing3-請",
+			"deng3-等",
+			"yi2xia4-一下"
+		]
+	},
+	{
+		"id": "not-want-casual",
+		"trad": "不用，謝謝。",
+		"pinyin": "Búyòng, xièxie.",
+		"en": "No need, thanks.",
+		"words": [
+			"bu4-不",
+			"xie4xie-謝謝"
+		],
+		"register": "casual",
+		"note": "The softest way to refuse a bag or a receipt. Fine with everyone."
+	},
+	{
+		"id": "speak-chinese-1",
+		"trad": "你會說中文嗎？",
+		"pinyin": "Nǐ huì shuō Zhōngwén ma?",
+		"en": "Can you speak Chinese?",
+		"words": [
+			"ni3-你",
+			"hui4-會",
+			"shuo1-說",
+			"zhong1wen2-中文",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "speak-chinese-2",
+		"trad": "會一點。",
+		"pinyin": "Huì yìdiǎn.",
+		"en": "A little.",
+		"words": [
+			"hui4-會",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "speak-chinese-3",
+		"trad": "你是哪國人？",
+		"pinyin": "Nǐ shì nǎ guó rén?",
+		"en": "Which country are you from?",
+		"words": [
+			"ni3-你",
+			"shi4-是",
+			"na3-哪",
+			"guo2-國",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "speak-chinese-4",
+		"trad": "不好意思，請再說一次。",
+		"pinyin": "Bùhǎoyìsi, qǐng zài shuō yí cì.",
+		"en": "Sorry, please say it again.",
+		"words": [
+			"bu4-不",
+			"hao3-好",
+			"qing3-請",
+			"zai4-再",
+			"shuo1-說",
+			"yi1-一"
+		]
+	},
+	{
+		"id": "speak-chinese-5",
+		"trad": "好，沒關係。",
+		"pinyin": "Hǎo, méi guānxi.",
+		"en": "OK, no problem.",
+		"words": [
+			"hao3-好",
+			"mei2guan1xi-沒關係"
+		]
+	},
+	{
+		"id": "speak-chinese-reply-2",
+		"trad": "你說什麼？",
+		"pinyin": "Nǐ shuō shénme?",
+		"en": "What did you say?",
+		"words": [
+			"ni3-你",
+			"shuo1-說",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "speak-chinese-reply-3",
+		"trad": "你會說英文嗎？",
+		"pinyin": "Nǐ huì shuō Yīngwén ma?",
+		"en": "Can you speak English?",
+		"words": [
+			"ni3-你",
+			"hui4-會",
+			"shuo1-說",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "speak-chinese-casual",
+		"trad": "蛤？",
+		"pinyin": "Há?",
+		"en": "Huh? What?",
+		"words": [],
+		"register": "casual",
+		"note": "Taiwan's \"huh?\" when you didn't hear. Only with friends, it sounds rude to strangers."
+	},
+	{
+		"id": "order-noodles-1",
+		"trad": "你好，要吃什麼？",
+		"pinyin": "Nǐ hǎo, yào chī shénme?",
+		"en": "Hello, what would you like to eat?",
+		"words": [
+			"ni3hao3-你好",
+			"yao4-要",
+			"chi1-吃",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "order-noodles-2",
+		"trad": "我要一碗牛肉麵。",
+		"pinyin": "Wǒ yào yì wǎn niúròumiàn.",
+		"en": "I'd like a bowl of beef noodles.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"yi1-一",
+			"mian4-麵"
+		]
+	},
+	{
+		"id": "order-noodles-3",
+		"trad": "要喝什麼嗎？",
+		"pinyin": "Yào hē shénme ma?",
+		"en": "Would you like something to drink?",
+		"words": [
+			"yao4-要",
+			"he1-喝",
+			"shen2me-什麼",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "order-noodles-4",
+		"trad": "有水嗎？",
+		"pinyin": "Yǒu shuǐ ma?",
+		"en": "Is there water?",
+		"words": [
+			"you3-有",
+			"shui3-水",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "order-noodles-reply-2",
+		"trad": "牛肉麵沒有了。",
+		"pinyin": "Niúròumiàn méiyǒu le.",
+		"en": "The beef noodles are sold out.",
+		"words": [
+			"mian4-麵",
+			"mei2you3-沒有",
+			"le-了"
+		]
+	},
+	{
+		"id": "order-noodles-reply-3",
+		"trad": "要大碗的嗎？",
+		"pinyin": "Yào dà wǎn de ma?",
+		"en": "Do you want the large bowl?",
+		"words": [
+			"yao4-要",
+			"da4-大",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "how-many-1",
+		"trad": "我要包子。",
+		"pinyin": "Wǒ yào bāozi.",
+		"en": "I'd like some buns.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"bao1zi-包子"
+		]
+	},
+	{
+		"id": "how-many-2",
+		"trad": "要幾個？",
+		"pinyin": "Yào jǐ ge?",
+		"en": "How many do you want?",
+		"words": [
+			"yao4-要",
+			"ji3-幾",
+			"ge-個"
+		]
+	},
+	{
+		"id": "how-many-3",
+		"trad": "兩個。",
+		"pinyin": "Liǎng ge.",
+		"en": "Two.",
+		"words": [
+			"liang3-兩",
+			"ge-個"
+		]
+	},
+	{
+		"id": "how-many-4",
+		"trad": "四十塊。",
+		"pinyin": "Sìshí kuài.",
+		"en": "Forty dollars.",
+		"words": [
+			"si4-四",
+			"shi2-十",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "how-many-reply-2",
+		"trad": "包子沒有了。",
+		"pinyin": "Bāozi méiyǒu le.",
+		"en": "There are no more buns.",
+		"words": [
+			"bao1zi-包子",
+			"mei2you3-沒有",
+			"le-了"
+		]
+	},
+	{
+		"id": "how-many-reply-3",
+		"trad": "要等五分鐘喔。",
+		"pinyin": "Yào děng wǔ fēnzhōng o.",
+		"en": "It takes five minutes.",
+		"words": [
+			"yao4-要",
+			"deng3-等",
+			"wu3-五",
+			"fen1zhong1-分鐘"
+		]
+	},
+	{
+		"id": "breakfast-1",
+		"trad": "早！吃什麼？",
+		"pinyin": "Zǎo! Chī shénme?",
+		"en": "Morning! What will you eat?",
+		"words": [
+			"zao3-早",
+			"chi1-吃",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "breakfast-2",
+		"trad": "一個蛋餅。",
+		"pinyin": "Yí ge dànbǐng.",
+		"en": "One egg pancake roll.",
+		"words": [
+			"yi1-一",
+			"ge-個",
+			"dan4-蛋"
+		]
+	},
+	{
+		"id": "breakfast-3",
+		"trad": "喝什麼？",
+		"pinyin": "Hē shénme?",
+		"en": "And to drink?",
+		"words": [
+			"he1-喝",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "breakfast-4",
+		"trad": "熱牛奶。",
+		"pinyin": "Rè niúnǎi.",
+		"en": "Hot milk.",
+		"words": [
+			"re4-熱",
+			"niu2nai3-牛奶"
+		]
+	},
+	{
+		"id": "breakfast-5",
+		"trad": "好，請等一下。",
+		"pinyin": "Hǎo, qǐng děng yíxià.",
+		"en": "OK, one moment please.",
+		"words": [
+			"hao3-好",
+			"qing3-請",
+			"deng3-等",
+			"yi2xia4-一下"
+		]
+	},
+	{
+		"id": "breakfast-example-1",
+		"trad": "我要吃早餐。",
+		"pinyin": "Wǒ yào chī zǎocān.",
+		"en": "I want to eat breakfast.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"chi1-吃",
+			"zao3can1-早餐"
+		]
+	},
+	{
+		"id": "breakfast-example-4",
+		"trad": "今天很冷。",
+		"pinyin": "Jīntiān hěn lěng.",
+		"en": "It's cold today.",
+		"words": [
+			"jin1tian1-今天",
+			"hen3-很",
+			"leng3-冷"
+		]
+	},
+	{
+		"id": "breakfast-reply-2",
+		"trad": "蛋餅要等一下喔。",
+		"pinyin": "Dànbǐng yào děng yíxià o.",
+		"en": "The egg pancake takes a moment.",
+		"words": [
+			"dan4-蛋",
+			"yao4-要",
+			"deng3-等",
+			"yi2xia4-一下"
+		]
+	},
+	{
+		"id": "breakfast-reply-3",
+		"trad": "沒有蛋餅了。",
+		"pinyin": "Méiyǒu dànbǐng le.",
+		"en": "No more egg pancakes.",
+		"words": [
+			"mei2you3-沒有",
+			"dan4-蛋",
+			"le-了"
+		]
+	},
+	{
+		"id": "dumplings-1",
+		"trad": "要吃餃子嗎？",
+		"pinyin": "Yào chī jiǎozi ma?",
+		"en": "Would you like dumplings?",
+		"words": [
+			"yao4-要",
+			"chi1-吃",
+			"jiao3zi-餃子",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "dumplings-2",
+		"trad": "好，我要餃子和飯。",
+		"pinyin": "Hǎo, wǒ yào jiǎozi hé fàn.",
+		"en": "Yes, I'd like dumplings and rice.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"yao4-要",
+			"jiao3zi-餃子",
+			"he2-和",
+			"fan4-飯"
+		]
+	},
+	{
+		"id": "dumplings-3",
+		"trad": "還要什麼菜嗎？",
+		"pinyin": "Hái yào shénme cài ma?",
+		"en": "Would you like any other dish?",
+		"words": [
+			"hai2-還",
+			"yao4-要",
+			"shen2me-什麼",
+			"cai4-菜",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "dumplings-4",
+		"trad": "這個菜，謝謝。",
+		"pinyin": "Zhège cài, xièxie.",
+		"en": "This dish, thank you.",
+		"words": [
+			"zhe4ge-這個",
+			"cai4-菜",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "dumplings-reply-2",
+		"trad": "餃子要幾個？",
+		"pinyin": "Jiǎozi yào jǐ ge?",
+		"en": "How many dumplings?",
+		"words": [
+			"jiao3zi-餃子",
+			"yao4-要",
+			"ji3-幾",
+			"ge-個"
+		]
+	},
+	{
+		"id": "dumplings-reply-3",
+		"trad": "飯沒有了。",
+		"pinyin": "Fàn méiyǒu le.",
+		"en": "There's no more rice.",
+		"words": [
+			"fan4-飯",
+			"mei2you3-沒有",
+			"le-了"
+		]
+	},
+	{
+		"id": "dumplings-casual",
+		"trad": "十個水餃，謝謝。",
+		"pinyin": "Shí ge shuǐjiǎo, xièxie.",
+		"en": "Ten boiled dumplings, please.",
+		"words": [
+			"shi2-十",
+			"ge-個",
+			"shui3-水",
+			"xie4xie-謝謝"
+		],
+		"register": "casual",
+		"note": "Menus in Taiwan say 水餃 for boiled dumplings. You often order them by the piece."
+	},
+	{
+		"id": "no-onions-1",
+		"trad": "這個有洋蔥嗎？",
+		"pinyin": "Zhège yǒu yángcōng ma?",
+		"en": "Are there onions in this?",
+		"words": [
+			"zhe4ge-這個",
+			"you3-有",
+			"yang2cong1-洋蔥",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "no-onions-2",
+		"trad": "有一點。",
+		"pinyin": "Yǒu yìdiǎn.",
+		"en": "A little.",
+		"words": [
+			"you3-有",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "no-onions-3",
+		"trad": "可以不要放洋蔥嗎？",
+		"pinyin": "Kěyǐ búyào fàng yángcōng ma?",
+		"en": "Could you leave out the onions?",
+		"words": [
+			"ke3yi3-可以",
+			"bu2yao4-不要",
+			"fang4-放",
+			"yang2cong1-洋蔥",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "no-onions-4",
+		"trad": "可以。還要別的嗎？",
+		"pinyin": "Kěyǐ. Hái yào bié de ma?",
+		"en": "Sure. Anything else?",
+		"words": [
+			"ke3yi3-可以",
+			"hai2-還",
+			"yao4-要",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "no-onions-5",
+		"trad": "這樣就好，謝謝。",
+		"pinyin": "Zhèyàng jiù hǎo, xièxie.",
+		"en": "That's all, thank you.",
+		"words": [
+			"zhe4-這",
+			"hao3-好",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "no-onions-example-1",
+		"trad": "我的菜",
+		"pinyin": "wǒ de cài",
+		"en": "my dish",
+		"words": [
+			"wo3-我",
+			"de-的",
+			"cai4-菜"
+		]
+	},
+	{
+		"id": "no-onions-example-2",
+		"trad": "飯多一點。",
+		"pinyin": "Fàn duō yìdiǎn.",
+		"en": "A little more rice.",
+		"words": [
+			"fan4-飯",
+			"duo1-多",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "no-onions-reply-2",
+		"trad": "沒有洋蔥。",
+		"pinyin": "Méiyǒu yángcōng.",
+		"en": "No onions.",
+		"words": [
+			"mei2you3-沒有",
+			"yang2cong1-洋蔥"
+		]
+	},
+	{
+		"id": "no-onions-reply-3",
+		"trad": "你不吃洋蔥嗎？",
+		"pinyin": "Nǐ bù chī yángcōng ma?",
+		"en": "You don't eat onions?",
+		"words": [
+			"ni3-你",
+			"bu4-不",
+			"chi1-吃",
+			"yang2cong1-洋蔥",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "its-tasty-1",
+		"trad": "好吃嗎？",
+		"pinyin": "Hǎochī ma?",
+		"en": "Is it good?",
+		"words": [
+			"hao3chi1-好吃",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "its-tasty-2",
+		"trad": "很好吃！",
+		"pinyin": "Hěn hǎochī!",
+		"en": "Very good!",
+		"words": [
+			"hen3-很",
+			"hao3chi1-好吃"
+		]
+	},
+	{
+		"id": "its-tasty-3",
+		"trad": "還要飯嗎？",
+		"pinyin": "Hái yào fàn ma?",
+		"en": "Do you want more rice?",
+		"words": [
+			"hai2-還",
+			"yao4-要",
+			"fan4-飯",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "its-tasty-4",
+		"trad": "不用，太多了！",
+		"pinyin": "Búyòng, tài duō le!",
+		"en": "No need, it's too much!",
+		"words": [
+			"bu4-不",
+			"tai4-太",
+			"duo1-多",
+			"le-了"
+		]
+	},
+	{
+		"id": "its-tasty-5",
+		"trad": "沒關係！",
+		"pinyin": "Méi guānxi!",
+		"en": "That's fine!",
+		"words": [
+			"mei2guan1xi-沒關係"
+		]
+	},
+	{
+		"id": "its-tasty-reply-2",
+		"trad": "會太多嗎？",
+		"pinyin": "Huì tài duō ma?",
+		"en": "Is it too much?",
+		"words": [
+			"hui4-會",
+			"tai4-太",
+			"duo1-多",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "its-tasty-reply-3",
+		"trad": "會太辣嗎？",
+		"pinyin": "Huì tài là ma?",
+		"en": "Is it too spicy?",
+		"words": [
+			"hui4-會",
+			"tai4-太",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "its-tasty-casual",
+		"trad": "超好吃！",
+		"pinyin": "Chāo hǎochī!",
+		"en": "Super tasty!",
+		"words": [
+			"hao3chi1-好吃"
+		],
+		"register": "casual",
+		"note": "超 is \"super\". Very common with friends, and shop owners like it too."
+	},
+	{
+		"id": "buy-fruit-1",
+		"trad": "要買什麼水果？",
+		"pinyin": "Yào mǎi shénme shuǐguǒ?",
+		"en": "Which fruit would you like to buy?",
+		"words": [
+			"yao4-要",
+			"mai3-買",
+			"shen2me-什麼",
+			"shui3guo3-水果"
+		]
+	},
+	{
+		"id": "buy-fruit-2",
+		"trad": "蘋果多少錢？",
+		"pinyin": "Píngguǒ duōshǎo qián?",
+		"en": "How much are the apples?",
+		"words": [
+			"ping2guo3-蘋果",
+			"duo1shao3-多少",
+			"qian2-錢"
+		]
+	},
+	{
+		"id": "buy-fruit-3",
+		"trad": "三個一百。",
+		"pinyin": "Sān ge yìbǎi.",
+		"en": "Three for a hundred.",
+		"words": [
+			"san1-三",
+			"ge-個",
+			"yi1-一",
+			"bai3-百"
+		]
+	},
+	{
+		"id": "buy-fruit-4",
+		"trad": "太貴了。",
+		"pinyin": "Tài guì le.",
+		"en": "That's too expensive.",
+		"words": [
+			"tai4-太",
+			"gui4-貴",
+			"le-了"
+		]
+	},
+	{
+		"id": "buy-fruit-5",
+		"trad": "這個很便宜！",
+		"pinyin": "Zhège hěn piányí!",
+		"en": "This one is very cheap!",
+		"words": [
+			"zhe4ge-這個",
+			"hen3-很",
+			"pian2yi2-便宜"
+		]
+	},
+	{
+		"id": "buy-fruit-reply-2",
+		"trad": "一個五十。",
+		"pinyin": "Yí ge wǔshí.",
+		"en": "Fifty each.",
+		"words": [
+			"yi1-一",
+			"ge-個",
+			"wu3-五",
+			"shi2-十"
+		]
+	},
+	{
+		"id": "buy-fruit-reply-3",
+		"trad": "沒有蘋果了。",
+		"pinyin": "Méiyǒu píngguǒ le.",
+		"en": "No more apples.",
+		"words": [
+			"mei2you3-沒有",
+			"ping2guo3-蘋果",
+			"le-了"
+		]
+	},
+	{
+		"id": "buy-fruit-casual",
+		"trad": "算便宜一點啦！",
+		"pinyin": "Suàn piányí yìdiǎn la!",
+		"en": "Give me a better price!",
+		"words": [
+			"pian2yi2-便宜",
+			"yi4dian3-一點"
+		],
+		"register": "casual",
+		"note": "A friendly way to bargain at a market. Do not use it in shops with price tags."
+	},
+	{
+		"id": "bakery-1",
+		"trad": "這些是什麼麵包？",
+		"pinyin": "Zhèxiē shì shénme miànbāo?",
+		"en": "What kind of bread are these?",
+		"words": [
+			"zhe4xie1-這些",
+			"shi4-是",
+			"shen2me-什麼",
+			"mian4bao1-麵包"
+		]
+	},
+	{
+		"id": "bakery-2",
+		"trad": "牛奶麵包，很好吃。",
+		"pinyin": "Niúnǎi miànbāo, hěn hǎochī.",
+		"en": "Milk bread, very good.",
+		"words": [
+			"niu2nai3-牛奶",
+			"mian4bao1-麵包",
+			"hen3-很",
+			"hao3chi1-好吃"
+		]
+	},
+	{
+		"id": "bakery-3",
+		"trad": "可以買一半嗎？",
+		"pinyin": "Kěyǐ mǎi yíbàn ma?",
+		"en": "Can I buy half?",
+		"words": [
+			"ke3yi3-可以",
+			"mai3-買",
+			"yi2ban4-一半",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "bakery-4",
+		"trad": "不好意思，我們不賣一半。",
+		"pinyin": "Bùhǎoyìsi, wǒmen bú mài yíbàn.",
+		"en": "Sorry, we don't sell halves.",
+		"words": [
+			"bu4-不",
+			"hao3-好",
+			"wo3men-我們",
+			"mai4-賣",
+			"yi2ban4-一半"
+		]
+	},
+	{
+		"id": "bakery-5",
+		"trad": "好，我要一個。",
+		"pinyin": "Hǎo, wǒ yào yí ge.",
+		"en": "OK, I'd like one.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"yao4-要",
+			"yi1-一",
+			"ge-個"
+		]
+	},
+	{
+		"id": "bakery-example-4",
+		"trad": "我要買一些麵包。",
+		"pinyin": "Wǒ yào mǎi yìxiē miànbāo.",
+		"en": "I want to buy some bread.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"mai3-買",
+			"yi4xie1-一些",
+			"mian4bao1-麵包"
+		]
+	},
+	{
+		"id": "bakery-reply-2",
+		"trad": "這些是昨天的。",
+		"pinyin": "Zhèxiē shì zuótiān de.",
+		"en": "These are from yesterday.",
+		"words": [
+			"zhe4xie1-這些",
+			"shi4-是",
+			"zuo2tian1-昨天",
+			"de-的"
+		]
+	},
+	{
+		"id": "bakery-reply-3",
+		"trad": "這些不賣。",
+		"pinyin": "Zhèxiē bú mài.",
+		"en": "These are not for sale.",
+		"words": [
+			"zhe4xie1-這些",
+			"bu4-不",
+			"mai4-賣"
+		]
+	},
+	{
+		"id": "big-prices-1",
+		"trad": "那些多少錢？",
+		"pinyin": "Nàxiē duōshǎo qián?",
+		"en": "How much are those?",
+		"words": [
+			"na4xie1-那些",
+			"duo1shao3-多少",
+			"qian2-錢"
+		]
+	},
+	{
+		"id": "big-prices-2",
+		"trad": "一千兩百塊。",
+		"pinyin": "Yìqiān liǎngbǎi kuài.",
+		"en": "One thousand two hundred.",
+		"words": [
+			"yi1-一",
+			"qian1-千",
+			"liang3-兩",
+			"bai3-百",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "big-prices-3",
+		"trad": "這個呢？",
+		"pinyin": "Zhège ne?",
+		"en": "And this one?",
+		"words": [
+			"zhe4ge-這個",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "big-prices-4",
+		"trad": "九百九十塊。",
+		"pinyin": "Jiǔbǎi jiǔshí kuài.",
+		"en": "Nine hundred and ninety.",
+		"words": [
+			"jiu3-九",
+			"bai3-百",
+			"shi2-十",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "big-prices-5",
+		"trad": "好，我要這個。",
+		"pinyin": "Hǎo, wǒ yào zhège.",
+		"en": "OK, I want this one.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"yao4-要",
+			"zhe4ge-這個"
+		]
+	},
+	{
+		"id": "big-prices-example-2",
+		"trad": "一百零五",
+		"pinyin": "yìbǎi líng wǔ",
+		"en": "one hundred and five",
+		"words": [
+			"yi1-一",
+			"bai3-百",
+			"ling2-零",
+			"wu3-五"
+		]
+	},
+	{
+		"id": "big-prices-example-3",
+		"trad": "一千元",
+		"pinyin": "yìqiān yuán",
+		"en": "one thousand dollars",
+		"words": [
+			"yi1-一",
+			"qian1-千",
+			"yuan2-元"
+		]
+	},
+	{
+		"id": "big-prices-reply-2",
+		"trad": "兩千塊。",
+		"pinyin": "Liǎngqiān kuài.",
+		"en": "Two thousand.",
+		"words": [
+			"liang3-兩",
+			"qian1-千",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "big-prices-reply-3",
+		"trad": "一千零五十塊。",
+		"pinyin": "Yìqiān líng wǔshí kuài.",
+		"en": "One thousand and fifty.",
+		"words": [
+			"yi1-一",
+			"qian1-千",
+			"ling2-零",
+			"wu3-五",
+			"shi2-十",
+			"kuai4-塊"
+		]
+	},
+	{
+		"id": "big-prices-casual",
+		"trad": "一千二。",
+		"pinyin": "Yìqiān èr.",
+		"en": "One thousand two hundred.",
+		"words": [
+			"yi1-一",
+			"qian1-千",
+			"er4-二"
+		],
+		"register": "casual",
+		"note": "The short way to say 1200. The last \"hundred\" is left out. Everyone says it."
+	},
+	{
+		"id": "table-for-two-1",
+		"trad": "你好，幾位？",
+		"pinyin": "Nǐ hǎo, jǐ wèi?",
+		"en": "Hello, how many people?",
+		"words": [
+			"ni3hao3-你好",
+			"ji3-幾"
+		]
+	},
+	{
+		"id": "table-for-two-2",
+		"trad": "兩個人。",
+		"pinyin": "Liǎng ge rén.",
+		"en": "Two people.",
+		"words": [
+			"liang3-兩",
+			"ge-個",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "table-for-two-3",
+		"trad": "坐這裡可以嗎？",
+		"pinyin": "Zuò zhèlǐ kěyǐ ma?",
+		"en": "Is it OK to sit here?",
+		"words": [
+			"zuo4-坐",
+			"zhe4li3-這裡",
+			"ke3yi3-可以",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "table-for-two-4",
+		"trad": "可以。還要一張椅子。",
+		"pinyin": "Kěyǐ. Hái yào yì zhāng yǐzi.",
+		"en": "Yes. We need one more chair.",
+		"words": [
+			"ke3yi3-可以",
+			"hai2-還",
+			"yao4-要",
+			"yi1-一",
+			"yi3zi-椅子"
+		]
+	},
+	{
+		"id": "table-for-two-5",
+		"trad": "好，沒問題。",
+		"pinyin": "Hǎo, méi wèntí.",
+		"en": "OK, no problem.",
+		"words": [
+			"hao3-好",
+			"wen4ti2-問題"
+		]
+	},
+	{
+		"id": "table-for-two-example-3",
+		"trad": "這張桌子很大。",
+		"pinyin": "Zhè zhāng zhuōzi hěn dà.",
+		"en": "This table is very big.",
+		"words": [
+			"zhe4-這",
+			"zhuo1zi-桌子",
+			"hen3-很",
+			"da4-大"
+		]
+	},
+	{
+		"id": "table-for-two-example-5",
+		"trad": "我要一個杯子。",
+		"pinyin": "Wǒ yào yí ge bēizi.",
+		"en": "I'd like a glass.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"yi1-一",
+			"ge-個",
+			"bei1zi-杯子"
+		]
+	},
+	{
+		"id": "table-for-two-reply-2",
+		"trad": "要等十分鐘。",
+		"pinyin": "Yào děng shí fēnzhōng.",
+		"en": "It's a ten-minute wait.",
+		"words": [
+			"yao4-要",
+			"deng3-等",
+			"shi2-十",
+			"fen1zhong1-分鐘"
+		]
+	},
+	{
+		"id": "table-for-two-reply-3",
+		"trad": "不好意思，沒有位子了。",
+		"pinyin": "Bùhǎoyìsi, méiyǒu wèizi le.",
+		"en": "Sorry, no seats left.",
+		"words": [
+			"bu4-不",
+			"hao3-好",
+			"mei2you3-沒有",
+			"le-了"
+		]
+	},
+	{
+		"id": "where-is-it-1",
+		"trad": "請問，廁所在哪裡？",
+		"pinyin": "Qǐngwèn, cèsuǒ zài nǎlǐ?",
+		"en": "Excuse me, where is the toilet?",
+		"words": [
+			"qing3wen4-請問",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "where-is-it-2",
+		"trad": "在那裡。",
+		"pinyin": "Zài nàlǐ.",
+		"en": "It's over there.",
+		"words": [
+			"zai4-在",
+			"na4li3-那裡"
+		]
+	},
+	{
+		"id": "where-is-it-3",
+		"trad": "那裡嗎？",
+		"pinyin": "Nàlǐ ma?",
+		"en": "There?",
+		"words": [
+			"na4li3-那裡",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "where-is-it-4",
+		"trad": "對，從這裡直走。",
+		"pinyin": "Duì, cóng zhèlǐ zhí zǒu.",
+		"en": "Yes, go straight from here.",
+		"words": [
+			"dui4-對",
+			"zhe4li3-這裡"
+		]
+	},
+	{
+		"id": "where-is-it-reply-2",
+		"trad": "這裡沒有廁所。",
+		"pinyin": "Zhèlǐ méiyǒu cèsuǒ.",
+		"en": "There's no toilet here.",
+		"words": [
+			"zhe4li3-這裡",
+			"mei2you3-沒有"
+		]
+	},
+	{
+		"id": "where-is-it-reply-3",
+		"trad": "我不知道。",
+		"pinyin": "Wǒ bù zhīdào.",
+		"en": "I don't know.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"zhi1dao4-知道"
+		]
+	},
+	{
+		"id": "front-back-1",
+		"trad": "請問，公車站在這邊嗎？",
+		"pinyin": "Qǐngwèn, gōngchē zhàn zài zhèbiān ma?",
+		"en": "Excuse me, is the bus stop on this side?",
+		"words": [
+			"qing3wen4-請問",
+			"che1-車",
+			"zhan4-站",
+			"zai4-在",
+			"zhe4bian1-這邊",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "front-back-2",
+		"trad": "不是，在那邊。",
+		"pinyin": "Bú shì, zài nàbiān.",
+		"en": "No, it's on that side.",
+		"words": [
+			"bu4-不",
+			"shi4-是",
+			"zai4-在",
+			"na4bian1-那邊"
+		]
+	},
+	{
+		"id": "front-back-3",
+		"trad": "在超商前面嗎？",
+		"pinyin": "Zài chāoshāng qiánmiàn ma?",
+		"en": "In front of the convenience store?",
+		"words": [
+			"zai4-在",
+			"qian2mian4-前面",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "front-back-4",
+		"trad": "在超商後面。",
+		"pinyin": "Zài chāoshāng hòumiàn.",
+		"en": "Behind the convenience store.",
+		"words": [
+			"zai4-在",
+			"hou4mian4-後面"
+		]
+	},
+	{
+		"id": "front-back-5",
+		"trad": "好，謝謝你。",
+		"pinyin": "Hǎo, xièxie nǐ.",
+		"en": "OK, thank you.",
+		"words": [
+			"hao3-好",
+			"xie4xie-謝謝",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "front-back-reply-2",
+		"trad": "對，在前面。",
+		"pinyin": "Duì, zài qiánmiàn.",
+		"en": "Yes, straight ahead.",
+		"words": [
+			"dui4-對",
+			"zai4-在",
+			"qian2mian4-前面"
+		]
+	},
+	{
+		"id": "front-back-reply-3",
+		"trad": "在你後面。",
+		"pinyin": "Zài nǐ hòumiàn.",
+		"en": "It's behind you.",
+		"words": [
+			"zai4-在",
+			"ni3-你",
+			"hou4mian4-後面"
+		]
+	},
+	{
+		"id": "how-to-get-there-1",
+		"trad": "你想去哪裡？",
+		"pinyin": "Nǐ xiǎng qù nǎlǐ?",
+		"en": "Where would you like to go?",
+		"words": [
+			"ni3-你",
+			"xiang3-想",
+			"qu4-去",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "how-to-get-there-2",
+		"trad": "我想去夜市。怎麼去？",
+		"pinyin": "Wǒ xiǎng qù yèshì. Zěnme qù?",
+		"en": "I'd like to go to the night market. How do I get there?",
+		"words": [
+			"wo3-我",
+			"xiang3-想",
+			"qu4-去",
+			"zen3me-怎麼"
+		]
+	},
+	{
+		"id": "how-to-get-there-3",
+		"trad": "你可以坐公車。",
+		"pinyin": "Nǐ kěyǐ zuò gōngchē.",
+		"en": "You can take the bus.",
+		"words": [
+			"ni3-你",
+			"ke3yi3-可以",
+			"zuo4-坐",
+			"che1-車"
+		]
+	},
+	{
+		"id": "how-to-get-there-4",
+		"trad": "幾分鐘會到？",
+		"pinyin": "Jǐ fēnzhōng huì dào?",
+		"en": "How many minutes to get there?",
+		"words": [
+			"ji3-幾",
+			"fen1zhong1-分鐘",
+			"hui4-會",
+			"dao4-到"
+		]
+	},
+	{
+		"id": "how-to-get-there-5",
+		"trad": "十分鐘。",
+		"pinyin": "Shí fēnzhōng.",
+		"en": "Ten minutes.",
+		"words": [
+			"shi2-十",
+			"fen1zhong1-分鐘"
+		]
+	},
+	{
+		"id": "how-to-get-there-reply-2",
+		"trad": "在前面，不遠。",
+		"pinyin": "Zài qiánmiàn, bù yuǎn.",
+		"en": "It's ahead, not far.",
+		"words": [
+			"zai4-在",
+			"qian2mian4-前面",
+			"bu4-不"
+		]
+	},
+	{
+		"id": "how-to-get-there-reply-3",
+		"trad": "今天沒有夜市。",
+		"pinyin": "Jīntiān méiyǒu yèshì.",
+		"en": "There's no night market today.",
+		"words": [
+			"jin1tian1-今天",
+			"mei2you3-沒有"
+		]
+	},
+	{
+		"id": "take-a-taxi-1",
+		"trad": "你好，去哪裡？",
+		"pinyin": "Nǐ hǎo, qù nǎlǐ?",
+		"en": "Hello, where to?",
+		"words": [
+			"ni3hao3-你好",
+			"qu4-去",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "take-a-taxi-2",
+		"trad": "到台北車站。",
+		"pinyin": "Dào Táiběi chēzhàn.",
+		"en": "To Taipei Station.",
+		"words": [
+			"dao4-到",
+			"che1-車",
+			"zhan4-站"
+		]
+	},
+	{
+		"id": "take-a-taxi-3",
+		"trad": "好，車有點多。",
+		"pinyin": "Hǎo, chē yǒudiǎn duō.",
+		"en": "OK, there's a bit of traffic.",
+		"words": [
+			"hao3-好",
+			"che1-車",
+			"you3dian3-有點",
+			"duo1-多"
+		]
+	},
+	{
+		"id": "take-a-taxi-4",
+		"trad": "沒關係。請開慢一點。",
+		"pinyin": "Méi guānxi. Qǐng kāi màn yìdiǎn.",
+		"en": "No problem. Please drive a bit slower.",
+		"words": [
+			"mei2guan1xi-沒關係",
+			"qing3-請",
+			"kai1-開",
+			"man4-慢",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "take-a-taxi-example-1",
+		"trad": "我想坐計程車。",
+		"pinyin": "Wǒ xiǎng zuò jìchéngchē.",
+		"en": "I'd like to take a taxi.",
+		"words": [
+			"wo3-我",
+			"xiang3-想",
+			"zuo4-坐",
+			"ji4cheng2che1-計程車"
+		]
+	},
+	{
+		"id": "take-a-taxi-example-4",
+		"trad": "我不會開車。",
+		"pinyin": "Wǒ bú huì kāichē.",
+		"en": "I can't drive.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"hui4-會",
+			"kai1che1-開車"
+		]
+	},
+	{
+		"id": "take-a-taxi-reply-2",
+		"trad": "車站的哪一邊？",
+		"pinyin": "Chēzhàn de nǎ yì biān?",
+		"en": "Which side of the station?",
+		"words": [
+			"che1-車",
+			"zhan4-站",
+			"de-的",
+			"na3-哪",
+			"yi1-一"
+		]
+	},
+	{
+		"id": "take-a-taxi-reply-3",
+		"trad": "你趕時間嗎？",
+		"pinyin": "Nǐ gǎn shíjiān ma?",
+		"en": "Are you in a hurry?",
+		"words": [
+			"ni3-你",
+			"shi2jian1-時間",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "take-the-train-1",
+		"trad": "我要一張火車票。",
+		"pinyin": "Wǒ yào yì zhāng huǒchē piào.",
+		"en": "I'd like a train ticket.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"yi1-一",
+			"huo3che1-火車",
+			"piao4-票"
+		]
+	},
+	{
+		"id": "take-the-train-2",
+		"trad": "你要幾點的？",
+		"pinyin": "Nǐ yào jǐ diǎn de?",
+		"en": "For what time?",
+		"words": [
+			"ni3-你",
+			"yao4-要",
+			"ji3-幾",
+			"dian3-點",
+			"de-的"
+		]
+	},
+	{
+		"id": "take-the-train-3",
+		"trad": "八點的有嗎？",
+		"pinyin": "Bā diǎn de yǒu ma?",
+		"en": "Is there one at eight?",
+		"words": [
+			"ba1-八",
+			"dian3-點",
+			"de-的",
+			"you3-有",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "take-the-train-4",
+		"trad": "有。早一點到喔。",
+		"pinyin": "Yǒu. Zǎo yìdiǎn dào o.",
+		"en": "Yes. Get here a bit early.",
+		"words": [
+			"you3-有",
+			"zao3-早",
+			"yi4dian3-一點",
+			"dao4-到"
+		]
+	},
+	{
+		"id": "take-the-train-example-4",
+		"trad": "太晚了！",
+		"pinyin": "Tài wǎn le!",
+		"en": "It's too late!",
+		"words": [
+			"tai4-太",
+			"wan3-晚",
+			"le-了"
+		]
+	},
+	{
+		"id": "take-the-train-reply-2",
+		"trad": "你要去哪裡？",
+		"pinyin": "Nǐ yào qù nǎlǐ?",
+		"en": "Where do you want to go?",
+		"words": [
+			"ni3-你",
+			"yao4-要",
+			"qu4-去",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "take-the-train-reply-3",
+		"trad": "今天沒有票了。",
+		"pinyin": "Jīntiān méiyǒu piào le.",
+		"en": "No tickets left today.",
+		"words": [
+			"jin1tian1-今天",
+			"mei2you3-沒有",
+			"piao4-票",
+			"le-了"
+		]
+	},
+	{
+		"id": "find-a-shop-1",
+		"trad": "請問，這附近有超市嗎？",
+		"pinyin": "Qǐngwèn, zhè fùjìn yǒu chāoshì ma?",
+		"en": "Excuse me, is there a supermarket near here?",
+		"words": [
+			"qing3wen4-請問",
+			"zhe4-這",
+			"you3-有",
+			"chao1shi4-超市",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "find-a-shop-2",
+		"trad": "有，在車站裡。",
+		"pinyin": "Yǒu, zài chēzhàn lǐ.",
+		"en": "Yes, inside the station.",
+		"words": [
+			"you3-有",
+			"zai4-在",
+			"che1-車",
+			"zhan4-站",
+			"li3-裡"
+		]
+	},
+	{
+		"id": "find-a-shop-3",
+		"trad": "店裡有賣水果嗎？",
+		"pinyin": "Diàn lǐ yǒu mài shuǐguǒ ma?",
+		"en": "Do they sell fruit in the shop?",
+		"words": [
+			"dian4-店",
+			"li3-裡",
+			"you3-有",
+			"mai4-賣",
+			"shui3guo3-水果",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "find-a-shop-4",
+		"trad": "有，很便宜。",
+		"pinyin": "Yǒu, hěn piányí.",
+		"en": "Yes, very cheap.",
+		"words": [
+			"you3-有",
+			"hen3-很",
+			"pian2yi2-便宜"
+		]
+	},
+	{
+		"id": "find-a-shop-5",
+		"trad": "太好了，謝謝！",
+		"pinyin": "Tài hǎo le, xièxie!",
+		"en": "Great, thank you!",
+		"words": [
+			"tai4-太",
+			"hao3-好",
+			"le-了",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "find-a-shop-example-2",
+		"trad": "那裡有很多商店。",
+		"pinyin": "Nàlǐ yǒu hěn duō shāngdiàn.",
+		"en": "There are many stores there.",
+		"words": [
+			"na4li3-那裡",
+			"you3-有",
+			"hen3-很",
+			"duo1-多",
+			"shang1dian4-商店"
+		]
+	},
+	{
+		"id": "find-a-shop-reply-2",
+		"trad": "有，在那家店後面。",
+		"pinyin": "Yǒu, zài nà jiā diàn hòumiàn.",
+		"en": "Yes, behind that shop.",
+		"words": [
+			"you3-有",
+			"zai4-在",
+			"na4-那",
+			"jia1-家",
+			"dian4-店",
+			"hou4mian4-後面"
+		]
+	},
+	{
+		"id": "find-a-shop-reply-3",
+		"trad": "沒有，要坐車去。",
+		"pinyin": "Méiyǒu, yào zuò chē qù.",
+		"en": "No, you need to go by car or bus.",
+		"words": [
+			"mei2you3-沒有",
+			"yao4-要",
+			"zuo4-坐",
+			"che1-車",
+			"qu4-去"
+		]
+	},
+	{
+		"id": "buy-clothes-1",
+		"trad": "這件可以試穿嗎？",
+		"pinyin": "Zhè jiàn kěyǐ shìchuān ma?",
+		"en": "Can I try this one on?",
+		"words": [
+			"zhe4-這",
+			"jian4-件",
+			"ke3yi3-可以",
+			"chuan1-穿",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "buy-clothes-2",
+		"trad": "可以，這邊請。",
+		"pinyin": "Kěyǐ, zhèbiān qǐng.",
+		"en": "Yes, this way.",
+		"words": [
+			"ke3yi3-可以",
+			"zhe4bian1-這邊",
+			"qing3-請"
+		]
+	},
+	{
+		"id": "buy-clothes-3",
+		"trad": "太小了，有大一點的嗎？",
+		"pinyin": "Tài xiǎo le, yǒu dà yìdiǎn de ma?",
+		"en": "It's too small. Do you have a bigger one?",
+		"words": [
+			"tai4-太",
+			"xiao3-小",
+			"le-了",
+			"you3-有",
+			"da4-大",
+			"yi4dian3-一點",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "buy-clothes-4",
+		"trad": "有，等一下喔。",
+		"pinyin": "Yǒu, děng yíxià o.",
+		"en": "Yes, one moment.",
+		"words": [
+			"you3-有",
+			"deng3-等",
+			"yi2xia4-一下"
+		]
+	},
+	{
+		"id": "buy-clothes-example-1",
+		"trad": "這件衣服多少錢？",
+		"pinyin": "Zhè jiàn yīfú duōshǎo qián?",
+		"en": "How much is this piece of clothing?",
+		"words": [
+			"zhe4-這",
+			"jian4-件",
+			"yi1fu2-衣服",
+			"duo1shao3-多少",
+			"qian2-錢"
+		]
+	},
+	{
+		"id": "buy-clothes-reply-2",
+		"trad": "不好意思，不能試穿。",
+		"pinyin": "Bù hǎoyìsi, bù néng shìchuān.",
+		"en": "Sorry, you can't try it on.",
+		"words": [
+			"bu4-不",
+			"hao3-好",
+			"neng2-能",
+			"chuan1-穿"
+		]
+	},
+	{
+		"id": "buy-clothes-reply-3",
+		"trad": "這件是女生的。",
+		"pinyin": "Zhè jiàn shì nǚshēng de.",
+		"en": "This one is for women.",
+		"words": [
+			"zhe4-這",
+			"jian4-件",
+			"shi4-是",
+			"nv3-女",
+			"de-的"
+		]
+	},
+	{
+		"id": "just-looking-1",
+		"trad": "你好，想買什麼東西？",
+		"pinyin": "Nǐ hǎo, xiǎng mǎi shénme dōngxī?",
+		"en": "Hello, what would you like to buy?",
+		"words": [
+			"ni3hao3-你好",
+			"xiang3-想",
+			"mai3-買",
+			"shen2me-什麼",
+			"dong1xi1-東西"
+		]
+	},
+	{
+		"id": "just-looking-2",
+		"trad": "我看一下，謝謝。",
+		"pinyin": "Wǒ kàn yíxià, xièxie.",
+		"en": "I'm just looking, thanks.",
+		"words": [
+			"wo3-我",
+			"kan4-看",
+			"yi2xia4-一下",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "just-looking-3",
+		"trad": "好，慢慢看喔。",
+		"pinyin": "Hǎo, mànmàn kàn o.",
+		"en": "OK, take your time.",
+		"words": [
+			"hao3-好",
+			"man4-慢",
+			"kan4-看"
+		]
+	},
+	{
+		"id": "just-looking-4",
+		"trad": "這個很漂亮。",
+		"pinyin": "Zhège hěn piàoliàng.",
+		"en": "This one is very pretty.",
+		"words": [
+			"zhe4ge-這個",
+			"hen3-很",
+			"piao4liang4-漂亮"
+		]
+	},
+	{
+		"id": "just-looking-5",
+		"trad": "哪個？大的嗎？",
+		"pinyin": "Nǎge? Dà de ma?",
+		"en": "Which one? The big one?",
+		"words": [
+			"na3ge-哪個",
+			"da4-大",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "just-looking-6",
+		"trad": "對，我要這個。",
+		"pinyin": "Duì, wǒ yào zhège.",
+		"en": "Yes, I'll take this one.",
+		"words": [
+			"dui4-對",
+			"wo3-我",
+			"yao4-要",
+			"zhe4ge-這個"
+		]
+	},
+	{
+		"id": "just-looking-example-4",
+		"trad": "你要買哪些？",
+		"pinyin": "Nǐ yào mǎi nǎxiē?",
+		"en": "Which ones do you want to buy?",
+		"words": [
+			"ni3-你",
+			"yao4-要",
+			"mai3-買",
+			"na3xie1-哪些"
+		]
+	},
+	{
+		"id": "just-looking-reply-2",
+		"trad": "這個很便宜喔。",
+		"pinyin": "Zhège hěn piányí o.",
+		"en": "This one is very cheap.",
+		"words": [
+			"zhe4ge-這個",
+			"hen3-很",
+			"pian2yi2-便宜"
+		]
+	},
+	{
+		"id": "just-looking-reply-3",
+		"trad": "是要送朋友的嗎？",
+		"pinyin": "Shì yào sòng péngyǒu de ma?",
+		"en": "Is it a gift for a friend?",
+		"words": [
+			"shi4-是",
+			"yao4-要",
+			"peng2you3-朋友",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "at-the-hotel-1",
+		"trad": "你好，住幾天？",
+		"pinyin": "Nǐ hǎo, zhù jǐ tiān?",
+		"en": "Hello, how many days are you staying?",
+		"words": [
+			"ni3hao3-你好",
+			"zhu4-住",
+			"ji3-幾",
+			"tian1-天"
+		]
+	},
+	{
+		"id": "at-the-hotel-2",
+		"trad": "三天。",
+		"pinyin": "Sān tiān.",
+		"en": "Three days.",
+		"words": [
+			"san1-三",
+			"tian1-天"
+		]
+	},
+	{
+		"id": "at-the-hotel-3",
+		"trad": "你的房間在五樓。",
+		"pinyin": "Nǐ de fángjiān zài wǔ lóu.",
+		"en": "Your room is on the fifth floor.",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"fang2jian1-房間",
+			"zai4-在",
+			"wu3-五"
+		]
+	},
+	{
+		"id": "at-the-hotel-4",
+		"trad": "房間裡有水嗎？",
+		"pinyin": "Fángjiān lǐ yǒu shuǐ ma?",
+		"en": "Is there water in the room?",
+		"words": [
+			"fang2jian1-房間",
+			"li3-裡",
+			"you3-有",
+			"shui3-水",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "at-the-hotel-5",
+		"trad": "有，兩瓶。",
+		"pinyin": "Yǒu, liǎng píng.",
+		"en": "Yes, two bottles.",
+		"words": [
+			"you3-有",
+			"liang3-兩"
+		]
+	},
+	{
+		"id": "at-the-hotel-example-1",
+		"trad": "飯店在哪裡？",
+		"pinyin": "Fàndiàn zài nǎlǐ?",
+		"en": "Where is the hotel?",
+		"words": [
+			"fan4dian4-飯店",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "at-the-hotel-reply-2",
+		"trad": "房間還沒好。",
+		"pinyin": "Fángjiān hái méi hǎo.",
+		"en": "The room isn't ready yet.",
+		"words": [
+			"fang2jian1-房間",
+			"hai2-還",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "at-the-hotel-reply-3",
+		"trad": "請給我護照。",
+		"pinyin": "Qǐng gěi wǒ hùzhào.",
+		"en": "Your passport, please.",
+		"words": [
+			"qing3-請",
+			"gei3-給",
+			"wo3-我"
+		]
+	},
+	{
+		"id": "up-or-down-1",
+		"trad": "請問，出口在哪裡？",
+		"pinyin": "Qǐngwèn, chūkǒu zài nǎlǐ?",
+		"en": "Excuse me, where is the exit?",
+		"words": [
+			"qing3wen4-請問",
+			"chu1kou3-出口",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "up-or-down-2",
+		"trad": "下樓，在一樓。",
+		"pinyin": "Xià lóu, zài yī lóu.",
+		"en": "Go down, it's on the first floor.",
+		"words": [
+			"xia4-下",
+			"zai4-在",
+			"yi1-一"
+		]
+	},
+	{
+		"id": "up-or-down-3",
+		"trad": "計程車在外面嗎？",
+		"pinyin": "Jìchéngchē zài wàimiàn ma?",
+		"en": "Are the taxis outside?",
+		"words": [
+			"ji4cheng2che1-計程車",
+			"zai4-在",
+			"wai4mian4-外面",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "up-or-down-example-1",
+		"trad": "請上車。",
+		"pinyin": "Qǐng shàng chē.",
+		"en": "Please get in.",
+		"words": [
+			"qing3-請",
+			"shang4-上",
+			"che1-車"
+		]
+	},
+	{
+		"id": "up-or-down-reply-2",
+		"trad": "上樓，在三樓。",
+		"pinyin": "Shàng lóu, zài sān lóu.",
+		"en": "Go up, it's on the third floor.",
+		"words": [
+			"shang4-上",
+			"zai4-在",
+			"san1-三"
+		]
+	},
+	{
+		"id": "up-or-down-reply-3",
+		"trad": "這裡就是出口。",
+		"pinyin": "Zhèlǐ jiù shì chūkǒu.",
+		"en": "This is the exit.",
+		"words": [
+			"zhe4li3-這裡",
+			"shi4-是",
+			"chu1kou3-出口"
+		]
+	},
+	{
+		"id": "lost-phone-1",
+		"trad": "我在找我的手機。",
+		"pinyin": "Wǒ zài zhǎo wǒ de shǒujī.",
+		"en": "I'm looking for my phone.",
+		"words": [
+			"wo3-我",
+			"zai4-在",
+			"zhao3-找",
+			"de-的",
+			"shou3ji1-手機"
+		]
+	},
+	{
+		"id": "lost-phone-2",
+		"trad": "你剛剛坐哪裡？",
+		"pinyin": "Nǐ gānggāng zuò nǎlǐ?",
+		"en": "Where were you sitting just now?",
+		"words": [
+			"ni3-你",
+			"zuo4-坐",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "lost-phone-3",
+		"trad": "那張桌子。你有看見嗎？",
+		"pinyin": "Nà zhāng zhuōzi. Nǐ yǒu kànjiàn ma?",
+		"en": "That table. Did you see it?",
+		"words": [
+			"na4-那",
+			"zhuo1zi-桌子",
+			"ni3-你",
+			"you3-有",
+			"kan4jian4-看見",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "lost-phone-4",
+		"trad": "有！這是誰的？",
+		"pinyin": "Yǒu! Zhè shì shéi de?",
+		"en": "Yes! Whose is this?",
+		"words": [
+			"you3-有",
+			"zhe4-這",
+			"shi4-是",
+			"shei2-誰",
+			"de-的"
+		]
+	},
+	{
+		"id": "lost-phone-5",
+		"trad": "是我的，謝謝！",
+		"pinyin": "Shì wǒ de, xièxie!",
+		"en": "It's mine, thank you!",
+		"words": [
+			"shi4-是",
+			"wo3-我",
+			"de-的",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "lost-phone-reply-2",
+		"trad": "我沒看見。",
+		"pinyin": "Wǒ méi kànjiàn.",
+		"en": "I haven't seen it.",
+		"words": [
+			"wo3-我",
+			"kan4jian4-看見"
+		]
+	},
+	{
+		"id": "lost-phone-reply-3",
+		"trad": "是這個嗎？",
+		"pinyin": "Shì zhège ma?",
+		"en": "Is it this one?",
+		"words": [
+			"shi4-是",
+			"zhe4ge-這個",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "at-the-airport-1",
+		"trad": "請問，飛機幾點起飛？",
+		"pinyin": "Qǐngwèn, fēijī jǐ diǎn qǐfēi?",
+		"en": "Excuse me, what time does the plane leave?",
+		"words": [
+			"qing3wen4-請問",
+			"fei1ji1-飛機",
+			"ji3-幾",
+			"dian3-點"
+		]
+	},
+	{
+		"id": "at-the-airport-2",
+		"trad": "還有四十分鐘。",
+		"pinyin": "Hái yǒu sìshí fēnzhōng.",
+		"en": "In forty minutes.",
+		"words": [
+			"hai2-還",
+			"you3-有",
+			"si4-四",
+			"shi2-十",
+			"fen1zhong1-分鐘"
+		]
+	},
+	{
+		"id": "at-the-airport-3",
+		"trad": "是第一航廈嗎？",
+		"pinyin": "Shì dì yī hángxià ma?",
+		"en": "Is it Terminal One?",
+		"words": [
+			"shi4-是",
+			"di4-第",
+			"yi1-一",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "at-the-airport-4",
+		"trad": "對，第一航廈。",
+		"pinyin": "Duì, dì yī hángxià.",
+		"en": "Yes, Terminal One.",
+		"words": [
+			"dui4-對",
+			"di4-第",
+			"yi1-一"
+		]
+	},
+	{
+		"id": "at-the-airport-example-3",
+		"trad": "八點十分",
+		"pinyin": "bā diǎn shí fēn",
+		"en": "ten past eight",
+		"words": [
+			"ba1-八",
+			"dian3-點",
+			"shi2-十",
+			"fen1-分"
+		]
+	},
+	{
+		"id": "at-the-airport-reply-2",
+		"trad": "飛機會晚一點到。",
+		"pinyin": "Fēijī huì wǎn yìdiǎn dào.",
+		"en": "The plane will arrive a bit late.",
+		"words": [
+			"fei1ji1-飛機",
+			"hui4-會",
+			"wan3-晚",
+			"yi4dian3-一點",
+			"dao4-到"
+		]
+	},
+	{
+		"id": "at-the-airport-reply-3",
+		"trad": "九點二十分。",
+		"pinyin": "Jiǔ diǎn èrshí fēn.",
+		"en": "Twenty past nine.",
+		"words": [
+			"jiu3-九",
+			"dian3-點",
+			"er4-二",
+			"shi2-十",
+			"fen1-分"
+		]
+	},
+	{
+		"id": "my-name-1",
+		"trad": "你好，你叫什麼名字？",
+		"pinyin": "Nǐ hǎo, nǐ jiào shénme míngzì?",
+		"en": "Hello, what's your name?",
+		"words": [
+			"ni3hao3-你好",
+			"ni3-你",
+			"jiao4-叫",
+			"shen2me-什麼",
+			"ming2zi4-名字"
+		]
+	},
+	{
+		"id": "my-name-2",
+		"trad": "我叫小天。你呢？",
+		"pinyin": "Wǒ jiào Xiǎotiān. Nǐ ne?",
+		"en": "My name is Xiaotian. And you?",
+		"words": [
+			"wo3-我",
+			"jiao4-叫",
+			"xiao3-小",
+			"tian1-天",
+			"ni3-你",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "my-name-3",
+		"trad": "我叫大明。",
+		"pinyin": "Wǒ jiào Dàmíng.",
+		"en": "My name is Daming.",
+		"words": [
+			"wo3-我",
+			"jiao4-叫",
+			"da4-大"
+		]
+	},
+	{
+		"id": "my-name-4",
+		"trad": "很高興認識你。",
+		"pinyin": "Hěn gāoxìng rènshì nǐ.",
+		"en": "Nice to meet you.",
+		"words": [
+			"hen3-很",
+			"gao1xing4-高興",
+			"ren4shi4-認識",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "my-name-reply-2",
+		"trad": "你的名字很好聽。",
+		"pinyin": "Nǐ de míngzì hěn hǎotīng.",
+		"en": "Your name sounds nice.",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"ming2zi4-名字",
+			"hen3-很",
+			"hao3ting1-好聽"
+		]
+	},
+	{
+		"id": "my-name-reply-3",
+		"trad": "不好意思，再說一次？",
+		"pinyin": "Bù hǎoyìsi, zài shuō yí cì?",
+		"en": "Sorry, say it again?",
+		"words": [
+			"bu4-不",
+			"hao3-好",
+			"zai4-再",
+			"shuo1-說",
+			"yi1-一"
+		]
+	},
+	{
+		"id": "where-from-2",
+		"trad": "我是法國人。你呢？",
+		"pinyin": "Wǒ shì Fàguó rén. Nǐ ne?",
+		"en": "I'm French. And you?",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"fa4guo2-法國",
+			"ren2-人",
+			"ni3-你",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "where-from-3",
+		"trad": "我是台灣人。",
+		"pinyin": "Wǒ shì Táiwān rén.",
+		"en": "I'm Taiwanese.",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"tai2wan1-台灣",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "where-from-4",
+		"trad": "你也住台北嗎？",
+		"pinyin": "Nǐ yě zhù Táiběi ma?",
+		"en": "Do you live in Taipei too?",
+		"words": [
+			"ni3-你",
+			"ye3-也",
+			"zhu4-住",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "where-from-5",
+		"trad": "對，住很久了。",
+		"pinyin": "Duì, zhù hěn jiǔ le.",
+		"en": "Yes, for a long time.",
+		"words": [
+			"dui4-對",
+			"zhu4-住",
+			"hen3-很",
+			"le-了"
+		]
+	},
+	{
+		"id": "where-from-example-6",
+		"trad": "我也想去中國。",
+		"pinyin": "Wǒ yě xiǎng qù Zhōngguó.",
+		"en": "I'd also like to go to China.",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"xiang3-想",
+			"qu4-去",
+			"zhong1guo2-中國"
+		]
+	},
+	{
+		"id": "where-from-reply-2",
+		"trad": "我也想去法國！",
+		"pinyin": "Wǒ yě xiǎng qù Fàguó!",
+		"en": "I'd also like to go to France!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"xiang3-想",
+			"qu4-去",
+			"fa4guo2-法國"
+		]
+	},
+	{
+		"id": "where-from-reply-3",
+		"trad": "法國很漂亮。",
+		"pinyin": "Fàguó hěn piàoliàng.",
+		"en": "France is beautiful.",
+		"words": [
+			"fa4guo2-法國",
+			"hen3-很",
+			"piao4liang4-漂亮"
+		]
+	},
+	{
+		"id": "where-live-1",
+		"trad": "你家在哪裡？",
+		"pinyin": "Nǐ jiā zài nǎlǐ?",
+		"en": "Where is your home?",
+		"words": [
+			"ni3-你",
+			"jia1-家",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "where-live-2",
+		"trad": "在巴黎。",
+		"pinyin": "Zài Bālí.",
+		"en": "In Paris.",
+		"words": [
+			"zai4-在"
+		]
+	},
+	{
+		"id": "where-live-3",
+		"trad": "你一個人住嗎？",
+		"pinyin": "Nǐ yí ge rén zhù ma?",
+		"en": "Do you live alone?",
+		"words": [
+			"ni3-你",
+			"yi1-一",
+			"ge-個",
+			"ren2-人",
+			"zhu4-住",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "where-live-4",
+		"trad": "對。這是我朋友，他住台北。",
+		"pinyin": "Duì. Zhè shì wǒ péngyǒu, tā zhù Táiběi.",
+		"en": "Yes. This is my friend, he lives in Taipei.",
+		"words": [
+			"dui4-對",
+			"zhe4-這",
+			"shi4-是",
+			"wo3-我",
+			"peng2you3-朋友",
+			"ta1-他",
+			"zhu4-住"
+		]
+	},
+	{
+		"id": "where-live-example-2",
+		"trad": "大家好！",
+		"pinyin": "Dàjiā hǎo!",
+		"en": "Hello everyone!",
+		"words": [
+			"da4jia1-大家",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "where-live-reply-2",
+		"trad": "巴黎很貴嗎？",
+		"pinyin": "Bālí hěn guì ma?",
+		"en": "Is Paris expensive?",
+		"words": [
+			"hen3-很",
+			"gui4-貴",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "where-live-reply-3",
+		"trad": "我朋友也住巴黎。",
+		"pinyin": "Wǒ péngyǒu yě zhù Bālí.",
+		"en": "My friend lives in Paris too.",
+		"words": [
+			"wo3-我",
+			"peng2you3-朋友",
+			"ye3-也",
+			"zhu4-住"
+		]
+	},
+	{
+		"id": "be-formal-1",
+		"trad": "您好，請問找誰？",
+		"pinyin": "Nín hǎo, qǐngwèn zhǎo shéi?",
+		"en": "Hello, who are you looking for?",
+		"words": [
+			"nin2-您",
+			"hao3-好",
+			"qing3wen4-請問",
+			"zhao3-找",
+			"shei2-誰"
+		]
+	},
+	{
+		"id": "be-formal-2",
+		"trad": "我找王先生。",
+		"pinyin": "Wǒ zhǎo Wáng xiānshēng.",
+		"en": "I'm looking for Mr. Wang.",
+		"words": [
+			"wo3-我",
+			"zhao3-找",
+			"xian1sheng1-先生"
+		]
+	},
+	{
+		"id": "be-formal-3",
+		"trad": "請問您是？",
+		"pinyin": "Qǐngwèn nín shì?",
+		"en": "And you are?",
+		"words": [
+			"qing3wen4-請問",
+			"nin2-您",
+			"shi4-是"
+		]
+	},
+	{
+		"id": "be-formal-4",
+		"trad": "我是他的朋友。",
+		"pinyin": "Wǒ shì tā de péngyǒu.",
+		"en": "I'm his friend.",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"ta1-他",
+			"de-的",
+			"peng2you3-朋友"
+		]
+	},
+	{
+		"id": "be-formal-5",
+		"trad": "好的，請坐。",
+		"pinyin": "Hǎo de, qǐng zuò.",
+		"en": "All right, please sit.",
+		"words": [
+			"hao3-好",
+			"de-的",
+			"qing3-請",
+			"zuo4-坐"
+		]
+	},
+	{
+		"id": "be-formal-example-3",
+		"trad": "請問，王小姐在嗎？",
+		"pinyin": "Qǐngwèn, Wáng xiǎojiě zài ma?",
+		"en": "Excuse me, is Ms. Wang here?",
+		"words": [
+			"qing3wen4-請問",
+			"xiao3jie3-小姐",
+			"zai4-在",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "be-formal-example-4",
+		"trad": "女士，您好。",
+		"pinyin": "Nǚshì, nín hǎo.",
+		"en": "Hello, madam.",
+		"words": [
+			"nv3shi4-女士",
+			"nin2-您",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "be-formal-reply-2",
+		"trad": "王先生在那邊。",
+		"pinyin": "Wáng xiānshēng zài nàbiān.",
+		"en": "Mr. Wang is over there.",
+		"words": [
+			"xian1sheng1-先生",
+			"zai4-在",
+			"na4bian1-那邊"
+		]
+	},
+	{
+		"id": "be-formal-reply-3",
+		"trad": "王先生不在。",
+		"pinyin": "Wáng xiānshēng bú zài.",
+		"en": "Mr. Wang isn't here.",
+		"words": [
+			"xian1sheng1-先生",
+			"bu4-不",
+			"zai4-在"
+		]
+	},
+	{
+		"id": "how-old-1",
+		"trad": "你今年幾歲？",
+		"pinyin": "Nǐ jīnnián jǐ suì?",
+		"en": "How old are you?",
+		"words": [
+			"ni3-你",
+			"jin1nian2-今年",
+			"ji3-幾",
+			"sui4-歲"
+		]
+	},
+	{
+		"id": "how-old-2",
+		"trad": "三十歲。",
+		"pinyin": "Sānshí suì.",
+		"en": "Thirty.",
+		"words": [
+			"san1-三",
+			"shi2-十",
+			"sui4-歲"
+		]
+	},
+	{
+		"id": "how-old-3",
+		"trad": "你去年也有來台灣嗎？",
+		"pinyin": "Nǐ qùnián yě yǒu lái Táiwān ma?",
+		"en": "Did you come to Taiwan last year too?",
+		"words": [
+			"ni3-你",
+			"qu4nian2-去年",
+			"ye3-也",
+			"you3-有",
+			"lai2-來",
+			"tai2wan1-台灣",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "how-old-4",
+		"trad": "對，明年也想來。",
+		"pinyin": "Duì, míngnián yě xiǎng lái.",
+		"en": "Yes, and I'd like to come next year too.",
+		"words": [
+			"dui4-對",
+			"ming2nian2-明年",
+			"ye3-也",
+			"xiang3-想",
+			"lai2-來"
+		]
+	},
+	{
+		"id": "how-old-5",
+		"trad": "太好了！",
+		"pinyin": "Tài hǎo le!",
+		"en": "Great!",
+		"words": [
+			"tai4-太",
+			"hao3-好",
+			"le-了"
+		]
+	},
+	{
+		"id": "how-old-example-5",
+		"trad": "我在台灣住了一年。",
+		"pinyin": "Wǒ zài Táiwān zhù le yì nián.",
+		"en": "I lived in Taiwan for a year.",
+		"words": [
+			"wo3-我",
+			"zai4-在",
+			"tai2wan1-台灣",
+			"zhu4-住",
+			"le-了",
+			"yi1-一",
+			"nian2-年"
+		]
+	},
+	{
+		"id": "how-old-reply-2",
+		"trad": "我女兒也三十歲！",
+		"pinyin": "Wǒ nǚ'ér yě sānshí suì!",
+		"en": "My daughter is thirty too!",
+		"words": [
+			"wo3-我",
+			"nv3er2-女兒",
+			"ye3-也",
+			"san1-三",
+			"shi2-十",
+			"sui4-歲"
+		]
+	},
+	{
+		"id": "how-old-reply-3",
+		"trad": "你明年還會來嗎？",
+		"pinyin": "Nǐ míngnián hái huì lái ma?",
+		"en": "Will you come again next year?",
+		"words": [
+			"ni3-你",
+			"ming2nian2-明年",
+			"hai2-還",
+			"hui4-會",
+			"lai2-來",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "learn-chinese-1",
+		"trad": "你在學中文嗎？",
+		"pinyin": "Nǐ zài xué Zhōngwén ma?",
+		"en": "Are you learning Chinese?",
+		"words": [
+			"ni3-你",
+			"zai4-在",
+			"xue2-學",
+			"zhong1wen2-中文",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "learn-chinese-2",
+		"trad": "對，我會說一點。",
+		"pinyin": "Duì, wǒ huì shuō yìdiǎn.",
+		"en": "Yes, I can speak a little.",
+		"words": [
+			"dui4-對",
+			"wo3-我",
+			"hui4-會",
+			"shuo1-說",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "learn-chinese-3",
+		"trad": "你會寫字嗎？",
+		"pinyin": "Nǐ huì xiě zì ma?",
+		"en": "Can you write characters?",
+		"words": [
+			"ni3-你",
+			"hui4-會",
+			"xie3-寫",
+			"zi4-字",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "learn-chinese-4",
+		"trad": "不會，我只會說。",
+		"pinyin": "Bú huì, wǒ zhǐ huì shuō.",
+		"en": "No, I can only speak.",
+		"words": [
+			"bu4-不",
+			"hui4-會",
+			"wo3-我",
+			"shuo1-說"
+		]
+	},
+	{
+		"id": "learn-chinese-5",
+		"trad": "沒關係，慢慢學。",
+		"pinyin": "Méi guānxi, mànmàn xué.",
+		"en": "That's fine, take your time.",
+		"words": [
+			"mei2guan1xi-沒關係",
+			"man4-慢",
+			"xue2-學"
+		]
+	},
+	{
+		"id": "learn-chinese-example-2",
+		"trad": "我想學習中文。",
+		"pinyin": "Wǒ xiǎng xuéxí Zhōngwén.",
+		"en": "I'd like to study Chinese.",
+		"words": [
+			"wo3-我",
+			"xiang3-想",
+			"xue2xi2-學習",
+			"zhong1wen2-中文"
+		]
+	},
+	{
+		"id": "learn-chinese-example-5",
+		"trad": "漢字很漂亮。",
+		"pinyin": "Hànzì hěn piàoliàng.",
+		"en": "Chinese characters are beautiful.",
+		"words": [
+			"han4zi4-漢字",
+			"hen3-很",
+			"piao4liang4-漂亮"
+		]
+	},
+	{
+		"id": "learn-chinese-reply-2",
+		"trad": "你的中文很好！",
+		"pinyin": "Nǐ de Zhōngwén hěn hǎo!",
+		"en": "Your Chinese is very good!",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"zhong1wen2-中文",
+			"hen3-很",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "learn-chinese-reply-3",
+		"trad": "你學多久了？",
+		"pinyin": "Nǐ xué duōjiǔ le?",
+		"en": "How long have you been learning?",
+		"words": [
+			"ni3-你",
+			"xue2-學",
+			"duo1jiu3-多久",
+			"le-了"
+		]
+	},
+	{
+		"id": "learn-chinese-casual",
+		"trad": "加油！",
+		"pinyin": "Jiāyóu!",
+		"en": "You can do it!",
+		"words": [],
+		"register": "casual",
+		"note": "Literally \"add oil\". Taiwanese people say it to encourage anyone, all the time."
+	},
+	{
+		"id": "my-friends-1",
+		"trad": "她是你女朋友嗎？",
+		"pinyin": "Tā shì nǐ nǚpéngyǒu ma?",
+		"en": "Is she your girlfriend?",
+		"words": [
+			"ta1-她",
+			"shi4-是",
+			"ni3-你",
+			"nv3peng2you3-女朋友",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-friends-2",
+		"trad": "不是，她是我朋友。",
+		"pinyin": "Bú shì, tā shì wǒ péngyǒu.",
+		"en": "No, she's my friend.",
+		"words": [
+			"bu4-不",
+			"shi4-是",
+			"ta1-她",
+			"wo3-我",
+			"peng2you3-朋友"
+		]
+	},
+	{
+		"id": "my-friends-3",
+		"trad": "她叫什麼名字？",
+		"pinyin": "Tā jiào shénme míngzì?",
+		"en": "What's her name?",
+		"words": [
+			"ta1-她",
+			"jiao4-叫",
+			"shen2me-什麼",
+			"ming2zi4-名字"
+		]
+	},
+	{
+		"id": "my-friends-4",
+		"trad": "她叫小美。",
+		"pinyin": "Tā jiào Xiǎoměi.",
+		"en": "Her name is Xiaomei.",
+		"words": [
+			"ta1-她",
+			"jiao4-叫",
+			"xiao3-小"
+		]
+	},
+	{
+		"id": "my-friends-5",
+		"trad": "很高興認識妳！",
+		"pinyin": "Hěn gāoxìng rènshì nǐ!",
+		"en": "Nice to meet you!",
+		"words": [
+			"hen3-很",
+			"gao1xing4-高興",
+			"ren4shi4-認識"
+		]
+	},
+	{
+		"id": "my-friends-example-1",
+		"trad": "他是我男朋友。",
+		"pinyin": "Tā shì wǒ nánpéngyǒu.",
+		"en": "He is my boyfriend.",
+		"words": [
+			"ta1-他",
+			"shi4-是",
+			"wo3-我",
+			"nan2peng2you3-男朋友"
+		]
+	},
+	{
+		"id": "my-friends-example-3",
+		"trad": "男廁在哪裡？",
+		"pinyin": "Nán cè zài nǎlǐ?",
+		"en": "Where is the men's toilet?",
+		"words": [
+			"nan2-男",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "my-friends-example-4",
+		"trad": "女廁在那邊。",
+		"pinyin": "Nǚ cè zài nàbiān.",
+		"en": "The women's toilet is over there.",
+		"words": [
+			"nv3-女",
+			"zai4-在",
+			"na4bian1-那邊"
+		]
+	},
+	{
+		"id": "my-friends-reply-2",
+		"trad": "她很漂亮。",
+		"pinyin": "Tā hěn piàoliàng.",
+		"en": "She's very pretty.",
+		"words": [
+			"ta1-她",
+			"hen3-很",
+			"piao4liang4-漂亮"
+		]
+	},
+	{
+		"id": "my-friends-reply-3",
+		"trad": "她也是法國人嗎？",
+		"pinyin": "Tā yě shì Fàguó rén ma?",
+		"en": "Is she French too?",
+		"words": [
+			"ta1-她",
+			"ye3-也",
+			"shi4-是",
+			"fa4guo2-法國",
+			"ren2-人",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "we-and-they-1",
+		"trad": "你們要去哪裡？",
+		"pinyin": "Nǐmen yào qù nǎlǐ?",
+		"en": "Where are you all going?",
+		"words": [
+			"ni3men-你們",
+			"yao4-要",
+			"qu4-去",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "we-and-they-2",
+		"trad": "我們去夜市。",
+		"pinyin": "Wǒmen qù yèshì.",
+		"en": "We're going to the night market.",
+		"words": [
+			"wo3men-我們",
+			"qu4-去"
+		]
+	},
+	{
+		"id": "we-and-they-3",
+		"trad": "他們也去嗎？",
+		"pinyin": "Tāmen yě qù ma?",
+		"en": "Are they going too?",
+		"words": [
+			"ta1men-他們",
+			"ye3-也",
+			"qu4-去",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "we-and-they-4",
+		"trad": "對，我們都去。",
+		"pinyin": "Duì, wǒmen dōu qù.",
+		"en": "Yes, we're all going.",
+		"words": [
+			"dui4-對",
+			"wo3men-我們",
+			"dou1-都",
+			"qu4-去"
+		]
+	},
+	{
+		"id": "we-and-they-reply-2",
+		"trad": "我也想去！",
+		"pinyin": "Wǒ yě xiǎng qù!",
+		"en": "I want to go too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"xiang3-想",
+			"qu4-去"
+		]
+	},
+	{
+		"id": "we-and-they-reply-3",
+		"trad": "你們怎麼去？",
+		"pinyin": "Nǐmen zěnme qù?",
+		"en": "How are you getting there?",
+		"words": [
+			"ni3men-你們",
+			"zen3me-怎麼",
+			"qu4-去"
+		]
+	},
+	{
+		"id": "i-like-1",
+		"trad": "你喜歡唱歌嗎？",
+		"pinyin": "Nǐ xǐhuān chànggē ma?",
+		"en": "Do you like singing?",
+		"words": [
+			"ni3-你",
+			"xi3huan1-喜歡",
+			"chang4-唱",
+			"ge1-歌",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "i-like-2",
+		"trad": "我喜歡聽，不會唱。",
+		"pinyin": "Wǒ xǐhuān tīng, bú huì chàng.",
+		"en": "I like listening, I can't sing.",
+		"words": [
+			"wo3-我",
+			"xi3huan1-喜歡",
+			"ting1-聽",
+			"bu4-不",
+			"hui4-會",
+			"chang4-唱"
+		]
+	},
+	{
+		"id": "i-like-3",
+		"trad": "你喜歡什麼歌？",
+		"pinyin": "Nǐ xǐhuān shénme gē?",
+		"en": "What songs do you like?",
+		"words": [
+			"ni3-你",
+			"xi3huan1-喜歡",
+			"shen2me-什麼",
+			"ge1-歌"
+		]
+	},
+	{
+		"id": "i-like-4",
+		"trad": "台灣的歌。",
+		"pinyin": "Táiwān de gē.",
+		"en": "Taiwanese songs.",
+		"words": [
+			"tai2wan1-台灣",
+			"de-的",
+			"ge1-歌"
+		]
+	},
+	{
+		"id": "i-like-5",
+		"trad": "我也喜歡！",
+		"pinyin": "Wǒ yě xǐhuān!",
+		"en": "I like them too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"xi3huan1-喜歡"
+		]
+	},
+	{
+		"id": "i-like-reply-2",
+		"trad": "沒關係，我也不會。",
+		"pinyin": "Méi guānxi, wǒ yě bú huì.",
+		"en": "That's fine, I can't either.",
+		"words": [
+			"mei2guan1xi-沒關係",
+			"wo3-我",
+			"ye3-也",
+			"bu4-不",
+			"hui4-會"
+		]
+	},
+	{
+		"id": "i-like-reply-3",
+		"trad": "我很喜歡唱！",
+		"pinyin": "Wǒ hěn xǐhuān chàng!",
+		"en": "I love singing!",
+		"words": [
+			"wo3-我",
+			"hen3-很",
+			"xi3huan1-喜歡",
+			"chang4-唱"
+		]
+	},
+	{
+		"id": "watch-a-movie-1",
+		"trad": "你喜歡看電影嗎？",
+		"pinyin": "Nǐ xǐhuān kàn diànyǐng ma?",
+		"en": "Do you like watching movies?",
+		"words": [
+			"ni3-你",
+			"xi3huan1-喜歡",
+			"kan4-看",
+			"dian4ying3-電影",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "watch-a-movie-2",
+		"trad": "非常喜歡！",
+		"pinyin": "Fēicháng xǐhuān!",
+		"en": "I love it!",
+		"words": [
+			"fei1chang2-非常",
+			"xi3huan1-喜歡"
+		]
+	},
+	{
+		"id": "watch-a-movie-3",
+		"trad": "這部電影好看嗎？",
+		"pinyin": "Zhè bù diànyǐng hǎokàn ma?",
+		"en": "Is this movie good?",
+		"words": [
+			"zhe4-這",
+			"dian4ying3-電影",
+			"hao3kan4-好看",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "watch-a-movie-4",
+		"trad": "我還沒看。",
+		"pinyin": "Wǒ hái méi kàn.",
+		"en": "I haven't seen it yet.",
+		"words": [
+			"wo3-我",
+			"hai2-還",
+			"kan4-看"
+		]
+	},
+	{
+		"id": "watch-a-movie-5",
+		"trad": "我們去看，好嗎？",
+		"pinyin": "Wǒmen qù kàn, hǎo ma?",
+		"en": "Shall we go and see it?",
+		"words": [
+			"wo3men-我們",
+			"qu4-去",
+			"kan4-看",
+			"hao3-好",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "watch-a-movie-example-4",
+		"trad": "電影院在哪裡？",
+		"pinyin": "Diànyǐngyuàn zài nǎlǐ?",
+		"en": "Where is the cinema?",
+		"words": [
+			"dian4ying3yuan4-電影院",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "watch-a-movie-reply-2",
+		"trad": "你想去電影院嗎？",
+		"pinyin": "Nǐ xiǎng qù diànyǐngyuàn ma?",
+		"en": "Do you want to go to the cinema?",
+		"words": [
+			"ni3-你",
+			"xiang3-想",
+			"qu4-去",
+			"dian4ying3yuan4-電影院",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "watch-a-movie-reply-3",
+		"trad": "我不喜歡看電影。",
+		"pinyin": "Wǒ bù xǐhuān kàn diànyǐng.",
+		"en": "I don't like movies.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"xi3huan1-喜歡",
+			"kan4-看",
+			"dian4ying3-電影"
+		]
+	},
+	{
+		"id": "play-games-1",
+		"trad": "你在玩什麼？",
+		"pinyin": "Nǐ zài wán shénme?",
+		"en": "What are you playing?",
+		"words": [
+			"ni3-你",
+			"zai4-在",
+			"wan2-玩",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "play-games-2",
+		"trad": "電腦遊戲。你要玩嗎？",
+		"pinyin": "Diànnǎo yóuxì. Nǐ yào wán ma?",
+		"en": "A computer game. Do you want to play?",
+		"words": [
+			"dian4nao3-電腦",
+			"ni3-你",
+			"yao4-要",
+			"wan2-玩",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "play-games-3",
+		"trad": "好玩嗎？",
+		"pinyin": "Hǎowán ma?",
+		"en": "Is it fun?",
+		"words": [
+			"hao3wan2-好玩",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "play-games-4",
+		"trad": "真的很好玩！",
+		"pinyin": "Zhēn de hěn hǎowán!",
+		"en": "It's really fun!",
+		"words": [
+			"zhen1-真",
+			"de-的",
+			"hen3-很",
+			"hao3wan2-好玩"
+		]
+	},
+	{
+		"id": "play-games-5",
+		"trad": "我也想玩！",
+		"pinyin": "Wǒ yě xiǎng wán!",
+		"en": "I want to play too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"xiang3-想",
+			"wan2-玩"
+		]
+	},
+	{
+		"id": "play-games-reply-2",
+		"trad": "這個不好玩。",
+		"pinyin": "Zhège bù hǎowán.",
+		"en": "This one isn't fun.",
+		"words": [
+			"zhe4ge-這個",
+			"bu4-不",
+			"hao3wan2-好玩"
+		]
+	},
+	{
+		"id": "play-games-reply-3",
+		"trad": "等一下，我在忙！",
+		"pinyin": "Děng yíxià, wǒ zài máng!",
+		"en": "Wait, I'm busy!",
+		"words": [
+			"deng3-等",
+			"yi2xia4-一下",
+			"wo3-我",
+			"zai4-在",
+			"mang2-忙"
+		]
+	},
+	{
+		"id": "play-games-casual",
+		"trad": "好好玩喔！",
+		"pinyin": "Hǎo hǎowán o!",
+		"en": "So much fun!",
+		"words": [
+			"hao3-好",
+			"hao3wan2-好玩"
+		],
+		"register": "casual",
+		"note": "好 before an adjective means \"so\". Very common in Taiwan with friends."
+	},
+	{
+		"id": "read-books-1",
+		"trad": "這本書好看嗎？",
+		"pinyin": "Zhè běn shū hǎokàn ma?",
+		"en": "Is this book good?",
+		"words": [
+			"zhe4-這",
+			"ben3-本",
+			"shu1-書",
+			"hao3kan4-好看",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "read-books-2",
+		"trad": "很好看，也很好讀。",
+		"pinyin": "Hěn hǎokàn, yě hěn hǎo dú.",
+		"en": "Very good, and easy to read.",
+		"words": [
+			"hen3-很",
+			"hao3kan4-好看",
+			"ye3-也",
+			"hao3-好",
+			"du2-讀"
+		]
+	},
+	{
+		"id": "read-books-3",
+		"trad": "好，我買這本。",
+		"pinyin": "Hǎo, wǒ mǎi zhè běn.",
+		"en": "OK, I'll buy this one.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"mai3-買",
+			"zhe4-這",
+			"ben3-本"
+		]
+	},
+	{
+		"id": "read-books-4",
+		"trad": "三百塊，謝謝。",
+		"pinyin": "Sānbǎi kuài, xièxie.",
+		"en": "Three hundred, thank you.",
+		"words": [
+			"san1-三",
+			"bai3-百",
+			"kuai4-塊",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "read-books-example-2",
+		"trad": "我喜歡這家書店。",
+		"pinyin": "Wǒ xǐhuān zhè jiā shūdiàn.",
+		"en": "I like this bookstore.",
+		"words": [
+			"wo3-我",
+			"xi3huan1-喜歡",
+			"zhe4-這",
+			"jia1-家",
+			"shu1dian4-書店"
+		]
+	},
+	{
+		"id": "read-books-reply-2",
+		"trad": "我還沒讀。",
+		"pinyin": "Wǒ hái méi dú.",
+		"en": "I haven't read it yet.",
+		"words": [
+			"wo3-我",
+			"hai2-還",
+			"du2-讀"
+		]
+	},
+	{
+		"id": "read-books-reply-3",
+		"trad": "這本很難。",
+		"pinyin": "Zhè běn hěn nán.",
+		"en": "This one is hard.",
+		"words": [
+			"zhe4-這",
+			"ben3-本",
+			"hen3-很"
+		]
+	},
+	{
+		"id": "what-do-you-think-1",
+		"trad": "你覺得台灣的電視好看嗎？",
+		"pinyin": "Nǐ juéde Táiwān de diànshì hǎokàn ma?",
+		"en": "Do you think Taiwanese TV is good?",
+		"words": [
+			"ni3-你",
+			"jue2de-覺得",
+			"tai2wan1-台灣",
+			"de-的",
+			"dian4shi4-電視",
+			"hao3kan4-好看",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "what-do-you-think-2",
+		"trad": "有的很好看。",
+		"pinyin": "Yǒude hěn hǎokàn.",
+		"en": "Some of it is very good.",
+		"words": [
+			"you3de-有的",
+			"hen3-很",
+			"hao3kan4-好看"
+		]
+	},
+	{
+		"id": "what-do-you-think-3",
+		"trad": "有的很難看！",
+		"pinyin": "Yǒude hěn nánkàn!",
+		"en": "Some of it is awful!",
+		"words": [
+			"you3de-有的",
+			"hen3-很",
+			"kan4-看"
+		]
+	},
+	{
+		"id": "what-do-you-think-4",
+		"trad": "我喜歡這個。",
+		"pinyin": "Wǒ xǐhuān zhège.",
+		"en": "I like this one.",
+		"words": [
+			"wo3-我",
+			"xi3huan1-喜歡",
+			"zhe4ge-這個"
+		]
+	},
+	{
+		"id": "what-do-you-think-5",
+		"trad": "我也喜歡。",
+		"pinyin": "Wǒ yě xǐhuān.",
+		"en": "I like it too.",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"xi3huan1-喜歡"
+		]
+	},
+	{
+		"id": "what-do-you-think-example-4",
+		"trad": "有些人不喜歡。",
+		"pinyin": "Yǒuxiē rén bù xǐhuān.",
+		"en": "Some people don't like it.",
+		"words": [
+			"you3xie1-有些",
+			"ren2-人",
+			"bu4-不",
+			"xi3huan1-喜歡"
+		]
+	},
+	{
+		"id": "what-do-you-think-reply-2",
+		"trad": "我不太看電視。",
+		"pinyin": "Wǒ bú tài kàn diànshì.",
+		"en": "I don't really watch TV.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"tai4-太",
+			"kan4-看",
+			"dian4shi4-電視"
+		]
+	},
+	{
+		"id": "what-do-you-think-reply-3",
+		"trad": "你想看什麼？",
+		"pinyin": "Nǐ xiǎng kàn shénme?",
+		"en": "What do you want to watch?",
+		"words": [
+			"ni3-你",
+			"xiang3-想",
+			"kan4-看",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "i-cook-1",
+		"trad": "你會做飯嗎？",
+		"pinyin": "Nǐ huì zuòfàn ma?",
+		"en": "Can you cook?",
+		"words": [
+			"ni3-你",
+			"hui4-會",
+			"zuo4fan4-做飯",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "i-cook-2",
+		"trad": "會，我喜歡做飯。",
+		"pinyin": "Huì, wǒ xǐhuān zuòfàn.",
+		"en": "Yes, I like cooking.",
+		"words": [
+			"hui4-會",
+			"wo3-我",
+			"xi3huan1-喜歡",
+			"zuo4fan4-做飯"
+		]
+	},
+	{
+		"id": "i-cook-3",
+		"trad": "晚餐做什麼？",
+		"pinyin": "Wǎncān zuò shénme?",
+		"en": "What are you making for dinner?",
+		"words": [
+			"wan3can1-晚餐",
+			"zuo4-做",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "i-cook-4",
+		"trad": "雞肉飯。",
+		"pinyin": "Jīròu fàn.",
+		"en": "Chicken rice.",
+		"words": [
+			"ji1rou4-雞肉",
+			"fan4-飯"
+		]
+	},
+	{
+		"id": "i-cook-5",
+		"trad": "我也要吃！",
+		"pinyin": "Wǒ yě yào chī!",
+		"en": "I want some too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"yao4-要",
+			"chi1-吃"
+		]
+	},
+	{
+		"id": "i-cook-reply-2",
+		"trad": "我不會做飯。",
+		"pinyin": "Wǒ bú huì zuòfàn.",
+		"en": "I can't cook.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"hui4-會",
+			"zuo4fan4-做飯"
+		]
+	},
+	{
+		"id": "i-cook-reply-3",
+		"trad": "可以去你家吃嗎？",
+		"pinyin": "Kěyǐ qù nǐ jiā chī ma?",
+		"en": "Can I come and eat at your place?",
+		"words": [
+			"ke3yi3-可以",
+			"qu4-去",
+			"ni3-你",
+			"jia1-家",
+			"chi1-吃",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "cats-and-dogs-1",
+		"trad": "這隻狗叫什麼名字？",
+		"pinyin": "Zhè zhī gǒu jiào shénme míngzì?",
+		"en": "What's this dog's name?",
+		"words": [
+			"zhe4-這",
+			"zhi1-隻",
+			"gou3-狗",
+			"jiao4-叫",
+			"shen2me-什麼",
+			"ming2zi4-名字"
+		]
+	},
+	{
+		"id": "cats-and-dogs-2",
+		"trad": "牠叫珍珠。",
+		"pinyin": "Tā jiào Zhēnzhū.",
+		"en": "Its name is Pearl.",
+		"words": [
+			"jiao4-叫"
+		]
+	},
+	{
+		"id": "cats-and-dogs-3",
+		"trad": "名字很好聽！",
+		"pinyin": "Míngzì hěn hǎotīng!",
+		"en": "That's a lovely name!",
+		"words": [
+			"ming2zi4-名字",
+			"hen3-很",
+			"hao3ting1-好聽"
+		]
+	},
+	{
+		"id": "cats-and-dogs-4",
+		"trad": "你也喜歡貓嗎？",
+		"pinyin": "Nǐ yě xǐhuān māo ma?",
+		"en": "Do you like cats too?",
+		"words": [
+			"ni3-你",
+			"ye3-也",
+			"xi3huan1-喜歡",
+			"mao1-貓",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "cats-and-dogs-5",
+		"trad": "我都喜歡。",
+		"pinyin": "Wǒ dōu xǐhuān.",
+		"en": "I like both.",
+		"words": [
+			"wo3-我",
+			"dou1-都",
+			"xi3huan1-喜歡"
+		]
+	},
+	{
+		"id": "cats-and-dogs-reply-2",
+		"trad": "你喜歡狗嗎？",
+		"pinyin": "Nǐ xǐhuān gǒu ma?",
+		"en": "Do you like dogs?",
+		"words": [
+			"ni3-你",
+			"xi3huan1-喜歡",
+			"gou3-狗",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "cats-and-dogs-reply-3",
+		"trad": "牠還沒有名字。",
+		"pinyin": "Tā hái méiyǒu míngzì.",
+		"en": "It doesn't have a name yet.",
+		"words": [
+			"hai2-還",
+			"mei2you3-沒有",
+			"ming2zi4-名字"
+		]
+	},
+	{
+		"id": "cats-and-dogs-casual",
+		"trad": "好可愛喔！",
+		"pinyin": "Hǎo kě'ài o!",
+		"en": "So cute!",
+		"words": [
+			"hao3-好",
+			"ai4-愛"
+		],
+		"register": "casual",
+		"note": "You hear this everywhere in Taiwan, for animals, food and children."
+	},
+	{
+		"id": "how-are-you-1",
+		"trad": "你最近怎麼樣？",
+		"pinyin": "Nǐ zuìjìn zěnmeyàng?",
+		"en": "How have you been?",
+		"words": [
+			"ni3-你",
+			"zui4jin4-最近",
+			"zen3meyang4-怎麼樣"
+		]
+	},
+	{
+		"id": "how-are-you-2",
+		"trad": "不錯，你呢？",
+		"pinyin": "Búcuò, nǐ ne?",
+		"en": "Not bad, and you?",
+		"words": [
+			"bu2cuo4-不錯",
+			"ni3-你",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "how-are-you-3",
+		"trad": "我很忙。",
+		"pinyin": "Wǒ hěn máng.",
+		"en": "I'm very busy.",
+		"words": [
+			"wo3-我",
+			"hen3-很",
+			"mang2-忙"
+		]
+	},
+	{
+		"id": "how-are-you-4",
+		"trad": "在忙什麼？",
+		"pinyin": "Zài máng shénme?",
+		"en": "Busy with what?",
+		"words": [
+			"zai4-在",
+			"mang2-忙",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "how-are-you-5",
+		"trad": "買東西！",
+		"pinyin": "Mǎi dōngxī!",
+		"en": "Shopping!",
+		"words": [
+			"mai3-買",
+			"dong1xi1-東西"
+		]
+	},
+	{
+		"id": "how-are-you-reply-2",
+		"trad": "我也還不錯。",
+		"pinyin": "Wǒ yě hái búcuò.",
+		"en": "I'm doing fine too.",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"hai2-還",
+			"bu2cuo4-不錯"
+		]
+	},
+	{
+		"id": "how-are-you-reply-3",
+		"trad": "不太好。",
+		"pinyin": "Bú tài hǎo.",
+		"en": "Not so good.",
+		"words": [
+			"bu4-不",
+			"tai4-太",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "how-are-you-casual",
+		"trad": "還好啦。",
+		"pinyin": "Hái hǎo la.",
+		"en": "I'm all right.",
+		"words": [
+			"hai2-還",
+			"hao3-好"
+		],
+		"register": "casual",
+		"note": "A modest, relaxed answer. With friends."
+	},
+	{
+		"id": "are-you-ok-1",
+		"trad": "怎麼了？你沒事吧？",
+		"pinyin": "Zěnme le? Nǐ méishì ba?",
+		"en": "What's wrong? Are you OK?",
+		"words": [
+			"zen3me-怎麼",
+			"le-了",
+			"ni3-你",
+			"mei2shi4-沒事",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "are-you-ok-2",
+		"trad": "沒事，有點累。",
+		"pinyin": "Méishì, yǒudiǎn lèi.",
+		"en": "It's nothing, I'm a bit tired.",
+		"words": [
+			"mei2shi4-沒事",
+			"you3dian3-有點",
+			"lei4-累"
+		]
+	},
+	{
+		"id": "are-you-ok-3",
+		"trad": "我知道，你很忙。",
+		"pinyin": "Wǒ zhīdào, nǐ hěn máng.",
+		"en": "I know, you're very busy.",
+		"words": [
+			"wo3-我",
+			"zhi1dao4-知道",
+			"ni3-你",
+			"hen3-很",
+			"mang2-忙"
+		]
+	},
+	{
+		"id": "are-you-ok-4",
+		"trad": "對，太忙了。",
+		"pinyin": "Duì, tài máng le.",
+		"en": "Yes, too busy.",
+		"words": [
+			"dui4-對",
+			"tai4-太",
+			"mang2-忙",
+			"le-了"
+		]
+	},
+	{
+		"id": "are-you-ok-reply-2",
+		"trad": "我不知道怎麼說。",
+		"pinyin": "Wǒ bù zhīdào zěnme shuō.",
+		"en": "I don't know how to say it.",
+		"words": [
+			"wo3-我",
+			"bu4-不",
+			"zhi1dao4-知道",
+			"zen3me-怎麼",
+			"shuo1-說"
+		]
+	},
+	{
+		"id": "are-you-ok-reply-3",
+		"trad": "我的手機不見了。",
+		"pinyin": "Wǒ de shǒujī bújiàn le.",
+		"en": "My phone is gone.",
+		"words": [
+			"wo3-我",
+			"de-的",
+			"shou3ji1-手機",
+			"bu4-不",
+			"jian4-見",
+			"le-了"
+		]
+	},
+	{
+		"id": "so-tired-1",
+		"trad": "你累了嗎？",
+		"pinyin": "Nǐ lèi le ma?",
+		"en": "Are you tired?",
+		"words": [
+			"ni3-你",
+			"lei4-累",
+			"le-了",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "so-tired-2",
+		"trad": "對，我想睡覺。",
+		"pinyin": "Duì, wǒ xiǎng shuìjiào.",
+		"en": "Yes, I want to sleep.",
+		"words": [
+			"dui4-對",
+			"wo3-我",
+			"xiang3-想",
+			"shui4jiao4-睡覺"
+		]
+	},
+	{
+		"id": "so-tired-3",
+		"trad": "那你先回家吧。",
+		"pinyin": "Nà nǐ xiān huí jiā ba.",
+		"en": "You should head home, then.",
+		"words": [
+			"na4-那",
+			"ni3-你",
+			"hui2-回",
+			"jia1-家",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "so-tired-4",
+		"trad": "好，再見！",
+		"pinyin": "Hǎo, zàijiàn!",
+		"en": "OK, goodbye!",
+		"words": [
+			"hao3-好",
+			"zai4jian4-再見"
+		]
+	},
+	{
+		"id": "so-tired-5",
+		"trad": "回家早點睡！",
+		"pinyin": "Huí jiā zǎodiǎn shuì!",
+		"en": "Get some sleep when you're home!",
+		"words": [
+			"hui2-回",
+			"jia1-家",
+			"zao3-早",
+			"dian3-點",
+			"shui4-睡"
+		]
+	},
+	{
+		"id": "so-tired-reply-2",
+		"trad": "你可以睡這裡。",
+		"pinyin": "Nǐ kěyǐ shuì zhèlǐ.",
+		"en": "You can sleep here.",
+		"words": [
+			"ni3-你",
+			"ke3yi3-可以",
+			"shui4-睡",
+			"zhe4li3-這裡"
+		]
+	},
+	{
+		"id": "so-tired-reply-3",
+		"trad": "我還不想睡。",
+		"pinyin": "Wǒ hái bù xiǎng shuì.",
+		"en": "I don't want to sleep yet.",
+		"words": [
+			"wo3-我",
+			"hai2-還",
+			"bu4-不",
+			"xiang3-想",
+			"shui4-睡"
+		]
+	},
+	{
+		"id": "when-did-you-come-1",
+		"trad": "你什麼時候來的？",
+		"pinyin": "Nǐ shénme shíhòu lái de?",
+		"en": "When did you arrive?",
+		"words": [
+			"ni3-你",
+			"shen2me-什麼",
+			"shi2hou4-時候",
+			"lai2-來",
+			"de-的"
+		]
+	},
+	{
+		"id": "when-did-you-come-2",
+		"trad": "昨天來的。",
+		"pinyin": "Zuótiān lái de.",
+		"en": "Yesterday.",
+		"words": [
+			"zuo2tian1-昨天",
+			"lai2-來",
+			"de-的"
+		]
+	},
+	{
+		"id": "when-did-you-come-3",
+		"trad": "你喜歡台灣嗎？",
+		"pinyin": "Nǐ xǐhuān Táiwān ma?",
+		"en": "Do you like Taiwan?",
+		"words": [
+			"ni3-你",
+			"xi3huan1-喜歡",
+			"tai2wan1-台灣",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "when-did-you-come-4",
+		"trad": "很喜歡，人都很好。",
+		"pinyin": "Hěn xǐhuān, rén dōu hěn hǎo.",
+		"en": "Very much, everyone is so nice.",
+		"words": [
+			"hen3-很",
+			"xi3huan1-喜歡",
+			"ren2-人",
+			"dou1-都",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "when-did-you-come-5",
+		"trad": "謝謝！玩得開心喔！",
+		"pinyin": "Xièxie! Wán de kāixīn o!",
+		"en": "Thank you! Have fun!",
+		"words": [
+			"xie4xie-謝謝",
+			"wan2-玩",
+			"kai1xin1-開心"
+		]
+	},
+	{
+		"id": "when-did-you-come-example-5",
+		"trad": "我愛台灣！",
+		"pinyin": "Wǒ ài Táiwān!",
+		"en": "I love Taiwan!",
+		"words": [
+			"wo3-我",
+			"ai4-愛",
+			"tai2wan1-台灣"
+		]
+	},
+	{
+		"id": "when-did-you-come-reply-2",
+		"trad": "你什麼時候回去？",
+		"pinyin": "Nǐ shénme shíhòu huíqù?",
+		"en": "When are you going back?",
+		"words": [
+			"ni3-你",
+			"shen2me-什麼",
+			"shi2hou4-時候",
+			"hui2-回",
+			"qu4-去"
+		]
+	},
+	{
+		"id": "when-did-you-come-reply-3",
+		"trad": "你是來玩的嗎？",
+		"pinyin": "Nǐ shì lái wán de ma?",
+		"en": "Are you here on holiday?",
+		"words": [
+			"ni3-你",
+			"shi4-是",
+			"lai2-來",
+			"wan2-玩",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-job-1",
+		"trad": "你做什麼工作？",
+		"pinyin": "Nǐ zuò shénme gōngzuò?",
+		"en": "What do you do for work?",
+		"words": [
+			"ni3-你",
+			"zuo4-做",
+			"shen2me-什麼",
+			"gong1zuo4-工作"
+		]
+	},
+	{
+		"id": "my-job-2",
+		"trad": "我是設計師。",
+		"pinyin": "Wǒ shì shèjìshī.",
+		"en": "I'm a designer.",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"she4ji4shi1-設計師"
+		]
+	},
+	{
+		"id": "my-job-3",
+		"trad": "你的公司在哪裡？",
+		"pinyin": "Nǐ de gōngsī zài nǎlǐ?",
+		"en": "Where is your company?",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"gong1si1-公司",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "my-job-5",
+		"trad": "真不錯！",
+		"pinyin": "Zhēn búcuò!",
+		"en": "That's really nice!",
+		"words": [
+			"zhen1-真",
+			"bu2cuo4-不錯"
+		]
+	},
+	{
+		"id": "my-job-example-4",
+		"trad": "你明天能來嗎？",
+		"pinyin": "Nǐ míngtiān néng lái ma?",
+		"en": "Can you come tomorrow?",
+		"words": [
+			"ni3-你",
+			"ming2tian1-明天",
+			"neng2-能",
+			"lai2-來",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-job-reply-2",
+		"trad": "我也是設計師！",
+		"pinyin": "Wǒ yě shì shèjìshī!",
+		"en": "I'm a designer too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"shi4-是",
+			"she4ji4shi1-設計師"
+		]
+	},
+	{
+		"id": "my-job-reply-3",
+		"trad": "工作忙嗎？",
+		"pinyin": "Gōngzuò máng ma?",
+		"en": "Is work busy?",
+		"words": [
+			"gong1zuo4-工作",
+			"mang2-忙",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "start-and-finish-work-1",
+		"trad": "你今天要上班嗎？",
+		"pinyin": "Nǐ jīntiān yào shàngbān ma?",
+		"en": "Do you have to work today?",
+		"words": [
+			"ni3-你",
+			"jin1tian1-今天",
+			"yao4-要",
+			"shang4ban1-上班",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "start-and-finish-work-2",
+		"trad": "對，我現在在上班。",
+		"pinyin": "Duì, wǒ xiànzài zài shàngbān.",
+		"en": "Yes, I'm at work now.",
+		"words": [
+			"dui4-對",
+			"wo3-我",
+			"xian4zai4-現在",
+			"zai4-在",
+			"shang4ban1-上班"
+		]
+	},
+	{
+		"id": "start-and-finish-work-3",
+		"trad": "你幾點下班？",
+		"pinyin": "Nǐ jǐ diǎn xiàbān?",
+		"en": "What time do you finish?",
+		"words": [
+			"ni3-你",
+			"ji3-幾",
+			"dian3-點",
+			"xia4ban1-下班"
+		]
+	},
+	{
+		"id": "start-and-finish-work-4",
+		"trad": "六點。",
+		"pinyin": "Liù diǎn.",
+		"en": "At six.",
+		"words": [
+			"liu4-六",
+			"dian3-點"
+		]
+	},
+	{
+		"id": "start-and-finish-work-5",
+		"trad": "好，我等你。",
+		"pinyin": "Hǎo, wǒ děng nǐ.",
+		"en": "OK, I'll wait for you.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"deng3-等",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "start-and-finish-work-reply-2",
+		"trad": "今天忙嗎？",
+		"pinyin": "Jīntiān máng ma?",
+		"en": "Are you busy today?",
+		"words": [
+			"jin1tian1-今天",
+			"mang2-忙",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "start-and-finish-work-reply-3",
+		"trad": "我下班了！",
+		"pinyin": "Wǒ xiàbān le!",
+		"en": "I've finished work!",
+		"words": [
+			"wo3-我",
+			"xia4ban1-下班",
+			"le-了"
+		]
+	},
+	{
+		"id": "phone-call-1",
+		"trad": "喂，你好。",
+		"pinyin": "Wéi, nǐ hǎo.",
+		"en": "Hello?",
+		"words": [
+			"wei2-喂",
+			"ni3hao3-你好"
+		]
+	},
+	{
+		"id": "phone-call-2",
+		"trad": "你好，王先生在嗎？",
+		"pinyin": "Nǐ hǎo, Wáng xiānshēng zài ma?",
+		"en": "Hello, is Mr. Wang there?",
+		"words": [
+			"ni3hao3-你好",
+			"xian1sheng1-先生",
+			"zai4-在",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "phone-call-3",
+		"trad": "他在講電話。",
+		"pinyin": "Tā zài jiǎng diànhuà.",
+		"en": "He's on the phone.",
+		"words": [
+			"ta1-他",
+			"zai4-在",
+			"dian4hua4-電話"
+		]
+	},
+	{
+		"id": "phone-call-4",
+		"trad": "可以請他打給我嗎？",
+		"pinyin": "Kěyǐ qǐng tā dǎ gěi wǒ ma?",
+		"en": "Can you ask him to call me?",
+		"words": [
+			"ke3yi3-可以",
+			"qing3-請",
+			"ta1-他",
+			"gei3-給",
+			"wo3-我",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "phone-call-5",
+		"trad": "好，您的電話是多少？",
+		"pinyin": "Hǎo, nín de diànhuà shì duōshǎo?",
+		"en": "OK, what's your number?",
+		"words": [
+			"hao3-好",
+			"nin2-您",
+			"de-的",
+			"dian4hua4-電話",
+			"shi4-是",
+			"duo1shao3-多少"
+		]
+	},
+	{
+		"id": "phone-call-example-3",
+		"trad": "我要打電話。",
+		"pinyin": "Wǒ yào dǎ diànhuà.",
+		"en": "I need to make a phone call.",
+		"words": [
+			"wo3-我",
+			"yao4-要",
+			"da3dian4hua4-打電話"
+		]
+	},
+	{
+		"id": "phone-call-reply-2",
+		"trad": "他今天不在。",
+		"pinyin": "Tā jīntiān bú zài.",
+		"en": "He isn't here today.",
+		"words": [
+			"ta1-他",
+			"jin1tian1-今天",
+			"bu4-不",
+			"zai4-在"
+		]
+	},
+	{
+		"id": "ask-a-question-1",
+		"trad": "我有一個問題。",
+		"pinyin": "Wǒ yǒu yí ge wèntí.",
+		"en": "I have a question.",
+		"words": [
+			"wo3-我",
+			"you3-有",
+			"yi1-一",
+			"ge-個",
+			"wen4ti2-問題"
+		]
+	},
+	{
+		"id": "ask-a-question-2",
+		"trad": "你問吧。",
+		"pinyin": "Nǐ wèn ba.",
+		"en": "Go ahead and ask.",
+		"words": [
+			"ni3-你",
+			"wen4-問",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "ask-a-question-3",
+		"trad": "這是什麼字？",
+		"pinyin": "Zhè shì shénme zì?",
+		"en": "What character is this?",
+		"words": [
+			"zhe4-這",
+			"shi4-是",
+			"shen2me-什麼",
+			"zi4-字"
+		]
+	},
+	{
+		"id": "ask-a-question-4",
+		"trad": "是「開」，開門的「開」。",
+		"pinyin": "Shì \"kāi\", kāimén de \"kāi\".",
+		"en": "It's \"open\", as in \"open the door\".",
+		"words": [
+			"shi4-是",
+			"kai1-開",
+			"de-的"
+		]
+	},
+	{
+		"id": "ask-a-question-5",
+		"trad": "懂了，謝謝！",
+		"pinyin": "Dǒng le, xièxie!",
+		"en": "I understand, thank you!",
+		"words": [
+			"dong3-懂",
+			"le-了",
+			"xie4xie-謝謝"
+		]
+	},
+	{
+		"id": "ask-a-question-example-3",
+		"trad": "他們在說話。",
+		"pinyin": "Tāmen zài shuōhuà.",
+		"en": "They are talking.",
+		"words": [
+			"ta1men-他們",
+			"zai4-在",
+			"shuo1hua4-說話"
+		]
+	},
+	{
+		"id": "ask-a-question-reply-2",
+		"trad": "等一下，我在忙。",
+		"pinyin": "Děng yíxià, wǒ zài máng.",
+		"en": "One moment, I'm busy.",
+		"words": [
+			"deng3-等",
+			"yi2xia4-一下",
+			"wo3-我",
+			"zai4-在",
+			"mang2-忙"
+		]
+	},
+	{
+		"id": "ask-a-question-reply-3",
+		"trad": "你可以問他。",
+		"pinyin": "Nǐ kěyǐ wèn tā.",
+		"en": "You can ask him.",
+		"words": [
+			"ni3-你",
+			"ke3yi3-可以",
+			"wen4-問",
+			"ta1-他"
+		]
+	},
+	{
+		"id": "new-project-1",
+		"trad": "你現在有時間嗎？",
+		"pinyin": "Nǐ xiànzài yǒu shíjiān ma?",
+		"en": "Do you have time now?",
+		"words": [
+			"ni3-你",
+			"xian4zai4-現在",
+			"you3-有",
+			"shi2jian1-時間",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "new-project-2",
+		"trad": "我正在講電話。",
+		"pinyin": "Wǒ zhèngzài jiǎng diànhuà.",
+		"en": "I'm on the phone.",
+		"words": [
+			"wo3-我",
+			"zheng4zai4-正在",
+			"dian4hua4-電話"
+		]
+	},
+	{
+		"id": "new-project-4",
+		"trad": "好了，什麼事？",
+		"pinyin": "Hǎo le, shénme shì?",
+		"en": "Done. What is it?",
+		"words": [
+			"hao3-好",
+			"le-了",
+			"shen2me-什麼",
+			"shi4-事"
+		]
+	},
+	{
+		"id": "new-project-5",
+		"trad": "你看，我的新電腦！",
+		"pinyin": "Nǐ kàn, wǒ de xīn diànnǎo!",
+		"en": "Look, my new computer!",
+		"words": [
+			"ni3-你",
+			"kan4-看",
+			"wo3-我",
+			"de-的",
+			"xin1-新",
+			"dian4nao3-電腦"
+		]
+	},
+	{
+		"id": "new-project-reply-2",
+		"trad": "沒關係，明天再說。",
+		"pinyin": "Méi guānxi, míngtiān zài shuō.",
+		"en": "No problem, let's talk tomorrow.",
+		"words": [
+			"mei2guan1xi-沒關係",
+			"ming2tian1-明天",
+			"zai4-再",
+			"shuo1-說"
+		]
+	},
+	{
+		"id": "new-project-reply-3",
+		"trad": "不好意思！",
+		"pinyin": "Bù hǎoyìsi!",
+		"en": "Oh, sorry!",
+		"words": [
+			"bu4-不",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "my-parents-1",
+		"trad": "你家有幾個人？",
+		"pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+		"en": "How many people are in your family?",
+		"words": [
+			"ni3-你",
+			"jia1-家",
+			"you3-有",
+			"ji3-幾",
+			"ge-個",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "my-parents-2",
+		"trad": "三個，爸爸、媽媽和我。",
+		"pinyin": "Sān ge, bàba, māma hé wǒ.",
+		"en": "Three: dad, mom and me.",
+		"words": [
+			"san1-三",
+			"ge-個",
+			"ba4ba-爸爸",
+			"ma1ma-媽媽",
+			"he2-和",
+			"wo3-我"
+		]
+	},
+	{
+		"id": "my-parents-3",
+		"trad": "你的家人也在台灣嗎？",
+		"pinyin": "Nǐ de jiārén yě zài Táiwān ma?",
+		"en": "Is your family in Taiwan too?",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"jia1ren2-家人",
+			"ye3-也",
+			"zai4-在",
+			"tai2wan1-台灣",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-parents-4",
+		"trad": "沒有，他們在法國。",
+		"pinyin": "Méiyǒu, tāmen zài Fàguó.",
+		"en": "No, they're in France.",
+		"words": [
+			"mei2you3-沒有",
+			"ta1men-他們",
+			"zai4-在",
+			"fa4guo2-法國"
+		]
+	},
+	{
+		"id": "my-parents-5",
+		"trad": "你想家嗎？",
+		"pinyin": "Nǐ xiǎng jiā ma?",
+		"en": "Do you miss home?",
+		"words": [
+			"ni3-你",
+			"xiang3-想",
+			"jia1-家",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-parents-example-4",
+		"trad": "我家有三口人。",
+		"pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+		"en": "There are three people in my family.",
+		"words": [
+			"wo3-我",
+			"jia1-家",
+			"you3-有",
+			"san1-三",
+			"kou3-口",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "my-parents-reply-2",
+		"trad": "我家有五個人。",
+		"pinyin": "Wǒ jiā yǒu wǔ ge rén.",
+		"en": "There are five people in my family.",
+		"words": [
+			"wo3-我",
+			"jia1-家",
+			"you3-有",
+			"wu3-五",
+			"ge-個",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "my-parents-reply-3",
+		"trad": "你爸爸做什麼工作？",
+		"pinyin": "Nǐ bàba zuò shénme gōngzuò?",
+		"en": "What does your dad do?",
+		"words": [
+			"ni3-你",
+			"ba4ba-爸爸",
+			"zuo4-做",
+			"shen2me-什麼",
+			"gong1zuo4-工作"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-1",
+		"trad": "你有哥哥嗎？",
+		"pinyin": "Nǐ yǒu gēge ma?",
+		"en": "Do you have an older brother?",
+		"words": [
+			"ni3-你",
+			"you3-有",
+			"ge1ge-哥哥",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-2",
+		"trad": "沒有，我有一個妹妹。",
+		"pinyin": "Méiyǒu, wǒ yǒu yí ge mèimei.",
+		"en": "No, I have a younger sister.",
+		"words": [
+			"mei2you3-沒有",
+			"wo3-我",
+			"you3-有",
+			"yi1-一",
+			"ge-個",
+			"mei4mei-妹妹"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-3",
+		"trad": "我有一個姐姐，一個弟弟。",
+		"pinyin": "Wǒ yǒu yí ge jiějie, yí ge dìdi.",
+		"en": "I have an older sister and a younger brother.",
+		"words": [
+			"wo3-我",
+			"you3-有",
+			"yi1-一",
+			"ge-個",
+			"jie3jie-姐姐",
+			"di4di-弟弟"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-4",
+		"trad": "你姐姐也住台北嗎？",
+		"pinyin": "Nǐ jiějie yě zhù Táiběi ma?",
+		"en": "Does your older sister live in Taipei too?",
+		"words": [
+			"ni3-你",
+			"jie3jie-姐姐",
+			"ye3-也",
+			"zhu4-住",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-5",
+		"trad": "對，她也住台北。",
+		"pinyin": "Duì, tā yě zhù Táiběi.",
+		"en": "Yes, she lives in Taipei too.",
+		"words": [
+			"dui4-對",
+			"ta1-她",
+			"ye3-也",
+			"zhu4-住"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-reply-2",
+		"trad": "你妹妹幾歲？",
+		"pinyin": "Nǐ mèimei jǐ suì?",
+		"en": "How old is your younger sister?",
+		"words": [
+			"ni3-你",
+			"mei4mei-妹妹",
+			"ji3-幾",
+			"sui4-歲"
+		]
+	},
+	{
+		"id": "brothers-and-sisters-reply-3",
+		"trad": "我沒有妹妹。",
+		"pinyin": "Wǒ méiyǒu mèimei.",
+		"en": "I don't have a younger sister.",
+		"words": [
+			"wo3-我",
+			"mei2you3-沒有",
+			"mei4mei-妹妹"
+		]
+	},
+	{
+		"id": "children-1",
+		"trad": "這是你的孩子嗎？",
+		"pinyin": "Zhè shì nǐ de háizi ma?",
+		"en": "Is this your child?",
+		"words": [
+			"zhe4-這",
+			"shi4-是",
+			"ni3-你",
+			"de-的",
+			"hai2zi-孩子",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "children-2",
+		"trad": "對，他是我兒子。",
+		"pinyin": "Duì, tā shì wǒ érzi.",
+		"en": "Yes, he's my son.",
+		"words": [
+			"dui4-對",
+			"ta1-他",
+			"shi4-是",
+			"wo3-我",
+			"er2zi-兒子"
+		]
+	},
+	{
+		"id": "children-3",
+		"trad": "小朋友，你幾歲？",
+		"pinyin": "Xiǎopéngyǒu, nǐ jǐ suì?",
+		"en": "Hi there, how old are you?",
+		"words": [
+			"xiao3peng2you3-小朋友",
+			"ni3-你",
+			"ji3-幾",
+			"sui4-歲"
+		]
+	},
+	{
+		"id": "children-4",
+		"trad": "他五歲，女兒三歲。",
+		"pinyin": "Tā wǔ suì, nǚ'ér sān suì.",
+		"en": "He's five, my daughter is three.",
+		"words": [
+			"ta1-他",
+			"wu3-五",
+			"sui4-歲",
+			"nv3er2-女兒",
+			"san1-三"
+		]
+	},
+	{
+		"id": "children-5",
+		"trad": "他們都好可愛！",
+		"pinyin": "Tāmen dōu hǎo kě'ài!",
+		"en": "They're both so cute!",
+		"words": [
+			"ta1men-他們",
+			"dou1-都",
+			"hao3-好",
+			"ai4-愛"
+		]
+	},
+	{
+		"id": "children-reply-2",
+		"trad": "對，她是我女兒。",
+		"pinyin": "Duì, tā shì wǒ nǚ'ér.",
+		"en": "Yes, she's my daughter.",
+		"words": [
+			"dui4-對",
+			"ta1-她",
+			"shi4-是",
+			"wo3-我",
+			"nv3er2-女兒"
+		]
+	},
+	{
+		"id": "children-reply-3",
+		"trad": "不是，是我姐姐的孩子。",
+		"pinyin": "Bú shì, shì wǒ jiějie de háizi.",
+		"en": "No, it's my older sister's child.",
+		"words": [
+			"bu4-不",
+			"shi4-是",
+			"wo3-我",
+			"jie3jie-姐姐",
+			"de-的",
+			"hai2zi-孩子"
+		]
+	},
+	{
+		"id": "going-to-school-1",
+		"trad": "你兒子上學了嗎？",
+		"pinyin": "Nǐ érzi shàngxué le ma?",
+		"en": "Does your son go to school yet?",
+		"words": [
+			"ni3-你",
+			"er2zi-兒子",
+			"shang4xue2-上學",
+			"le-了",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "going-to-school-2",
+		"trad": "對，他是小學生。",
+		"pinyin": "Duì, tā shì xiǎoxuéshēng.",
+		"en": "Yes, he's in primary school.",
+		"words": [
+			"dui4-對",
+			"ta1-他",
+			"shi4-是",
+			"xiao3xue2sheng1-小學生"
+		]
+	},
+	{
+		"id": "going-to-school-3",
+		"trad": "小學在哪裡？",
+		"pinyin": "Xiǎoxué zài nǎlǐ?",
+		"en": "Where is the primary school?",
+		"words": [
+			"xiao3xue2-小學",
+			"zai4-在",
+			"na3li3-哪裡"
+		]
+	},
+	{
+		"id": "going-to-school-4",
+		"trad": "在我家後面。",
+		"pinyin": "Zài wǒ jiā hòumiàn.",
+		"en": "Behind our home.",
+		"words": [
+			"zai4-在",
+			"wo3-我",
+			"jia1-家",
+			"hou4mian4-後面"
+		]
+	},
+	{
+		"id": "going-to-school-example-4",
+		"trad": "這裡有一間中學。",
+		"pinyin": "Zhèlǐ yǒu yì jiān zhōngxué.",
+		"en": "There is a secondary school here.",
+		"words": [
+			"zhe4li3-這裡",
+			"you3-有",
+			"yi1-一",
+			"zhong1xue2-中學"
+		]
+	},
+	{
+		"id": "going-to-school-example-5",
+		"trad": "我弟弟是中學生。",
+		"pinyin": "Wǒ dìdi shì zhōngxuéshēng.",
+		"en": "My younger brother is in secondary school.",
+		"words": [
+			"wo3-我",
+			"di4di-弟弟",
+			"shi4-是",
+			"zhong1xue2sheng1-中學生"
+		]
+	},
+	{
+		"id": "going-to-school-reply-2",
+		"trad": "他是中學生了。",
+		"pinyin": "Tā shì zhōngxuéshēng le.",
+		"en": "He's in secondary school now.",
+		"words": [
+			"ta1-他",
+			"shi4-是",
+			"zhong1xue2sheng1-中學生",
+			"le-了"
+		]
+	},
+	{
+		"id": "going-to-school-reply-3",
+		"trad": "他還小，才三歲。",
+		"pinyin": "Tā hái xiǎo, cái sān suì.",
+		"en": "He's still small, only three.",
+		"words": [
+			"ta1-他",
+			"hai2-還",
+			"xiao3-小",
+			"san1-三",
+			"sui4-歲"
+		]
+	},
+	{
+		"id": "at-university-2",
+		"trad": "對，我是大學生。",
+		"pinyin": "Duì, wǒ shì dàxuéshēng.",
+		"en": "Yes, I'm at university.",
+		"words": [
+			"dui4-對",
+			"wo3-我",
+			"shi4-是",
+			"da4xue2sheng1-大學生"
+		]
+	},
+	{
+		"id": "at-university-3",
+		"trad": "你讀哪間大學？",
+		"pinyin": "Nǐ dú nǎ jiān dàxué?",
+		"en": "Which university do you go to?",
+		"words": [
+			"ni3-你",
+			"du2-讀",
+			"na3-哪",
+			"da4xue2-大學"
+		]
+	},
+	{
+		"id": "at-university-4",
+		"trad": "我在台大讀書。",
+		"pinyin": "Wǒ zài Táidà dúshū.",
+		"en": "I study at Taiwan University.",
+		"words": [
+			"wo3-我",
+			"zai4-在",
+			"da4-大",
+			"du2shu1-讀書"
+		]
+	},
+	{
+		"id": "at-university-5",
+		"trad": "好厲害！",
+		"pinyin": "Hǎo lìhài!",
+		"en": "Impressive!",
+		"words": [
+			"hao3-好"
+		]
+	},
+	{
+		"id": "at-university-reply-2",
+		"trad": "不是，我已經在上班了。",
+		"pinyin": "Bú shì, wǒ yǐjīng zài shàngbān le.",
+		"en": "No, I already have a job.",
+		"words": [
+			"bu4-不",
+			"shi4-是",
+			"wo3-我",
+			"zai4-在",
+			"shang4ban1-上班",
+			"le-了"
+		]
+	},
+	{
+		"id": "at-university-reply-3",
+		"trad": "我是中學生。",
+		"pinyin": "Wǒ shì zhōngxuéshēng.",
+		"en": "I'm in secondary school.",
+		"words": [
+			"wo3-我",
+			"shi4-是",
+			"zhong1xue2sheng1-中學生"
+		]
+	},
+	{
+		"id": "my-teacher-1",
+		"trad": "她是你的老師嗎？",
+		"pinyin": "Tā shì nǐ de lǎoshī ma?",
+		"en": "Is she your teacher?",
+		"words": [
+			"ta1-她",
+			"shi4-是",
+			"ni3-你",
+			"de-的",
+			"lao3shi1-老師",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-teacher-2",
+		"trad": "對，她很好。",
+		"pinyin": "Duì, tā hěn hǎo.",
+		"en": "Yes, she's very nice.",
+		"words": [
+			"dui4-對",
+			"ta1-她",
+			"hen3-很",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "my-teacher-3",
+		"trad": "你的同學多嗎？",
+		"pinyin": "Nǐ de tóngxué duō ma?",
+		"en": "Do you have many classmates?",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"tong2xue2-同學",
+			"duo1-多",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-teacher-4",
+		"trad": "很多，學校裡也有法國人。",
+		"pinyin": "Hěn duō, xuéxiào lǐ yě yǒu Fàguó rén.",
+		"en": "Yes, many. There are French people at the school too.",
+		"words": [
+			"hen3-很",
+			"duo1-多",
+			"xue2xiao4-學校",
+			"li3-裡",
+			"ye3-也",
+			"you3-有",
+			"fa4guo2-法國",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "my-teacher-5",
+		"trad": "真的嗎？",
+		"pinyin": "Zhēn de ma?",
+		"en": "Really?",
+		"words": [
+			"zhen1-真",
+			"de-的",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-teacher-reply-2",
+		"trad": "她也是我的老師！",
+		"pinyin": "Tā yě shì wǒ de lǎoshī!",
+		"en": "She's my teacher too!",
+		"words": [
+			"ta1-她",
+			"ye3-也",
+			"shi4-是",
+			"wo3-我",
+			"de-的",
+			"lao3shi1-老師"
+		]
+	},
+	{
+		"id": "my-teacher-reply-3",
+		"trad": "你喜歡這個學校嗎？",
+		"pinyin": "Nǐ xǐhuān zhège xuéxiào ma?",
+		"en": "Do you like this school?",
+		"words": [
+			"ni3-你",
+			"xi3huan1-喜歡",
+			"zhe4ge-這個",
+			"xue2xiao4-學校",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "my-teacher-casual",
+		"trad": "真的假的？",
+		"pinyin": "Zhēn de jiǎ de?",
+		"en": "Are you serious?",
+		"words": [
+			"zhen1-真",
+			"de-的"
+		],
+		"register": "casual",
+		"note": "Literally \"real or fake?\". Said all the time between friends."
+	},
+	{
+		"id": "in-class-1",
+		"trad": "你今天有課嗎？",
+		"pinyin": "Nǐ jīntiān yǒu kè ma?",
+		"en": "Do you have class today?",
+		"words": [
+			"ni3-你",
+			"jin1tian1-今天",
+			"you3-有",
+			"ke4-課",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "in-class-2",
+		"trad": "有，我兩點上課。",
+		"pinyin": "Yǒu, wǒ liǎng diǎn shàngkè.",
+		"en": "Yes, I have class at two.",
+		"words": [
+			"you3-有",
+			"wo3-我",
+			"liang3-兩",
+			"dian3-點",
+			"shang4ke4-上課"
+		]
+	},
+	{
+		"id": "in-class-3",
+		"trad": "幾點下課？",
+		"pinyin": "Jǐ diǎn xiàkè?",
+		"en": "What time does it finish?",
+		"words": [
+			"ji3-幾",
+			"dian3-點",
+			"xia4ke4-下課"
+		]
+	},
+	{
+		"id": "in-class-4",
+		"trad": "四點。",
+		"pinyin": "Sì diǎn.",
+		"en": "At four.",
+		"words": [
+			"si4-四",
+			"dian3-點"
+		]
+	},
+	{
+		"id": "in-class-5",
+		"trad": "好，四點見！",
+		"pinyin": "Hǎo, sì diǎn jiàn!",
+		"en": "OK, see you at four!",
+		"words": [
+			"hao3-好",
+			"si4-四",
+			"dian3-點",
+			"jian4-見"
+		]
+	},
+	{
+		"id": "in-class-reply-2",
+		"trad": "我也兩點上課！",
+		"pinyin": "Wǒ yě liǎng diǎn shàngkè!",
+		"en": "I have class at two too!",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"liang3-兩",
+			"dian3-點",
+			"shang4ke4-上課"
+		]
+	},
+	{
+		"id": "in-class-reply-3",
+		"trad": "我今天沒有課。",
+		"pinyin": "Wǒ jīntiān méiyǒu kè.",
+		"en": "I have no class today.",
+		"words": [
+			"wo3-我",
+			"jin1tian1-今天",
+			"mei2you3-沒有",
+			"ke4-課"
+		]
+	},
+	{
+		"id": "tomorrow-1",
+		"trad": "你明天有事嗎？",
+		"pinyin": "Nǐ míngtiān yǒu shì ma?",
+		"en": "Are you busy tomorrow?",
+		"words": [
+			"ni3-你",
+			"ming2tian1-明天",
+			"you3-有",
+			"shi4-事",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "tomorrow-2",
+		"trad": "早上有事，晚上可以。",
+		"pinyin": "Zǎoshàng yǒu shì, wǎnshàng kěyǐ.",
+		"en": "Busy in the morning, free in the evening.",
+		"words": [
+			"zao3shang4-早上",
+			"you3-有",
+			"shi4-事",
+			"wan3shang4-晚上",
+			"ke3yi3-可以"
+		]
+	},
+	{
+		"id": "tomorrow-3",
+		"trad": "一起吃飯吧！",
+		"pinyin": "Yìqǐ chīfàn ba!",
+		"en": "Let's eat together!",
+		"words": [
+			"yi4qi3-一起",
+			"chi1-吃",
+			"fan4-飯",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "tomorrow-4",
+		"trad": "好，幾點？",
+		"pinyin": "Hǎo, jǐ diǎn?",
+		"en": "OK, what time?",
+		"words": [
+			"hao3-好",
+			"ji3-幾",
+			"dian3-點"
+		]
+	},
+	{
+		"id": "tomorrow-5",
+		"trad": "七點，好嗎？",
+		"pinyin": "Qī diǎn, hǎo ma?",
+		"en": "Seven, OK?",
+		"words": [
+			"qi1-七",
+			"dian3-點",
+			"hao3-好",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "tomorrow-reply-2",
+		"trad": "晚上我要上班。",
+		"pinyin": "Wǎnshàng wǒ yào shàngbān.",
+		"en": "I have to work in the evening.",
+		"words": [
+			"wan3shang4-晚上",
+			"wo3-我",
+			"yao4-要",
+			"shang4ban1-上班"
+		]
+	},
+	{
+		"id": "tomorrow-reply-3",
+		"trad": "那下午呢？",
+		"pinyin": "Nà xiàwǔ ne?",
+		"en": "What about the afternoon?",
+		"words": [
+			"na4-那",
+			"xia4wu3-下午",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "lunch-plan-1",
+		"trad": "中午要一起吃午餐嗎？",
+		"pinyin": "Zhōngwǔ yào yìqǐ chī wǔcān ma?",
+		"en": "Shall we have lunch together at noon?",
+		"words": [
+			"zhong1wu3-中午",
+			"yao4-要",
+			"yi4qi3-一起",
+			"chi1-吃",
+			"wu3can1-午餐",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "lunch-plan-2",
+		"trad": "好，可是我上午很忙。",
+		"pinyin": "Hǎo, kěshì wǒ shàngwǔ hěn máng.",
+		"en": "OK, but my morning is busy.",
+		"words": [
+			"hao3-好",
+			"shi4-是",
+			"wo3-我",
+			"shang4wu3-上午",
+			"hen3-很",
+			"mang2-忙"
+		]
+	},
+	{
+		"id": "lunch-plan-3",
+		"trad": "那下午一點呢？",
+		"pinyin": "Nà xiàwǔ yì diǎn ne?",
+		"en": "Then how about 1 pm?",
+		"words": [
+			"na4-那",
+			"xia4wu3-下午",
+			"yi4dian3-一點",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "lunch-plan-4",
+		"trad": "一點可以。",
+		"pinyin": "Yì diǎn kěyǐ.",
+		"en": "One o'clock works.",
+		"words": [
+			"yi4dian3-一點",
+			"ke3yi3-可以"
+		]
+	},
+	{
+		"id": "lunch-plan-5",
+		"trad": "好，一點見！",
+		"pinyin": "Hǎo, yì diǎn jiàn!",
+		"en": "OK, see you at one!",
+		"words": [
+			"hao3-好",
+			"yi4dian3-一點",
+			"jian4-見"
+		]
+	},
+	{
+		"id": "lunch-plan-reply-2",
+		"trad": "那明天呢？",
+		"pinyin": "Nà míngtiān ne?",
+		"en": "How about tomorrow, then?",
+		"words": [
+			"na4-那",
+			"ming2tian1-明天",
+			"ne-呢"
+		]
+	},
+	{
+		"id": "lunch-plan-reply-3",
+		"trad": "你想吃什麼？",
+		"pinyin": "Nǐ xiǎng chī shénme?",
+		"en": "What do you want to eat?",
+		"words": [
+			"ni3-你",
+			"xiang3-想",
+			"chi1-吃",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "what-date-1",
+		"trad": "請問幾月幾號？",
+		"pinyin": "Qǐngwèn jǐ yuè jǐ hào?",
+		"en": "For what date, please?",
+		"words": [
+			"qing3wen4-請問",
+			"ji3-幾",
+			"yue4-月",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "what-date-2",
+		"trad": "五月八號。",
+		"pinyin": "Wǔ yuè bā hào.",
+		"en": "May 8th.",
+		"words": [
+			"wu3-五",
+			"yue4-月",
+			"ba1-八",
+			"hao4-號"
+		]
+	},
+	{
+		"id": "what-date-3",
+		"trad": "好，請問幾位？",
+		"pinyin": "Hǎo, qǐngwèn jǐ wèi?",
+		"en": "OK, how many people?",
+		"words": [
+			"hao3-好",
+			"qing3wen4-請問",
+			"ji3-幾"
+		]
+	},
+	{
+		"id": "what-date-4",
+		"trad": "四位，是我朋友的生日。",
+		"pinyin": "Sì wèi, shì wǒ péngyǒu de shēngrì.",
+		"en": "Four, it's my friend's birthday.",
+		"words": [
+			"si4-四",
+			"shi4-是",
+			"wo3-我",
+			"peng2you3-朋友",
+			"de-的",
+			"sheng1ri4-生日"
+		]
+	},
+	{
+		"id": "what-date-5",
+		"trad": "好，沒問題！",
+		"pinyin": "Hǎo, méi wèntí!",
+		"en": "OK, no problem!",
+		"words": [
+			"hao3-好",
+			"wen4ti2-問題"
+		]
+	},
+	{
+		"id": "what-date-example-3",
+		"trad": "五月一日",
+		"pinyin": "wǔ yuè yī rì",
+		"en": "May 1st",
+		"words": [
+			"wu3-五",
+			"yue4-月",
+			"yi1-一",
+			"ri4-日"
+		]
+	},
+	{
+		"id": "what-date-reply-2",
+		"trad": "八號沒位子了。",
+		"pinyin": "Bā hào méi wèizi le.",
+		"en": "We're full on the 8th.",
+		"words": [
+			"ba1-八",
+			"hao4-號",
+			"le-了"
+		]
+	},
+	{
+		"id": "what-date-reply-3",
+		"trad": "請問幾點？",
+		"pinyin": "Qǐngwèn jǐ diǎn?",
+		"en": "What time, please?",
+		"words": [
+			"qing3wen4-請問",
+			"ji3-幾",
+			"dian3-點"
+		]
+	},
+	{
+		"id": "days-of-the-week-1",
+		"trad": "今天星期幾？",
+		"pinyin": "Jīntiān xīngqí jǐ?",
+		"en": "What day is it today?",
+		"words": [
+			"jin1tian1-今天",
+			"xing1qi2-星期",
+			"ji3-幾"
+		]
+	},
+	{
+		"id": "days-of-the-week-2",
+		"trad": "今天星期五。",
+		"pinyin": "Jīntiān xīngqíwǔ.",
+		"en": "Today is Friday.",
+		"words": [
+			"jin1tian1-今天",
+			"xing1qi2-星期",
+			"wu3-五"
+		]
+	},
+	{
+		"id": "days-of-the-week-3",
+		"trad": "星期六要去玩嗎？",
+		"pinyin": "Xīngqíliù yào qù wán ma?",
+		"en": "Shall we go out on Saturday?",
+		"words": [
+			"xing1qi2liu4-星期六",
+			"yao4-要",
+			"qu4-去",
+			"wan2-玩",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "days-of-the-week-4",
+		"trad": "好，星期天休息。",
+		"pinyin": "Hǎo, xīngqítiān xiūxí.",
+		"en": "OK, and we rest on Sunday.",
+		"words": [
+			"hao3-好",
+			"xing1qi2tian1-星期天",
+			"xiu1xi2-休息"
+		]
+	},
+	{
+		"id": "days-of-the-week-reply-2",
+		"trad": "今天星期三。",
+		"pinyin": "Jīntiān xīngqísān.",
+		"en": "Today is Wednesday.",
+		"words": [
+			"jin1tian1-今天",
+			"xing1qi2-星期",
+			"san1-三"
+		]
+	},
+	{
+		"id": "days-of-the-week-reply-3",
+		"trad": "明天星期天。",
+		"pinyin": "Míngtiān xīngqítiān.",
+		"en": "Tomorrow is Sunday.",
+		"words": [
+			"ming2tian1-明天",
+			"xing1qi2tian1-星期天"
+		]
+	},
+	{
+		"id": "how-long-1",
+		"trad": "去台南要多久？",
+		"pinyin": "Qù Táinán yào duōjiǔ?",
+		"en": "How long does it take to get to Tainan?",
+		"words": [
+			"qu4-去",
+			"yao4-要",
+			"duo1jiu3-多久"
+		]
+	},
+	{
+		"id": "how-long-2",
+		"trad": "坐火車要四個小時。",
+		"pinyin": "Zuò huǒchē yào sì ge xiǎoshí.",
+		"en": "It takes four hours by train.",
+		"words": [
+			"zuo4-坐",
+			"huo3che1-火車",
+			"yao4-要",
+			"si4-四",
+			"ge-個",
+			"xiao3shi2-小時"
+		]
+	},
+	{
+		"id": "how-long-3",
+		"trad": "太慢了！",
+		"pinyin": "Tài màn le!",
+		"en": "That's too slow!",
+		"words": [
+			"tai4-太",
+			"man4-慢",
+			"le-了"
+		]
+	},
+	{
+		"id": "how-long-4",
+		"trad": "高鐵很快，兩個小時。",
+		"pinyin": "Gāotiě hěn kuài, liǎng ge xiǎoshí.",
+		"en": "The high-speed train is fast, two hours.",
+		"words": [
+			"hen3-很",
+			"kuai4-快",
+			"liang3-兩",
+			"ge-個",
+			"xiao3shi2-小時"
+		]
+	},
+	{
+		"id": "how-long-5",
+		"trad": "好，那坐高鐵！",
+		"pinyin": "Hǎo, nà zuò gāotiě!",
+		"en": "OK, let's take the high-speed train, then!",
+		"words": [
+			"hao3-好",
+			"na4-那",
+			"zuo4-坐"
+		]
+	},
+	{
+		"id": "how-long-reply-2",
+		"trad": "開車要四個小時。",
+		"pinyin": "Kāichē yào sì ge xiǎoshí.",
+		"en": "It takes four hours by car.",
+		"words": [
+			"kai1che1-開車",
+			"yao4-要",
+			"si4-四",
+			"ge-個",
+			"xiao3shi2-小時"
+		]
+	},
+	{
+		"id": "how-long-reply-3",
+		"trad": "我也不知道。",
+		"pinyin": "Wǒ yě bù zhīdào.",
+		"en": "I don't know either.",
+		"words": [
+			"wo3-我",
+			"ye3-也",
+			"bu4-不",
+			"zhi1dao4-知道"
+		]
+	},
+	{
+		"id": "my-day-1",
+		"trad": "你每天幾點起床？",
+		"pinyin": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+		"en": "What time do you get up every day?",
+		"words": [
+			"ni3-你",
+			"mei3tian1-每天",
+			"ji3-幾",
+			"dian3-點",
+			"qi3chuang2-起床"
+		]
+	},
+	{
+		"id": "my-day-2",
+		"trad": "九點，有點晚。",
+		"pinyin": "Jiǔ diǎn, yǒudiǎn wǎn.",
+		"en": "At nine, a bit late.",
+		"words": [
+			"jiu3-九",
+			"dian3-點",
+			"you3dian3-有點",
+			"wan3-晚"
+		]
+	},
+	{
+		"id": "my-day-3",
+		"trad": "白天都做什麼？",
+		"pinyin": "Báitiān dōu zuò shénme?",
+		"en": "What do you do in the daytime?",
+		"words": [
+			"bai2tian1-白天",
+			"dou1-都",
+			"zuo4-做",
+			"shen2me-什麼"
+		]
+	},
+	{
+		"id": "my-day-4",
+		"trad": "出去玩，吃東西。",
+		"pinyin": "Chūqù wán, chī dōngxī.",
+		"en": "I go out and eat things.",
+		"words": [
+			"chu1qu4-出去",
+			"wan2-玩",
+			"chi1-吃",
+			"dong1xi1-東西"
+		]
+	},
+	{
+		"id": "my-day-5",
+		"trad": "真好！",
+		"pinyin": "Zhēn hǎo!",
+		"en": "Lucky you!",
+		"words": [
+			"zhen1-真",
+			"hao3-好"
+		]
+	},
+	{
+		"id": "my-day-reply-2",
+		"trad": "太晚了吧！",
+		"pinyin": "Tài wǎn le ba!",
+		"en": "That's too late!",
+		"words": [
+			"tai4-太",
+			"wan3-晚",
+			"le-了",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "my-day-reply-3",
+		"trad": "我六點起床。",
+		"pinyin": "Wǒ liù diǎn qǐchuáng.",
+		"en": "I get up at six.",
+		"words": [
+			"wo3-我",
+			"liu4-六",
+			"dian3-點",
+			"qi3chuang2-起床"
+		]
+	},
+	{
+		"id": "weather-1",
+		"trad": "今天天氣好熱。",
+		"pinyin": "Jīntiān tiānqì hǎo rè.",
+		"en": "It's so hot today.",
+		"words": [
+			"jin1tian1-今天",
+			"tian1qi4-天氣",
+			"hao3-好",
+			"re4-熱"
+		]
+	},
+	{
+		"id": "weather-2",
+		"trad": "對，下午會下雨。",
+		"pinyin": "Duì, xiàwǔ huì xiàyǔ.",
+		"en": "Yes, it will rain this afternoon.",
+		"words": [
+			"dui4-對",
+			"xia4wu3-下午",
+			"hui4-會",
+			"xia4yu3-下雨"
+		]
+	},
+	{
+		"id": "weather-3",
+		"trad": "我沒帶雨傘。",
+		"pinyin": "Wǒ méi dài yǔsǎn.",
+		"en": "I didn't bring an umbrella.",
+		"words": [
+			"wo3-我",
+			"yu3san3-雨傘"
+		]
+	},
+	{
+		"id": "weather-4",
+		"trad": "我有，借你。",
+		"pinyin": "Wǒ yǒu, jiè nǐ.",
+		"en": "I have one, you can borrow it.",
+		"words": [
+			"wo3-我",
+			"you3-有",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "weather-5",
+		"trad": "太好了，謝謝你！",
+		"pinyin": "Tài hǎo le, xièxie nǐ!",
+		"en": "Great, thank you!",
+		"words": [
+			"tai4-太",
+			"hao3-好",
+			"le-了",
+			"xie4xie-謝謝",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "weather-example-3",
+		"trad": "雨很大。",
+		"pinyin": "Yǔ hěn dà.",
+		"en": "It's raining hard.",
+		"words": [
+			"yu3-雨",
+			"hen3-很",
+			"da4-大"
+		]
+	},
+	{
+		"id": "weather-example-4",
+		"trad": "台北不下雪。",
+		"pinyin": "Táiběi bú xiàxuě.",
+		"en": "It doesn't snow in Taipei.",
+		"words": [
+			"bu4-不",
+			"xia4-下",
+			"xue3-雪"
+		]
+	},
+	{
+		"id": "weather-reply-2",
+		"trad": "明天會冷一點。",
+		"pinyin": "Míngtiān huì lěng yìdiǎn.",
+		"en": "Tomorrow will be a bit colder.",
+		"words": [
+			"ming2tian1-明天",
+			"hui4-會",
+			"leng3-冷",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "weather-reply-3",
+		"trad": "法國也很熱嗎？",
+		"pinyin": "Fàguó yě hěn rè ma?",
+		"en": "Is it hot in France too?",
+		"words": [
+			"fa4guo2-法國",
+			"ye3-也",
+			"hen3-很",
+			"re4-熱",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "weather-casual",
+		"trad": "熱死了！",
+		"pinyin": "Rè sǐ le!",
+		"en": "It's boiling!",
+		"words": [
+			"re4-熱",
+			"le-了"
+		],
+		"register": "casual",
+		"note": "Literally \"hot to death\". Normal with friends, you will hear it all summer."
+	},
+	{
+		"id": "feeling-sick-1",
+		"trad": "你怎麼了？生病了嗎？",
+		"pinyin": "Nǐ zěnme le? Shēngbìng le ma?",
+		"en": "What's wrong? Are you sick?",
+		"words": [
+			"ni3-你",
+			"zen3me-怎麼",
+			"le-了",
+			"sheng1bing4-生病",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "feeling-sick-2",
+		"trad": "我有點不舒服。",
+		"pinyin": "Wǒ yǒudiǎn bù shūfú.",
+		"en": "I don't feel very well.",
+		"words": [
+			"wo3-我",
+			"you3dian3-有點",
+			"bu4shu1fu2-不舒服"
+		]
+	},
+	{
+		"id": "feeling-sick-3",
+		"trad": "要去醫院嗎？",
+		"pinyin": "Yào qù yīyuàn ma?",
+		"en": "Do you need to go to the hospital?",
+		"words": [
+			"yao4-要",
+			"qu4-去",
+			"yi1yuan4-醫院",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "feeling-sick-4",
+		"trad": "不用，我有藥。",
+		"pinyin": "Búyòng, wǒ yǒu yào.",
+		"en": "No need, I have medicine.",
+		"words": [
+			"bu4-不",
+			"wo3-我",
+			"you3-有",
+			"yao4-藥"
+		]
+	},
+	{
+		"id": "feeling-sick-5",
+		"trad": "好，多喝水。",
+		"pinyin": "Hǎo, duō hē shuǐ.",
+		"en": "OK, drink plenty of water.",
+		"words": [
+			"hao3-好",
+			"duo1-多",
+			"he1-喝",
+			"shui3-水"
+		]
+	},
+	{
+		"id": "feeling-sick-example-2",
+		"trad": "你的病好了嗎？",
+		"pinyin": "Nǐ de bìng hǎo le ma?",
+		"en": "Are you over your illness?",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"bing4-病",
+			"hao3-好",
+			"le-了",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "feeling-sick-reply-2",
+		"trad": "你有吃藥嗎？",
+		"pinyin": "Nǐ yǒu chī yào ma?",
+		"en": "Did you take medicine?",
+		"words": [
+			"ni3-你",
+			"you3-有",
+			"chi1-吃",
+			"yao4-藥",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "feeling-sick-reply-3",
+		"trad": "你在家休息吧。",
+		"pinyin": "Nǐ zài jiā xiūxí ba.",
+		"en": "Rest at home.",
+		"words": [
+			"ni3-你",
+			"zai4-在",
+			"jia1-家",
+			"xiu1xi2-休息",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "see-a-doctor-1",
+		"trad": "醫生，我頭痛。",
+		"pinyin": "Yīshēng, wǒ tóu tòng.",
+		"en": "Doctor, I have a headache.",
+		"words": [
+			"yi1sheng1-醫生",
+			"wo3-我",
+			"tou2-頭",
+			"tong4-痛"
+		]
+	},
+	{
+		"id": "see-a-doctor-2",
+		"trad": "痛幾天了？",
+		"pinyin": "Tòng jǐ tiān le?",
+		"en": "For how many days?",
+		"words": [
+			"tong4-痛",
+			"ji3-幾",
+			"tian1-天",
+			"le-了"
+		]
+	},
+	{
+		"id": "see-a-doctor-3",
+		"trad": "兩天了。",
+		"pinyin": "Liǎng tiān le.",
+		"en": "Two days.",
+		"words": [
+			"liang3-兩",
+			"tian1-天",
+			"le-了"
+		]
+	},
+	{
+		"id": "see-a-doctor-4",
+		"trad": "這個藥，一天吃三次。",
+		"pinyin": "Zhège yào, yì tiān chī sān cì.",
+		"en": "Take this medicine three times a day.",
+		"words": [
+			"zhe4ge-這個",
+			"yao4-藥",
+			"yi1-一",
+			"tian1-天",
+			"chi1-吃",
+			"san1-三"
+		]
+	},
+	{
+		"id": "see-a-doctor-5",
+		"trad": "好，謝謝醫生。",
+		"pinyin": "Hǎo, xièxie yīshēng.",
+		"en": "OK, thank you, doctor.",
+		"words": [
+			"hao3-好",
+			"xie4xie-謝謝",
+			"yi1sheng1-醫生"
+		]
+	},
+	{
+		"id": "see-a-doctor-example-2",
+		"trad": "我想去看病。",
+		"pinyin": "Wǒ xiǎng qù kànbìng.",
+		"en": "I want to see a doctor.",
+		"words": [
+			"wo3-我",
+			"xiang3-想",
+			"qu4-去",
+			"kan4bing4-看病"
+		]
+	},
+	{
+		"id": "see-a-doctor-reply-2",
+		"trad": "這裡也痛嗎？",
+		"pinyin": "Zhèlǐ yě tòng ma?",
+		"en": "Does it hurt here too?",
+		"words": [
+			"zhe4li3-這裡",
+			"ye3-也",
+			"tong4-痛",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "see-a-doctor-reply-3",
+		"trad": "有吃藥嗎？",
+		"pinyin": "Yǒu chī yào ma?",
+		"en": "Did you take medicine?",
+		"words": [
+			"you3-有",
+			"chi1-吃",
+			"yao4-藥",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "can-you-hear-me-1",
+		"trad": "喂，你聽得到嗎？",
+		"pinyin": "Wéi, nǐ tīng de dào ma?",
+		"en": "Hello, can you hear me?",
+		"words": [
+			"wei2-喂",
+			"ni3-你",
+			"ting1-聽",
+			"dao4-到",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "can-you-hear-me-2",
+		"trad": "聽不到，大聲一點！",
+		"pinyin": "Tīng bú dào, dàshēng yìdiǎn!",
+		"en": "No, I can't. Speak louder!",
+		"words": [
+			"ting1-聽",
+			"bu4-不",
+			"dao4-到",
+			"da4sheng1-大聲",
+			"yi4dian3-一點"
+		]
+	},
+	{
+		"id": "can-you-hear-me-3",
+		"trad": "我在外面！",
+		"pinyin": "Wǒ zài wàimiàn!",
+		"en": "I'm outside!",
+		"words": [
+			"wo3-我",
+			"zai4-在",
+			"wai4mian4-外面"
+		]
+	},
+	{
+		"id": "can-you-hear-me-4",
+		"trad": "好，我現在去找你。",
+		"pinyin": "Hǎo, wǒ xiànzài qù zhǎo nǐ.",
+		"en": "OK, I'm coming to find you now.",
+		"words": [
+			"hao3-好",
+			"wo3-我",
+			"xian4zai4-現在",
+			"qu4-去",
+			"zhao3-找",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "can-you-hear-me-example-1",
+		"trad": "我沒聽見。",
+		"pinyin": "Wǒ méi tīngjiàn.",
+		"en": "I didn't hear it.",
+		"words": [
+			"wo3-我",
+			"ting1jian4-聽見"
+		]
+	},
+	{
+		"id": "can-you-hear-me-example-2",
+		"trad": "他是外國人。",
+		"pinyin": "Tā shì wàiguó rén.",
+		"en": "He's a foreigner.",
+		"words": [
+			"ta1-他",
+			"shi4-是",
+			"wai4-外",
+			"guo2-國",
+			"ren2-人"
+		]
+	},
+	{
+		"id": "can-you-hear-me-example-4",
+		"trad": "我想買些水果。",
+		"pinyin": "Wǒ xiǎng mǎi xiē shuǐguǒ.",
+		"en": "I'd like to buy some fruit.",
+		"words": [
+			"wo3-我",
+			"xiang3-想",
+			"mai3-買",
+			"xie1-些",
+			"shui3guo3-水果"
+		]
+	},
+	{
+		"id": "can-you-hear-me-reply-2",
+		"trad": "聽得到，你說吧。",
+		"pinyin": "Tīng de dào, nǐ shuō ba.",
+		"en": "Yes, I can. Go ahead.",
+		"words": [
+			"ting1-聽",
+			"dao4-到",
+			"ni3-你",
+			"shuo1-說",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "can-you-hear-me-reply-3",
+		"trad": "我晚點打給你。",
+		"pinyin": "Wǒ wǎndiǎn dǎ gěi nǐ.",
+		"en": "I'll call you later.",
+		"words": [
+			"wo3-我",
+			"wan3-晚",
+			"dian3-點",
+			"gei3-給",
+			"ni3-你"
+		]
+	},
+	{
+		"id": "see-you-next-time-1",
+		"trad": "你明天要回法國了嗎？",
+		"pinyin": "Nǐ míngtiān yào huí Fàguó le ma?",
+		"en": "Are you going back to France tomorrow?",
+		"words": [
+			"ni3-你",
+			"ming2tian1-明天",
+			"yao4-要",
+			"hui2-回",
+			"fa4guo2-法國",
+			"le-了",
+			"ma-嗎"
+		]
+	},
+	{
+		"id": "see-you-next-time-2",
+		"trad": "對，我玩得很開心。",
+		"pinyin": "Duì, wǒ wán de hěn kāixīn.",
+		"en": "Yes, I had a great time.",
+		"words": [
+			"dui4-對",
+			"wo3-我",
+			"wan2-玩",
+			"hen3-很",
+			"kai1xin1-開心"
+		]
+	},
+	{
+		"id": "see-you-next-time-3",
+		"trad": "下次什麼時候來？",
+		"pinyin": "Xiàcì shénme shíhòu lái?",
+		"en": "When will you come next time?",
+		"words": [
+			"xia4ci4-下次",
+			"shen2me-什麼",
+			"shi2hou4-時候",
+			"lai2-來"
+		]
+	},
+	{
+		"id": "see-you-next-time-4",
+		"trad": "明年！我們拍張照片吧。",
+		"pinyin": "Míngnián! Wǒmen pāi zhāng zhàopiàn ba.",
+		"en": "Next year! Let's take a photo.",
+		"words": [
+			"ming2nian2-明年",
+			"wo3men-我們",
+			"pai1-拍",
+			"zhao4pian4-照片",
+			"ba-吧"
+		]
+	},
+	{
+		"id": "see-you-next-time-5",
+		"trad": "好，一、二、三！",
+		"pinyin": "Hǎo, yī, èr, sān!",
+		"en": "OK, one, two, three!",
+		"words": [
+			"hao3-好",
+			"yi1-一",
+			"er4-二",
+			"san1-三"
+		]
+	},
+	{
+		"id": "see-you-next-time-reply-3",
+		"trad": "你的飛機幾點？",
+		"pinyin": "Nǐ de fēijī jǐ diǎn?",
+		"en": "What time is your flight?",
+		"words": [
+			"ni3-你",
+			"de-的",
+			"fei1ji1-飛機",
+			"ji3-幾",
+			"dian3-點"
+		]
+	}
+]

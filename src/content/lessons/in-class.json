@@ -1,0 +1,89 @@
+{
+	"id": "in-class",
+	"situation": "Family",
+	"title": "In class",
+	"goal": "Talk about the time of a class.",
+	"setting": "A classmate is in a hurry.",
+	"partner": "A classmate",
+	"newWords": [
+		"ke4-課",
+		"shang4ke4-上課",
+		"xia4ke4-下課",
+		"jian4-見"
+	],
+	"recallWords": [
+		"ni3-你",
+		"jin1tian1-今天",
+		"you3-有",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "in-class-1"
+		},
+		{
+			"who": "me",
+			"phrase": "in-class-2"
+		},
+		{
+			"who": "them",
+			"phrase": "in-class-3"
+		},
+		{
+			"who": "me",
+			"phrase": "in-class-4"
+		},
+		{
+			"who": "them",
+			"phrase": "in-class-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shang4ke4-上課",
+				"text": "Listen for shàngkè (to have class). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "in-class-2",
+			"replies": [
+				{
+					"phrase": "in-class-3",
+					"outcome": "They ask when it ends"
+				},
+				{
+					"phrase": "in-class-reply-2",
+					"outcome": "They have class then too"
+				},
+				{
+					"phrase": "in-class-reply-3",
+					"outcome": "They're free today"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

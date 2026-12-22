@@ -1,0 +1,90 @@
+{
+	"id": "numbers-6-10",
+	"situation": "Basics",
+	"title": "Count to ten",
+	"goal": "Give and catch a number up to ten.",
+	"setting": "Your number is called at a food counter.",
+	"partner": "The clerk",
+	"newWords": [
+		"liu4-六",
+		"qi1-七",
+		"ba1-八",
+		"jiu3-九",
+		"shi2-十"
+	],
+	"recallWords": [
+		"wo3-我",
+		"shi4-是",
+		"qing3-請",
+		"hao3-好"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "numbers-6-10-1"
+		},
+		{
+			"who": "me",
+			"phrase": "numbers-6-10-2"
+		},
+		{
+			"who": "them",
+			"phrase": "numbers-6-10-3"
+		},
+		{
+			"who": "me",
+			"phrase": "numbers-1-5-5"
+		},
+		{
+			"who": "them",
+			"phrase": "numbers-6-10-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ba1-八",
+				"text": "Listen for bā (eight). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "numbers-6-10-2",
+			"replies": [
+				{
+					"phrase": "numbers-6-10-3",
+					"outcome": "They ask you to wait"
+				},
+				{
+					"phrase": "numbers-6-10-reply-2",
+					"outcome": "Your food is ready"
+				},
+				{
+					"phrase": "numbers-6-10-reply-3",
+					"outcome": "They say you're number ten"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

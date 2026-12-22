@@ -1,0 +1,93 @@
+{
+	"id": "this-that",
+	"situation": "Basics",
+	"title": "What is this?",
+	"goal": "Point at something and ask what it is.",
+	"setting": "You look at food and drinks in a night market.",
+	"partner": "The seller",
+	"newWords": [
+		"zhe4-這",
+		"na4-那",
+		"shen2me-什麼",
+		"dui4-對"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"shi4-是",
+		"ma-嗎",
+		"xie4xie-謝謝"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "this-that-1"
+		},
+		{
+			"who": "them",
+			"phrase": "this-that-2"
+		},
+		{
+			"who": "me",
+			"phrase": "this-that-3"
+		},
+		{
+			"who": "them",
+			"phrase": "this-that-4"
+		},
+		{
+			"who": "me",
+			"phrase": "say-hello-reply-2"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shen2me-什麼",
+				"text": "Listen for shénme (what). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "this-that-1",
+			"replies": [
+				{
+					"phrase": "this-that-2",
+					"outcome": "They tell you it's tea"
+				},
+				{
+					"phrase": "this-that-reply-2",
+					"outcome": "They tell you it's water"
+				},
+				{
+					"phrase": "this-that-reply-3",
+					"outcome": "They tell you it's egg"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "this-that-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

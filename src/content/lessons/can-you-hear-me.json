@@ -1,0 +1,85 @@
+{
+	"id": "can-you-hear-me",
+	"situation": "Daily life",
+	"title": "Can you hear me?",
+	"goal": "Deal with a bad phone line.",
+	"setting": "You call a friend from a noisy street.",
+	"partner": "A friend",
+	"newWords": [
+		"ting1jian4-聽見",
+		"wai4-外",
+		"da4sheng1-大聲",
+		"xie1-些"
+	],
+	"recallWords": [
+		"wei2-喂",
+		"ni3-你",
+		"ting1-聽",
+		"dao4-到"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "can-you-hear-me-1"
+		},
+		{
+			"who": "them",
+			"phrase": "can-you-hear-me-2"
+		},
+		{
+			"who": "me",
+			"phrase": "can-you-hear-me-3"
+		},
+		{
+			"who": "them",
+			"phrase": "can-you-hear-me-4"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "da4sheng1-大聲",
+				"text": "Listen for dàshēng (loud). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "can-you-hear-me-1",
+			"replies": [
+				{
+					"phrase": "can-you-hear-me-2",
+					"outcome": "They ask you to speak louder"
+				},
+				{
+					"phrase": "can-you-hear-me-reply-2",
+					"outcome": "They can hear you"
+				},
+				{
+					"phrase": "can-you-hear-me-reply-3",
+					"outcome": "They'll call you later"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

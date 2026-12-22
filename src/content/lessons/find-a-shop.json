@@ -1,0 +1,89 @@
+{
+	"id": "find-a-shop",
+	"situation": "Getting around",
+	"title": "Find a shop",
+	"goal": "Ask if there is a shop nearby.",
+	"setting": "You need a few things for your room.",
+	"partner": "A neighbour",
+	"newWords": [
+		"dian4-店",
+		"shang1dian4-商店",
+		"chao1shi4-超市",
+		"li3-裡"
+	],
+	"recallWords": [
+		"qing3wen4-請問",
+		"zhe4-這",
+		"you3-有",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "find-a-shop-1"
+		},
+		{
+			"who": "them",
+			"phrase": "find-a-shop-2"
+		},
+		{
+			"who": "me",
+			"phrase": "find-a-shop-3"
+		},
+		{
+			"who": "them",
+			"phrase": "find-a-shop-4"
+		},
+		{
+			"who": "me",
+			"phrase": "find-a-shop-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "chao1shi4-超市",
+				"text": "Listen for chāoshì (supermarket). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "find-a-shop-1",
+			"replies": [
+				{
+					"phrase": "find-a-shop-2",
+					"outcome": "It's in the station"
+				},
+				{
+					"phrase": "find-a-shop-reply-2",
+					"outcome": "It's behind a shop"
+				},
+				{
+					"phrase": "find-a-shop-reply-3",
+					"outcome": "It's too far to walk"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,94 @@
+{
+	"id": "speak-chinese",
+	"situation": "Basics",
+	"title": "I speak a little",
+	"goal": "Say that you speak a little Chinese, and ask to repeat.",
+	"setting": "Someone speaks to you too fast.",
+	"partner": "A passer-by",
+	"newWords": [
+		"hui4-會",
+		"shuo1-說",
+		"zhong1wen2-中文",
+		"yi4dian3-一點",
+		"zai4-再"
+	],
+	"recallWords": [
+		"ni3-你",
+		"ma-嗎",
+		"shi4-是",
+		"bu4-不"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "speak-chinese-1"
+		},
+		{
+			"who": "me",
+			"phrase": "speak-chinese-2"
+		},
+		{
+			"who": "them",
+			"phrase": "speak-chinese-3"
+		},
+		{
+			"who": "me",
+			"phrase": "speak-chinese-4"
+		},
+		{
+			"who": "them",
+			"phrase": "speak-chinese-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "zhong1wen2-中文",
+				"text": "Listen for Zhōngwén (Chinese language). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "speak-chinese-2",
+			"replies": [
+				{
+					"phrase": "speak-chinese-3",
+					"outcome": "They ask where you're from"
+				},
+				{
+					"phrase": "speak-chinese-reply-2",
+					"outcome": "They didn't hear you"
+				},
+				{
+					"phrase": "speak-chinese-reply-3",
+					"outcome": "They ask if you speak English"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "speak-chinese-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"id": "how-many",
+	"situation": "Ordering",
+	"title": "One or two?",
+	"goal": "Say how many you want, with the right counting word.",
+	"setting": "You buy steamed buns in the street.",
+	"partner": "The seller",
+	"newWords": [
+		"ji3-幾",
+		"ge-個",
+		"liang3-兩",
+		"bao1zi-包子"
+	],
+	"recallWords": [
+		"wo3-我",
+		"yao4-要",
+		"si4-四",
+		"shi2-十"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "how-many-1"
+		},
+		{
+			"who": "them",
+			"phrase": "how-many-2"
+		},
+		{
+			"who": "me",
+			"phrase": "how-many-3"
+		},
+		{
+			"who": "them",
+			"phrase": "how-many-4"
+		},
+		{
+			"who": "me",
+			"phrase": "numbers-1-5-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "bao1zi-包子",
+				"text": "Listen for bāozi (steamed bun). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "how-many-1",
+			"replies": [
+				{
+					"phrase": "how-many-2",
+					"outcome": "They ask how many"
+				},
+				{
+					"phrase": "how-many-reply-2",
+					"outcome": "They have sold out"
+				},
+				{
+					"phrase": "how-many-reply-3",
+					"outcome": "You wait five minutes"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

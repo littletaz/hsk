@@ -1,0 +1,90 @@
+{
+	"id": "table-for-two",
+	"situation": "Ordering",
+	"title": "A table for two",
+	"goal": "Get a table in a restaurant.",
+	"setting": "You enter a busy restaurant with a friend.",
+	"partner": "The waiter",
+	"newWords": [
+		"ren2-人",
+		"zuo4-坐",
+		"zhuo1zi-桌子",
+		"yi3zi-椅子",
+		"bei1zi-杯子"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"ji3-幾",
+		"liang3-兩",
+		"ge-個"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "table-for-two-1"
+		},
+		{
+			"who": "me",
+			"phrase": "table-for-two-2"
+		},
+		{
+			"who": "them",
+			"phrase": "table-for-two-3"
+		},
+		{
+			"who": "me",
+			"phrase": "table-for-two-4"
+		},
+		{
+			"who": "them",
+			"phrase": "table-for-two-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "yi3zi-椅子",
+				"text": "Listen for yǐzi (chair). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "table-for-two-2",
+			"replies": [
+				{
+					"phrase": "table-for-two-3",
+					"outcome": "They show you a seat"
+				},
+				{
+					"phrase": "table-for-two-reply-2",
+					"outcome": "You wait ten minutes"
+				},
+				{
+					"phrase": "table-for-two-reply-3",
+					"outcome": "It's full"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

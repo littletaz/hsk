@@ -1,0 +1,93 @@
+{
+	"id": "big-prices",
+	"situation": "Ordering",
+	"title": "Big prices",
+	"goal": "Understand prices over one thousand.",
+	"setting": "You look at bags in a shop.",
+	"partner": "The seller",
+	"newWords": [
+		"qian1-千",
+		"ling2-零",
+		"yuan2-元",
+		"na4xie1-那些"
+	],
+	"recallWords": [
+		"duo1shao3-多少",
+		"qian2-錢",
+		"yi1-一",
+		"liang3-兩"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "big-prices-1"
+		},
+		{
+			"who": "them",
+			"phrase": "big-prices-2"
+		},
+		{
+			"who": "me",
+			"phrase": "big-prices-3"
+		},
+		{
+			"who": "them",
+			"phrase": "big-prices-4"
+		},
+		{
+			"who": "me",
+			"phrase": "big-prices-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "na4xie1-那些",
+				"text": "Listen for nàxiē (those). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "big-prices-1",
+			"replies": [
+				{
+					"phrase": "big-prices-2",
+					"outcome": "They cost 1200"
+				},
+				{
+					"phrase": "big-prices-reply-2",
+					"outcome": "They cost 2000"
+				},
+				{
+					"phrase": "big-prices-reply-3",
+					"outcome": "They cost 1050"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "big-prices-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

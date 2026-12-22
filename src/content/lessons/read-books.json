@@ -1,0 +1,85 @@
+{
+	"id": "read-books",
+	"situation": "What I like",
+	"title": "At the bookstore",
+	"goal": "Buy a book and talk about reading.",
+	"setting": "You're in a big bookstore in Taipei.",
+	"partner": "The clerk",
+	"newWords": [
+		"shu1-書",
+		"shu1dian4-書店",
+		"ben3-本",
+		"du2-讀"
+	],
+	"recallWords": [
+		"zhe4-這",
+		"hao3kan4-好看",
+		"ma-嗎",
+		"hen3-很"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "read-books-1"
+		},
+		{
+			"who": "them",
+			"phrase": "read-books-2"
+		},
+		{
+			"who": "me",
+			"phrase": "read-books-3"
+		},
+		{
+			"who": "them",
+			"phrase": "read-books-4"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shu1-書",
+				"text": "Listen for shū (book). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "read-books-1",
+			"replies": [
+				{
+					"phrase": "read-books-2",
+					"outcome": "They say it's good and easy"
+				},
+				{
+					"phrase": "read-books-reply-2",
+					"outcome": "They haven't read it"
+				},
+				{
+					"phrase": "read-books-reply-3",
+					"outcome": "They say it's hard"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,94 @@
+{
+	"id": "learn-chinese",
+	"situation": "Introducing myself",
+	"title": "I'm learning Chinese",
+	"goal": "Talk about learning Chinese.",
+	"setting": "Someone notices your notebook.",
+	"partner": "A student",
+	"newWords": [
+		"xue2-學",
+		"xue2xi2-學習",
+		"xie3-寫",
+		"zi4-字",
+		"han4zi4-漢字"
+	],
+	"recallWords": [
+		"ni3-你",
+		"zai4-在",
+		"zhong1wen2-中文",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "learn-chinese-1"
+		},
+		{
+			"who": "me",
+			"phrase": "learn-chinese-2"
+		},
+		{
+			"who": "them",
+			"phrase": "learn-chinese-3"
+		},
+		{
+			"who": "me",
+			"phrase": "learn-chinese-4"
+		},
+		{
+			"who": "them",
+			"phrase": "learn-chinese-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xue2-學",
+				"text": "Listen for xué (to learn). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "learn-chinese-2",
+			"replies": [
+				{
+					"phrase": "learn-chinese-3",
+					"outcome": "They ask if you can write"
+				},
+				{
+					"phrase": "learn-chinese-reply-2",
+					"outcome": "They say your Chinese is good"
+				},
+				{
+					"phrase": "learn-chinese-reply-3",
+					"outcome": "They ask how long"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "learn-chinese-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

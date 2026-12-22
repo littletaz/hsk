@@ -1,0 +1,89 @@
+{
+	"id": "at-the-airport",
+	"situation": "Getting around",
+	"title": "At the airport",
+	"goal": "Check the time and the terminal of your flight.",
+	"setting": "You're at the airport in Taipei.",
+	"partner": "The agent",
+	"newWords": [
+		"fei1ji1-飛機",
+		"fen1zhong1-分鐘",
+		"fen1-分",
+		"di4-第"
+	],
+	"recallWords": [
+		"qing3wen4-請問",
+		"ji3-幾",
+		"dian3-點",
+		"hai2-還"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "at-the-airport-1"
+		},
+		{
+			"who": "them",
+			"phrase": "at-the-airport-2"
+		},
+		{
+			"who": "me",
+			"phrase": "at-the-airport-3"
+		},
+		{
+			"who": "them",
+			"phrase": "at-the-airport-4"
+		},
+		{
+			"who": "me",
+			"phrase": "ok-thanks"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "fei1ji1-飛機",
+				"text": "Listen for fēijī (plane). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "at-the-airport-1",
+			"replies": [
+				{
+					"phrase": "at-the-airport-2",
+					"outcome": "It leaves in 40 minutes"
+				},
+				{
+					"phrase": "at-the-airport-reply-2",
+					"outcome": "The plane is late"
+				},
+				{
+					"phrase": "at-the-airport-reply-3",
+					"outcome": "It leaves at 9:20"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

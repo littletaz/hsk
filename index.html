@@ -2,72 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f1ece0">
-<title>字墙 · HSK Wall</title>
-<link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="landing.css">
+<title>字牆 · HSK Wall</title>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 </head>
 <body>
-
-  <main id="hero">
-    <!-- Reserved for the centerpiece animation (cards/perspective effect),
-         pending the mockup. Sized and positioned so dropping a <canvas> in
-         here later needs no layout changes. -->
-    <div id="hero-visual" aria-hidden="true"></div>
-
-    <div id="hero-content">
-      <h1 id="logo">
-        <span class="logo-hanzi">字墙</span>
-        <span class="logo-latin">HSK Wall</span>
-      </h1>
-
-      <p id="tagline">A wall of Mandarin, one character at a time.</p>
-
-      <nav id="entries">
-        <a class="entry entry-wall" href="wall.html">
-          <span class="entry-hanzi">墙</span>
-          <span class="entry-body">
-            <span class="entry-title">The Wall</span>
-            <span class="entry-desc">Browse every word across HSK&nbsp;1&ndash;3</span>
-          </span>
-        </a>
-
-        <!-- Not a link: the game page doesn't exist yet. Kept as a <div> so
-             it isn't focusable or clickable, rather than a disabled anchor. -->
-        <div class="entry entry-game is-soon" aria-disabled="true">
-          <span class="entry-hanzi">戏</span>
-          <span class="entry-body">
-            <span class="entry-title">The Game
-              <span class="entry-badge">Soon</span>
-            </span>
-            <span class="entry-desc">Flashcards to drill what you&rsquo;ve seen</span>
-          </span>
-        </div>
-      </nav>
-    </div>
-
-    <a id="scroll-cue" href="#about">
-      <span>About the project</span>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2.5"
-              stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
-  </main>
-
-  <section id="about">
-    <div class="about-inner">
-      <h2>About</h2>
-      <!-- Content intentionally not written yet -- structure is here so copy
-           can drop straight in. Replace this placeholder block. -->
-      <p class="about-lede">
-        字墙 is a personal tool for learning Mandarin: a single pannable wall
-        holding every word in the HSK vocabulary, colour-coded by level.
-      </p>
-      <p class="about-placeholder">More detail to come.</p>
-    </div>
-  </section>
-
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

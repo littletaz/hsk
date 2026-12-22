@@ -1,0 +1,89 @@
+{
+	"id": "be-formal",
+	"situation": "Introducing myself",
+	"title": "Mr., Ms. and formal you",
+	"goal": "Understand the polite words staff use with you.",
+	"setting": "You visit someone at their office.",
+	"partner": "The receptionist",
+	"newWords": [
+		"nin2-您",
+		"xian1sheng1-先生",
+		"xiao3jie3-小姐",
+		"nv3shi4-女士"
+	],
+	"recallWords": [
+		"hao3-好",
+		"qing3wen4-請問",
+		"zhao3-找",
+		"shei2-誰"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "be-formal-1"
+		},
+		{
+			"who": "me",
+			"phrase": "be-formal-2"
+		},
+		{
+			"who": "them",
+			"phrase": "be-formal-3"
+		},
+		{
+			"who": "me",
+			"phrase": "be-formal-4"
+		},
+		{
+			"who": "them",
+			"phrase": "be-formal-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xian1sheng1-先生",
+				"text": "Listen for xiānshēng (Mr.). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "be-formal-2",
+			"replies": [
+				{
+					"phrase": "be-formal-3",
+					"outcome": "They ask who you are"
+				},
+				{
+					"phrase": "be-formal-reply-2",
+					"outcome": "They show you where he is"
+				},
+				{
+					"phrase": "be-formal-reply-3",
+					"outcome": "He isn't here"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,85 @@
+{
+	"id": "yes-no",
+	"situation": "Basics",
+	"title": "Yes and no",
+	"goal": "Answer a simple question with yes or no.",
+	"setting": "A new neighbour talks to you.",
+	"partner": "The neighbour",
+	"newWords": [
+		"wo3-我",
+		"ni3-你",
+		"shi4-是",
+		"bu4-不",
+		"ma-嗎"
+	],
+	"recallWords": [],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "yes-no-1"
+		},
+		{
+			"who": "me",
+			"phrase": "yes-no-2"
+		},
+		{
+			"who": "them",
+			"phrase": "yes-no-3"
+		},
+		{
+			"who": "me",
+			"phrase": "yes-no-4"
+		},
+		{
+			"who": "them",
+			"phrase": "yes-no-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ni3-你",
+				"text": "Listen for nǐ (you). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "yes-no-4",
+			"replies": [
+				{
+					"phrase": "yes-no-5",
+					"outcome": "They are a student too"
+				},
+				{
+					"phrase": "yes-no-reply-2",
+					"outcome": "They are not a student"
+				},
+				{
+					"phrase": "yes-no-reply-3",
+					"outcome": "They are a teacher"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

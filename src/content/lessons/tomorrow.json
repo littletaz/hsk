@@ -1,0 +1,89 @@
+{
+	"id": "tomorrow",
+	"situation": "Making plans",
+	"title": "Are you free tomorrow?",
+	"goal": "Make a simple plan for tomorrow.",
+	"setting": "A friend sends you a message.",
+	"partner": "A friend",
+	"newWords": [
+		"ming2tian1-明天",
+		"yi4qi3-一起",
+		"zao3shang4-早上",
+		"wan3shang4-晚上"
+	],
+	"recallWords": [
+		"ni3-你",
+		"you3-有",
+		"shi4-事",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "tomorrow-1"
+		},
+		{
+			"who": "me",
+			"phrase": "tomorrow-2"
+		},
+		{
+			"who": "them",
+			"phrase": "tomorrow-3"
+		},
+		{
+			"who": "me",
+			"phrase": "tomorrow-4"
+		},
+		{
+			"who": "them",
+			"phrase": "tomorrow-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ming2tian1-明天",
+				"text": "Listen for míngtiān (tomorrow). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "tomorrow-2",
+			"replies": [
+				{
+					"phrase": "tomorrow-3",
+					"outcome": "They invite you to eat"
+				},
+				{
+					"phrase": "tomorrow-reply-2",
+					"outcome": "They work in the evening"
+				},
+				{
+					"phrase": "tomorrow-reply-3",
+					"outcome": "They ask about the afternoon"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

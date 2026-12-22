@@ -1,0 +1,93 @@
+{
+	"id": "play-games",
+	"situation": "What I like",
+	"title": "Play games",
+	"goal": "Talk about games.",
+	"setting": "You see a friend playing on a laptop.",
+	"partner": "A friend",
+	"newWords": [
+		"wan2-玩",
+		"hao3wan2-好玩",
+		"zhen1-真",
+		"dian4nao3-電腦"
+	],
+	"recallWords": [
+		"ni3-你",
+		"zai4-在",
+		"shen2me-什麼",
+		"yao4-要"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "play-games-1"
+		},
+		{
+			"who": "them",
+			"phrase": "play-games-2"
+		},
+		{
+			"who": "me",
+			"phrase": "play-games-3"
+		},
+		{
+			"who": "them",
+			"phrase": "play-games-4"
+		},
+		{
+			"who": "me",
+			"phrase": "play-games-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "dian4nao3-電腦",
+				"text": "Listen for diànnǎo (computer). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "play-games-1",
+			"replies": [
+				{
+					"phrase": "play-games-2",
+					"outcome": "They ask if you want to play"
+				},
+				{
+					"phrase": "play-games-reply-2",
+					"outcome": "They say it isn't fun"
+				},
+				{
+					"phrase": "play-games-reply-3",
+					"outcome": "They're too busy"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "play-games-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

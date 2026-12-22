@@ -1,0 +1,89 @@
+{
+	"id": "order-noodles",
+	"situation": "Ordering",
+	"title": "Order noodles",
+	"goal": "Say what you want to eat and drink.",
+	"setting": "You're at a small noodle shop.",
+	"partner": "The owner",
+	"newWords": [
+		"chi1-吃",
+		"he1-喝",
+		"mian4-麵",
+		"shui3-水"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"yao4-要",
+		"shen2me-什麼",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "order-noodles-1"
+		},
+		{
+			"who": "me",
+			"phrase": "order-noodles-2"
+		},
+		{
+			"who": "them",
+			"phrase": "order-noodles-3"
+		},
+		{
+			"who": "me",
+			"phrase": "order-noodles-4"
+		},
+		{
+			"who": "them",
+			"phrase": "this-one-reply-3"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "chi1-吃",
+				"text": "Listen for chī (to eat). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "order-noodles-2",
+			"replies": [
+				{
+					"phrase": "order-noodles-3",
+					"outcome": "They ask if you want a drink"
+				},
+				{
+					"phrase": "order-noodles-reply-2",
+					"outcome": "It's sold out"
+				},
+				{
+					"phrase": "order-noodles-reply-3",
+					"outcome": "They offer a large bowl"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

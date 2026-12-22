@@ -1,0 +1,94 @@
+{
+	"id": "buy-fruit",
+	"situation": "Ordering",
+	"title": "Buy fruit",
+	"goal": "Buy fruit and talk about the price.",
+	"setting": "You're at a fruit stand.",
+	"partner": "The seller",
+	"newWords": [
+		"mai3-買",
+		"shui3guo3-水果",
+		"ping2guo3-蘋果",
+		"gui4-貴",
+		"pian2yi2-便宜"
+	],
+	"recallWords": [
+		"yao4-要",
+		"shen2me-什麼",
+		"duo1shao3-多少",
+		"qian2-錢"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "buy-fruit-1"
+		},
+		{
+			"who": "me",
+			"phrase": "buy-fruit-2"
+		},
+		{
+			"who": "them",
+			"phrase": "buy-fruit-3"
+		},
+		{
+			"who": "me",
+			"phrase": "buy-fruit-4"
+		},
+		{
+			"who": "them",
+			"phrase": "buy-fruit-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shui3guo3-水果",
+				"text": "Listen for shuǐguǒ (fruit). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "buy-fruit-2",
+			"replies": [
+				{
+					"phrase": "buy-fruit-3",
+					"outcome": "Three apples cost 100"
+				},
+				{
+					"phrase": "buy-fruit-reply-2",
+					"outcome": "One apple costs 50"
+				},
+				{
+					"phrase": "buy-fruit-reply-3",
+					"outcome": "They have sold out"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "buy-fruit-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

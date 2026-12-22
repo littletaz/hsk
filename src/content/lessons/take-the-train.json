@@ -1,0 +1,90 @@
+{
+	"id": "take-the-train",
+	"situation": "Getting around",
+	"title": "Take the train",
+	"goal": "Buy a train ticket and catch the time.",
+	"setting": "You're at the ticket counter.",
+	"partner": "The clerk",
+	"newWords": [
+		"huo3che1-火車",
+		"dian3-點",
+		"zao3-早",
+		"wan3-晚",
+		"piao4-票"
+	],
+	"recallWords": [
+		"wo3-我",
+		"yao4-要",
+		"yi1-一",
+		"ni3-你"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "take-the-train-1"
+		},
+		{
+			"who": "them",
+			"phrase": "take-the-train-2"
+		},
+		{
+			"who": "me",
+			"phrase": "take-the-train-3"
+		},
+		{
+			"who": "them",
+			"phrase": "take-the-train-4"
+		},
+		{
+			"who": "me",
+			"phrase": "numbers-1-5-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "huo3che1-火車",
+				"text": "Listen for huǒchē (train). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "take-the-train-1",
+			"replies": [
+				{
+					"phrase": "take-the-train-2",
+					"outcome": "They ask what time"
+				},
+				{
+					"phrase": "take-the-train-reply-2",
+					"outcome": "They ask where you're going"
+				},
+				{
+					"phrase": "take-the-train-reply-3",
+					"outcome": "It's sold out today"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

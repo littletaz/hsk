@@ -1,0 +1,85 @@
+{
+	"id": "are-you-ok",
+	"situation": "How are you?",
+	"title": "Is something wrong?",
+	"goal": "Ask if someone is OK.",
+	"setting": "Your friend looks worried.",
+	"partner": "A friend",
+	"newWords": [
+		"shi4-事",
+		"mei2shi4-沒事",
+		"zhi1dao4-知道",
+		"you3dian3-有點"
+	],
+	"recallWords": [
+		"zen3me-怎麼",
+		"le-了",
+		"ni3-你",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "are-you-ok-1"
+		},
+		{
+			"who": "them",
+			"phrase": "are-you-ok-2"
+		},
+		{
+			"who": "me",
+			"phrase": "are-you-ok-3"
+		},
+		{
+			"who": "them",
+			"phrase": "are-you-ok-4"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "zhi1dao4-知道",
+				"text": "Listen for zhīdào (to know). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "are-you-ok-1",
+			"replies": [
+				{
+					"phrase": "are-you-ok-2",
+					"outcome": "They're just tired"
+				},
+				{
+					"phrase": "are-you-ok-reply-2",
+					"outcome": "They can't explain it"
+				},
+				{
+					"phrase": "are-you-ok-reply-3",
+					"outcome": "They lost their phone"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

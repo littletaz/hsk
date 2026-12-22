@@ -1,0 +1,90 @@
+{
+	"id": "be-polite",
+	"situation": "Basics",
+	"title": "Sorry and no problem",
+	"goal": "Say sorry, and answer when someone thanks you.",
+	"setting": "You bump into someone on the metro.",
+	"partner": "The passenger",
+	"newWords": [
+		"dui4bu4qi3-對不起",
+		"mei2guan1xi-沒關係",
+		"qing3-請",
+		"bu2ke4qi4-不客氣"
+	],
+	"recallWords": [
+		"xie4xie-謝謝"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "be-polite-1"
+		},
+		{
+			"who": "them",
+			"phrase": "be-polite-2"
+		},
+		{
+			"who": "me",
+			"phrase": "be-polite-3"
+		},
+		{
+			"who": "them",
+			"phrase": "be-polite-4"
+		},
+		{
+			"who": "me",
+			"phrase": "be-polite-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "dui4bu4qi3-對不起",
+				"text": "Listen for duìbùqǐ (sorry). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "be-polite-1",
+			"replies": [
+				{
+					"phrase": "be-polite-2",
+					"outcome": "They say it's okay"
+				},
+				{
+					"phrase": "be-polite-reply-2",
+					"outcome": "They ask if you're all right"
+				},
+				{
+					"phrase": "be-polite-reply-3",
+					"outcome": "They tell you to be careful"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "be-polite-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

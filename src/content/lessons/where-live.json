@@ -1,0 +1,89 @@
+{
+	"id": "where-live",
+	"situation": "Introducing myself",
+	"title": "Where do you live?",
+	"goal": "Talk about where you live and who you live with.",
+	"setting": "You chat with a guest at a party.",
+	"partner": "A guest",
+	"newWords": [
+		"jia1-家",
+		"da4jia1-大家",
+		"ta1-他",
+		"peng2you3-朋友"
+	],
+	"recallWords": [
+		"ni3-你",
+		"zai4-在",
+		"na3li3-哪裡",
+		"yi1-一"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "where-live-1"
+		},
+		{
+			"who": "me",
+			"phrase": "where-live-2"
+		},
+		{
+			"who": "them",
+			"phrase": "where-live-3"
+		},
+		{
+			"who": "me",
+			"phrase": "where-live-4"
+		},
+		{
+			"who": "them",
+			"phrase": "say-hello-1"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "peng2you3-朋友",
+				"text": "Listen for péngyǒu (friend). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "where-live-2",
+			"replies": [
+				{
+					"phrase": "where-live-3",
+					"outcome": "They ask if you live alone"
+				},
+				{
+					"phrase": "where-live-reply-2",
+					"outcome": "They ask if it's expensive"
+				},
+				{
+					"phrase": "where-live-reply-3",
+					"outcome": "They have a friend there"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

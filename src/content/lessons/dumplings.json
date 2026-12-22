@@ -1,0 +1,93 @@
+{
+	"id": "dumplings",
+	"situation": "Ordering",
+	"title": "Dumplings and rice",
+	"goal": "Order two things at once.",
+	"setting": "You have lunch in a dumpling restaurant.",
+	"partner": "The waiter",
+	"newWords": [
+		"jiao3zi-餃子",
+		"fan4-飯",
+		"he2-和",
+		"cai4-菜"
+	],
+	"recallWords": [
+		"yao4-要",
+		"chi1-吃",
+		"ma-嗎",
+		"hao3-好"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "dumplings-1"
+		},
+		{
+			"who": "me",
+			"phrase": "dumplings-2"
+		},
+		{
+			"who": "them",
+			"phrase": "dumplings-3"
+		},
+		{
+			"who": "me",
+			"phrase": "dumplings-4"
+		},
+		{
+			"who": "them",
+			"phrase": "say-hello-reply-3"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "fan4-飯",
+				"text": "Listen for fàn (rice). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "dumplings-2",
+			"replies": [
+				{
+					"phrase": "dumplings-3",
+					"outcome": "They ask about another dish"
+				},
+				{
+					"phrase": "dumplings-reply-2",
+					"outcome": "They ask how many"
+				},
+				{
+					"phrase": "dumplings-reply-3",
+					"outcome": "The rice is finished"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "dumplings-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

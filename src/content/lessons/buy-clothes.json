@@ -1,0 +1,90 @@
+{
+	"id": "buy-clothes",
+	"situation": "Getting around",
+	"title": "Buy clothes",
+	"goal": "Try something on and ask for a size.",
+	"setting": "You find a T-shirt you like.",
+	"partner": "The seller",
+	"newWords": [
+		"yi1fu2-衣服",
+		"jian4-件",
+		"chuan1-穿",
+		"xiao3-小",
+		"da4-大"
+	],
+	"recallWords": [
+		"zhe4-這",
+		"ke3yi3-可以",
+		"ma-嗎",
+		"zhe4bian1-這邊"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "buy-clothes-1"
+		},
+		{
+			"who": "them",
+			"phrase": "buy-clothes-2"
+		},
+		{
+			"who": "me",
+			"phrase": "buy-clothes-3"
+		},
+		{
+			"who": "them",
+			"phrase": "buy-clothes-4"
+		},
+		{
+			"who": "me",
+			"phrase": "say-hello-reply-2"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "jian4-件",
+				"text": "Listen for jiàn (counting word for clothes). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "buy-clothes-1",
+			"replies": [
+				{
+					"phrase": "buy-clothes-2",
+					"outcome": "You can try it on"
+				},
+				{
+					"phrase": "buy-clothes-reply-2",
+					"outcome": "You can't try it on"
+				},
+				{
+					"phrase": "buy-clothes-reply-3",
+					"outcome": "It's for women"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

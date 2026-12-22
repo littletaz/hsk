@@ -1,0 +1,89 @@
+{
+	"id": "see-you-next-time",
+	"situation": "Daily life",
+	"title": "See you next time",
+	"goal": "Say goodbye before you fly home.",
+	"setting": "It's your last evening in Taiwan.",
+	"partner": "A friend",
+	"newWords": [
+		"xia4ci4-下次",
+		"zhao4pian4-照片",
+		"pai1-拍",
+		"kai1xin1-開心"
+	],
+	"recallWords": [
+		"ni3-你",
+		"ming2tian1-明天",
+		"yao4-要",
+		"hui2-回"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "see-you-next-time-1"
+		},
+		{
+			"who": "me",
+			"phrase": "see-you-next-time-2"
+		},
+		{
+			"who": "them",
+			"phrase": "see-you-next-time-3"
+		},
+		{
+			"who": "me",
+			"phrase": "see-you-next-time-4"
+		},
+		{
+			"who": "them",
+			"phrase": "see-you-next-time-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xia4ci4-下次",
+				"text": "Listen for xiàcì (next time). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "see-you-next-time-2",
+			"replies": [
+				{
+					"phrase": "see-you-next-time-3",
+					"outcome": "They ask when you'll be back"
+				},
+				{
+					"phrase": "where-from-reply-2",
+					"outcome": "They want to visit you"
+				},
+				{
+					"phrase": "see-you-next-time-reply-3",
+					"outcome": "They ask about your flight"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"id": "we-and-they",
+	"situation": "Introducing myself",
+	"title": "We all go",
+	"goal": "Talk about a group.",
+	"setting": "A friend asks about your plans.",
+	"partner": "A friend",
+	"newWords": [
+		"wo3men-我們",
+		"ni3men-你們",
+		"ta1men-他們",
+		"dou1-都"
+	],
+	"recallWords": [
+		"yao4-要",
+		"qu4-去",
+		"na3li3-哪裡",
+		"ye3-也"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "we-and-they-1"
+		},
+		{
+			"who": "me",
+			"phrase": "we-and-they-2"
+		},
+		{
+			"who": "them",
+			"phrase": "we-and-they-3"
+		},
+		{
+			"who": "me",
+			"phrase": "we-and-they-4"
+		},
+		{
+			"who": "them",
+			"phrase": "how-old-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "wo3men-我們",
+				"text": "Listen for wǒmen (we). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "we-and-they-2",
+			"replies": [
+				{
+					"phrase": "we-and-they-3",
+					"outcome": "They ask about the others"
+				},
+				{
+					"phrase": "we-and-they-reply-2",
+					"outcome": "They want to come"
+				},
+				{
+					"phrase": "we-and-they-reply-3",
+					"outcome": "They ask how you get there"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,124 @@
+{
+	"id": "sounds-four-tones",
+	"situation": "First sounds",
+	"title": "The four tones",
+	"goal": "Hear how the voice moves: flat, up, low, down.",
+	"newWords": [],
+	"recallWords": [],
+	"dialogue": [],
+	"steps": [
+		{
+			"type": "sounds",
+			"title": "Same sound, four words",
+			"text": "The melody changes the meaning. The mark on the letter draws it.",
+			"items": [
+				{
+					"trad": "媽",
+					"pinyin": "mā",
+					"label": "1st tone: high and flat. Mom"
+				},
+				{
+					"trad": "麻",
+					"pinyin": "má",
+					"label": "2nd tone: goes up, like \"what?\" Numb"
+				},
+				{
+					"trad": "馬",
+					"pinyin": "mǎ",
+					"label": "3rd tone: stays low. Horse"
+				},
+				{
+					"trad": "罵",
+					"pinyin": "mà",
+					"label": "4th tone: drops, like \"No!\" To scold"
+				}
+			]
+		},
+		{
+			"type": "tell",
+			"title": "Which tone?",
+			"items": [
+				{
+					"trad": "媽",
+					"pinyin": "mā",
+					"label": "flat"
+				},
+				{
+					"trad": "麻",
+					"pinyin": "má",
+					"label": "goes up"
+				},
+				{
+					"trad": "馬",
+					"pinyin": "mǎ",
+					"label": "low"
+				},
+				{
+					"trad": "罵",
+					"pinyin": "mà",
+					"label": "drops"
+				}
+			]
+		},
+		{
+			"type": "sounds",
+			"title": "Four more words",
+			"text": "Say each one out loud, with your hand drawing the melody.",
+			"items": [
+				{
+					"trad": "湯",
+					"pinyin": "tāng",
+					"label": "soup"
+				},
+				{
+					"trad": "糖",
+					"pinyin": "táng",
+					"label": "sugar"
+				},
+				{
+					"trad": "躺",
+					"pinyin": "tǎng",
+					"label": "to lie down"
+				},
+				{
+					"trad": "燙",
+					"pinyin": "tàng",
+					"label": "very hot"
+				}
+			]
+		},
+		{
+			"type": "tell",
+			"title": "Soup or sugar?",
+			"items": [
+				{
+					"trad": "湯",
+					"pinyin": "tāng",
+					"label": "soup"
+				},
+				{
+					"trad": "糖",
+					"pinyin": "táng",
+					"label": "sugar"
+				},
+				{
+					"trad": "躺",
+					"pinyin": "tǎng",
+					"label": "to lie down"
+				},
+				{
+					"trad": "燙",
+					"pinyin": "tàng",
+					"label": "very hot"
+				}
+			]
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

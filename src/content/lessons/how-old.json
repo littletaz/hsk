@@ -1,0 +1,90 @@
+{
+	"id": "how-old",
+	"situation": "Introducing myself",
+	"title": "How old are you?",
+	"goal": "Talk about age and years.",
+	"setting": "A friend's father asks you questions.",
+	"partner": "The father",
+	"newWords": [
+		"sui4-歲",
+		"jin1nian2-今年",
+		"qu4nian2-去年",
+		"ming2nian2-明年",
+		"nian2-年"
+	],
+	"recallWords": [
+		"ni3-你",
+		"ji3-幾",
+		"san1-三",
+		"shi2-十"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "how-old-1"
+		},
+		{
+			"who": "me",
+			"phrase": "how-old-2"
+		},
+		{
+			"who": "them",
+			"phrase": "how-old-3"
+		},
+		{
+			"who": "me",
+			"phrase": "how-old-4"
+		},
+		{
+			"who": "them",
+			"phrase": "how-old-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "jin1nian2-今年",
+				"text": "Listen for jīnnián (this year). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "how-old-2",
+			"replies": [
+				{
+					"phrase": "how-old-3",
+					"outcome": "They ask about last year"
+				},
+				{
+					"phrase": "how-old-reply-2",
+					"outcome": "His daughter is the same age"
+				},
+				{
+					"phrase": "how-old-reply-3",
+					"outcome": "They ask about next year"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

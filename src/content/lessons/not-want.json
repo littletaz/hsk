@@ -1,0 +1,93 @@
+{
+	"id": "not-want",
+	"situation": "Basics",
+	"title": "No, thank you",
+	"goal": "Refuse something without being rude.",
+	"setting": "You pay in a small shop.",
+	"partner": "The clerk",
+	"newWords": [
+		"bu2yao4-不要",
+		"ke3yi3-可以",
+		"yi2xia4-一下",
+		"hai2-還"
+	],
+	"recallWords": [
+		"ma-嗎",
+		"xie4xie-謝謝",
+		"shen2me-什麼",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "not-want-1"
+		},
+		{
+			"who": "me",
+			"phrase": "not-want-2"
+		},
+		{
+			"who": "them",
+			"phrase": "not-want-3"
+		},
+		{
+			"who": "me",
+			"phrase": "not-want-4"
+		},
+		{
+			"who": "them",
+			"phrase": "not-want-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "bu2yao4-不要",
+				"text": "Listen for búyào (don't want). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "not-want-2",
+			"replies": [
+				{
+					"phrase": "not-want-3",
+					"outcome": "They ask if you want anything else"
+				},
+				{
+					"phrase": "not-want-reply-2",
+					"outcome": "They tell you the price"
+				},
+				{
+					"phrase": "not-want-reply-3",
+					"outcome": "They ask you to wait"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "not-want-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

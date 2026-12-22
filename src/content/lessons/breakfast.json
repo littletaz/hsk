@@ -1,0 +1,90 @@
+{
+	"id": "breakfast",
+	"situation": "Ordering",
+	"title": "At the breakfast shop",
+	"goal": "Order a Taiwanese breakfast.",
+	"setting": "You're at a breakfast shop in the morning.",
+	"partner": "The owner",
+	"newWords": [
+		"zao3can1-早餐",
+		"dan4-蛋",
+		"niu2nai3-牛奶",
+		"leng3-冷",
+		"re4-熱"
+	],
+	"recallWords": [
+		"chi1-吃",
+		"shen2me-什麼",
+		"yi1-一",
+		"ge-個"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "breakfast-1"
+		},
+		{
+			"who": "me",
+			"phrase": "breakfast-2"
+		},
+		{
+			"who": "them",
+			"phrase": "breakfast-3"
+		},
+		{
+			"who": "me",
+			"phrase": "breakfast-4"
+		},
+		{
+			"who": "them",
+			"phrase": "breakfast-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "niu2nai3-牛奶",
+				"text": "Listen for niúnǎi (milk). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "breakfast-2",
+			"replies": [
+				{
+					"phrase": "breakfast-3",
+					"outcome": "They ask about the drink"
+				},
+				{
+					"phrase": "breakfast-reply-2",
+					"outcome": "You need to wait"
+				},
+				{
+					"phrase": "breakfast-reply-3",
+					"outcome": "They have sold out"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

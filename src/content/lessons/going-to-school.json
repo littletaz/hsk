@@ -1,0 +1,86 @@
+{
+	"id": "going-to-school",
+	"situation": "Family",
+	"title": "Going to school",
+	"goal": "Say which school someone goes to.",
+	"setting": "A parent talks about their children.",
+	"partner": "The parent",
+	"newWords": [
+		"shang4xue2-上學",
+		"xiao3xue2-小學",
+		"xiao3xue2sheng1-小學生",
+		"zhong1xue2-中學",
+		"zhong1xue2sheng1-中學生"
+	],
+	"recallWords": [
+		"ni3-你",
+		"er2zi-兒子",
+		"le-了",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "going-to-school-1"
+		},
+		{
+			"who": "them",
+			"phrase": "going-to-school-2"
+		},
+		{
+			"who": "me",
+			"phrase": "going-to-school-3"
+		},
+		{
+			"who": "them",
+			"phrase": "going-to-school-4"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xiao3xue2sheng1-小學生",
+				"text": "Listen for xiǎoxuéshēng (primary school student). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "going-to-school-1",
+			"replies": [
+				{
+					"phrase": "going-to-school-2",
+					"outcome": "He's in primary school"
+				},
+				{
+					"phrase": "going-to-school-reply-2",
+					"outcome": "He's in secondary school"
+				},
+				{
+					"phrase": "going-to-school-reply-3",
+					"outcome": "He's too young"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

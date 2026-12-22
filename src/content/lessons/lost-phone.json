@@ -1,0 +1,89 @@
+{
+	"id": "lost-phone",
+	"situation": "Getting around",
+	"title": "I lost my phone",
+	"goal": "Ask for help to find something.",
+	"setting": "You left your phone in a café.",
+	"partner": "The waiter",
+	"newWords": [
+		"zhao3-找",
+		"shou3ji1-手機",
+		"kan4jian4-看見",
+		"shei2-誰"
+	],
+	"recallWords": [
+		"wo3-我",
+		"zai4-在",
+		"de-的",
+		"ni3-你"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "lost-phone-1"
+		},
+		{
+			"who": "them",
+			"phrase": "lost-phone-2"
+		},
+		{
+			"who": "me",
+			"phrase": "lost-phone-3"
+		},
+		{
+			"who": "them",
+			"phrase": "lost-phone-4"
+		},
+		{
+			"who": "me",
+			"phrase": "lost-phone-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shou3ji1-手機",
+				"text": "Listen for shǒujī (phone). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "lost-phone-1",
+			"replies": [
+				{
+					"phrase": "lost-phone-2",
+					"outcome": "They ask where you sat"
+				},
+				{
+					"phrase": "lost-phone-reply-2",
+					"outcome": "They haven't seen it"
+				},
+				{
+					"phrase": "lost-phone-reply-3",
+					"outcome": "They show you a phone"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

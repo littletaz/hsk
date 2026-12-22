@@ -1,0 +1,93 @@
+{
+	"id": "cats-and-dogs",
+	"situation": "What I like",
+	"title": "Cats and dogs",
+	"goal": "Talk about animals.",
+	"setting": "You see a dog in a café.",
+	"partner": "The owner",
+	"newWords": [
+		"gou3-狗",
+		"mao1-貓",
+		"zhi1-隻",
+		"hao3ting1-好聽"
+	],
+	"recallWords": [
+		"zhe4-這",
+		"jiao4-叫",
+		"shen2me-什麼",
+		"ming2zi4-名字"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "cats-and-dogs-1"
+		},
+		{
+			"who": "them",
+			"phrase": "cats-and-dogs-2"
+		},
+		{
+			"who": "me",
+			"phrase": "cats-and-dogs-3"
+		},
+		{
+			"who": "them",
+			"phrase": "cats-and-dogs-4"
+		},
+		{
+			"who": "me",
+			"phrase": "cats-and-dogs-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "hao3ting1-好聽",
+				"text": "Listen for hǎotīng (nice to listen to). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "cats-and-dogs-1",
+			"replies": [
+				{
+					"phrase": "cats-and-dogs-2",
+					"outcome": "They tell you the name"
+				},
+				{
+					"phrase": "cats-and-dogs-reply-2",
+					"outcome": "They ask if you like dogs"
+				},
+				{
+					"phrase": "cats-and-dogs-reply-3",
+					"outcome": "The dog has no name yet"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "cats-and-dogs-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

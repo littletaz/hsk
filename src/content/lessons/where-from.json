@@ -1,0 +1,91 @@
+{
+	"id": "where-from",
+	"situation": "Introducing myself",
+	"title": "Where are you from?",
+	"goal": "Say which country you come from.",
+	"setting": "A taxi driver is curious about you.",
+	"partner": "The driver",
+	"newWords": [
+		"guo2-國",
+		"na3-哪",
+		"fa4guo2-法國",
+		"ye3-也",
+		"ne-呢",
+		"zhong1guo2-中國"
+	],
+	"recallWords": [
+		"ni3-你",
+		"shi4-是",
+		"ren2-人",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "speak-chinese-3"
+		},
+		{
+			"who": "me",
+			"phrase": "where-from-2"
+		},
+		{
+			"who": "them",
+			"phrase": "where-from-3"
+		},
+		{
+			"who": "me",
+			"phrase": "where-from-4"
+		},
+		{
+			"who": "them",
+			"phrase": "where-from-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "fa4guo2-法國",
+				"text": "Listen for Fàguó (France). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "where-from-2",
+			"replies": [
+				{
+					"phrase": "where-from-3",
+					"outcome": "They are from Taiwan"
+				},
+				{
+					"phrase": "where-from-reply-2",
+					"outcome": "They want to visit France"
+				},
+				{
+					"phrase": "where-from-reply-3",
+					"outcome": "They say France is beautiful"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

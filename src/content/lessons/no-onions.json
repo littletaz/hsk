@@ -1,0 +1,89 @@
+{
+	"id": "no-onions",
+	"situation": "Ordering",
+	"title": "No onions, please",
+	"goal": "Say what you don't want in your food.",
+	"setting": "You order a dish that has onions in it.",
+	"partner": "The waiter",
+	"newWords": [
+		"de-的",
+		"duo1-多",
+		"yang2cong1-洋蔥",
+		"fang4-放"
+	],
+	"recallWords": [
+		"zhe4ge-這個",
+		"you3-有",
+		"ma-嗎",
+		"yi4dian3-一點"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "no-onions-1"
+		},
+		{
+			"who": "them",
+			"phrase": "no-onions-2"
+		},
+		{
+			"who": "me",
+			"phrase": "no-onions-3"
+		},
+		{
+			"who": "them",
+			"phrase": "no-onions-4"
+		},
+		{
+			"who": "me",
+			"phrase": "no-onions-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "yang2cong1-洋蔥",
+				"text": "Listen for yángcōng (onion). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "no-onions-1",
+			"replies": [
+				{
+					"phrase": "no-onions-2",
+					"outcome": "There are some onions"
+				},
+				{
+					"phrase": "no-onions-reply-2",
+					"outcome": "There are no onions"
+				},
+				{
+					"phrase": "no-onions-reply-3",
+					"outcome": "They ask if you avoid onions"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

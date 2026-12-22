@@ -1,0 +1,93 @@
+{
+	"id": "how-are-you",
+	"situation": "How are you?",
+	"title": "How are you?",
+	"goal": "Ask how someone is, and answer.",
+	"setting": "You meet a friend in the street.",
+	"partner": "A friend",
+	"newWords": [
+		"zui4jin4-最近",
+		"zen3meyang4-怎麼樣",
+		"mang2-忙",
+		"bu2cuo4-不錯"
+	],
+	"recallWords": [
+		"ni3-你",
+		"ne-呢",
+		"wo3-我",
+		"hen3-很"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "how-are-you-1"
+		},
+		{
+			"who": "me",
+			"phrase": "how-are-you-2"
+		},
+		{
+			"who": "them",
+			"phrase": "how-are-you-3"
+		},
+		{
+			"who": "me",
+			"phrase": "how-are-you-4"
+		},
+		{
+			"who": "them",
+			"phrase": "how-are-you-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "zen3meyang4-怎麼樣",
+				"text": "Listen for zěnmeyàng (how is it). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "how-are-you-2",
+			"replies": [
+				{
+					"phrase": "how-are-you-3",
+					"outcome": "They're busy"
+				},
+				{
+					"phrase": "how-are-you-reply-2",
+					"outcome": "They're fine too"
+				},
+				{
+					"phrase": "how-are-you-reply-3",
+					"outcome": "They're not so well"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "how-are-you-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

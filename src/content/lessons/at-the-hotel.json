@@ -1,0 +1,89 @@
+{
+	"id": "at-the-hotel",
+	"situation": "Getting around",
+	"title": "At the hotel",
+	"goal": "Check in to your room.",
+	"setting": "You arrive at your hotel.",
+	"partner": "The receptionist",
+	"newWords": [
+		"fan4dian4-飯店",
+		"fang2jian1-房間",
+		"zhu4-住",
+		"tian1-天"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"ji3-幾",
+		"san1-三",
+		"ni3-你"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "at-the-hotel-1"
+		},
+		{
+			"who": "me",
+			"phrase": "at-the-hotel-2"
+		},
+		{
+			"who": "them",
+			"phrase": "at-the-hotel-3"
+		},
+		{
+			"who": "me",
+			"phrase": "at-the-hotel-4"
+		},
+		{
+			"who": "them",
+			"phrase": "at-the-hotel-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "zhu4-住",
+				"text": "Listen for zhù (to stay). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "at-the-hotel-2",
+			"replies": [
+				{
+					"phrase": "at-the-hotel-3",
+					"outcome": "Your room is on the 5th floor"
+				},
+				{
+					"phrase": "at-the-hotel-reply-2",
+					"outcome": "The room isn't ready"
+				},
+				{
+					"phrase": "at-the-hotel-reply-3",
+					"outcome": "They want your passport"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

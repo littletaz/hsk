@@ -1,0 +1,89 @@
+{
+	"id": "my-friends",
+	"situation": "Introducing myself",
+	"title": "This is my friend",
+	"goal": "Introduce someone.",
+	"setting": "You introduce a friend to a guest.",
+	"partner": "A guest",
+	"newWords": [
+		"nan2peng2you3-男朋友",
+		"nv3peng2you3-女朋友",
+		"nan2-男",
+		"nv3-女"
+	],
+	"recallWords": [
+		"shi4-是",
+		"ni3-你",
+		"ma-嗎",
+		"bu4-不"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "my-friends-1"
+		},
+		{
+			"who": "me",
+			"phrase": "my-friends-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-friends-3"
+		},
+		{
+			"who": "me",
+			"phrase": "my-friends-4"
+		},
+		{
+			"who": "them",
+			"phrase": "my-friends-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "nv3peng2you3-女朋友",
+				"text": "Listen for nǚpéngyǒu (girlfriend). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "my-friends-2",
+			"replies": [
+				{
+					"phrase": "my-friends-3",
+					"outcome": "They ask her name"
+				},
+				{
+					"phrase": "my-friends-reply-2",
+					"outcome": "They say she's pretty"
+				},
+				{
+					"phrase": "my-friends-reply-3",
+					"outcome": "They ask if she's French"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

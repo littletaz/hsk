@@ -1,0 +1,89 @@
+{
+	"id": "lunch-plan",
+	"situation": "Making plans",
+	"title": "Lunch at noon",
+	"goal": "Agree on a time for lunch.",
+	"setting": "A colleague invites you to lunch.",
+	"partner": "A colleague",
+	"newWords": [
+		"zhong1wu3-中午",
+		"wu3can1-午餐",
+		"shang4wu3-上午",
+		"xia4wu3-下午"
+	],
+	"recallWords": [
+		"yao4-要",
+		"yi4qi3-一起",
+		"chi1-吃",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "lunch-plan-1"
+		},
+		{
+			"who": "me",
+			"phrase": "lunch-plan-2"
+		},
+		{
+			"who": "them",
+			"phrase": "lunch-plan-3"
+		},
+		{
+			"who": "me",
+			"phrase": "lunch-plan-4"
+		},
+		{
+			"who": "them",
+			"phrase": "lunch-plan-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "zhong1wu3-中午",
+				"text": "Listen for zhōngwǔ (noon). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "lunch-plan-2",
+			"replies": [
+				{
+					"phrase": "lunch-plan-3",
+					"outcome": "They suggest one o'clock"
+				},
+				{
+					"phrase": "lunch-plan-reply-2",
+					"outcome": "They suggest tomorrow"
+				},
+				{
+					"phrase": "lunch-plan-reply-3",
+					"outcome": "They ask what you want to eat"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

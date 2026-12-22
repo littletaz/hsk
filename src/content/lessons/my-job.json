@@ -1,0 +1,89 @@
+{
+	"id": "my-job",
+	"situation": "My work",
+	"title": "What do you do?",
+	"goal": "Say what your job is.",
+	"setting": "Someone asks about your job.",
+	"partner": "A guest",
+	"newWords": [
+		"gong1zuo4-工作",
+		"gong1si1-公司",
+		"she4ji4shi1-設計師",
+		"neng2-能"
+	],
+	"recallWords": [
+		"ni3-你",
+		"zuo4-做",
+		"shen2me-什麼",
+		"wo3-我"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "my-job-1"
+		},
+		{
+			"who": "me",
+			"phrase": "my-job-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-job-3"
+		},
+		{
+			"who": "me",
+			"phrase": "where-live-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-job-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "she4ji4shi1-設計師",
+				"text": "Listen for shèjìshī (designer). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "my-job-2",
+			"replies": [
+				{
+					"phrase": "my-job-3",
+					"outcome": "They ask where you work"
+				},
+				{
+					"phrase": "my-job-reply-2",
+					"outcome": "They have the same job"
+				},
+				{
+					"phrase": "my-job-reply-3",
+					"outcome": "They ask if you're busy"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

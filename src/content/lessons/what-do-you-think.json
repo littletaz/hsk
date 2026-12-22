@@ -1,0 +1,89 @@
+{
+	"id": "what-do-you-think",
+	"situation": "What I like",
+	"title": "What do you think?",
+	"goal": "Give your opinion.",
+	"setting": "You watch TV at a friend's home.",
+	"partner": "A friend",
+	"newWords": [
+		"dian4shi4-電視",
+		"jue2de-覺得",
+		"you3de-有的",
+		"you3xie1-有些"
+	],
+	"recallWords": [
+		"ni3-你",
+		"de-的",
+		"hao3kan4-好看",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "what-do-you-think-1"
+		},
+		{
+			"who": "me",
+			"phrase": "what-do-you-think-2"
+		},
+		{
+			"who": "them",
+			"phrase": "what-do-you-think-3"
+		},
+		{
+			"who": "me",
+			"phrase": "what-do-you-think-4"
+		},
+		{
+			"who": "them",
+			"phrase": "what-do-you-think-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "dian4shi4-電視",
+				"text": "Listen for diànshì (television). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "what-do-you-think-2",
+			"replies": [
+				{
+					"phrase": "what-do-you-think-3",
+					"outcome": "They say some is awful"
+				},
+				{
+					"phrase": "what-do-you-think-reply-2",
+					"outcome": "They rarely watch TV"
+				},
+				{
+					"phrase": "what-do-you-think-reply-3",
+					"outcome": "They ask what you want to watch"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

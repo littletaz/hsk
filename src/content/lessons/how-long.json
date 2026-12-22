@@ -1,0 +1,89 @@
+{
+	"id": "how-long",
+	"situation": "Making plans",
+	"title": "How long does it take?",
+	"goal": "Talk about how long something takes.",
+	"setting": "You plan a trip to Tainan.",
+	"partner": "A friend",
+	"newWords": [
+		"xiao3shi2-小時",
+		"duo1jiu3-多久",
+		"kuai4-快",
+		"man4-慢"
+	],
+	"recallWords": [
+		"qu4-去",
+		"yao4-要",
+		"zuo4-坐",
+		"huo3che1-火車"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "how-long-1"
+		},
+		{
+			"who": "them",
+			"phrase": "how-long-2"
+		},
+		{
+			"who": "me",
+			"phrase": "how-long-3"
+		},
+		{
+			"who": "them",
+			"phrase": "how-long-4"
+		},
+		{
+			"who": "me",
+			"phrase": "how-long-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xiao3shi2-小時",
+				"text": "Listen for xiǎoshí (hour). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "how-long-1",
+			"replies": [
+				{
+					"phrase": "how-long-2",
+					"outcome": "Four hours by train"
+				},
+				{
+					"phrase": "how-long-reply-2",
+					"outcome": "Four hours by car"
+				},
+				{
+					"phrase": "how-long-reply-3",
+					"outcome": "They don't know"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

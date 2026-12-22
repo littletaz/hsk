@@ -1,0 +1,94 @@
+{
+	"id": "weather",
+	"situation": "Daily life",
+	"title": "The weather",
+	"goal": "Talk about the weather.",
+	"setting": "You wait for the bus with a neighbour.",
+	"partner": "The neighbour",
+	"newWords": [
+		"tian1qi4-天氣",
+		"xia4yu3-下雨",
+		"yu3-雨",
+		"xue3-雪",
+		"yu3san3-雨傘"
+	],
+	"recallWords": [
+		"jin1tian1-今天",
+		"hao3-好",
+		"re4-熱",
+		"dui4-對"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "weather-1"
+		},
+		{
+			"who": "them",
+			"phrase": "weather-2"
+		},
+		{
+			"who": "me",
+			"phrase": "weather-3"
+		},
+		{
+			"who": "them",
+			"phrase": "weather-4"
+		},
+		{
+			"who": "me",
+			"phrase": "weather-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "tian1qi4-天氣",
+				"text": "Listen for tiānqì (weather). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "weather-1",
+			"replies": [
+				{
+					"phrase": "weather-2",
+					"outcome": "It will rain later"
+				},
+				{
+					"phrase": "weather-reply-2",
+					"outcome": "Tomorrow will be colder"
+				},
+				{
+					"phrase": "weather-reply-3",
+					"outcome": "They ask about France"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "weather-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

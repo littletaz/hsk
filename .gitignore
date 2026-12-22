@@ -1,5 +1,6 @@
 # Claude Code configuration
-.claude/
+.claude/*
+!.claude/agents/
 
 # IDE
 .vscode/
@@ -9,11 +10,13 @@
 .DS_Store
 Thumbs.db
 
-# Node (if ever used)
+# Node
 node_modules/
-package-lock.json
 yarn.lock
 
 # Local environment
 .env
 .env.local
+
+# Build
+dist/

@@ -1,0 +1,90 @@
+{
+	"id": "when-did-you-come",
+	"situation": "How are you?",
+	"title": "When did you come?",
+	"goal": "Talk about your trip.",
+	"setting": "A local asks about your stay.",
+	"partner": "A local",
+	"newWords": [
+		"lai2-來",
+		"shi2hou4-時候",
+		"zuo2tian1-昨天",
+		"tai2wan1-台灣",
+		"ai4-愛"
+	],
+	"recallWords": [
+		"ni3-你",
+		"shen2me-什麼",
+		"de-的",
+		"xi3huan1-喜歡"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "when-did-you-come-1"
+		},
+		{
+			"who": "me",
+			"phrase": "when-did-you-come-2"
+		},
+		{
+			"who": "them",
+			"phrase": "when-did-you-come-3"
+		},
+		{
+			"who": "me",
+			"phrase": "when-did-you-come-4"
+		},
+		{
+			"who": "them",
+			"phrase": "when-did-you-come-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shi2hou4-時候",
+				"text": "Listen for shíhòu (time). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "when-did-you-come-2",
+			"replies": [
+				{
+					"phrase": "when-did-you-come-3",
+					"outcome": "They ask if you like Taiwan"
+				},
+				{
+					"phrase": "when-did-you-come-reply-2",
+					"outcome": "They ask when you go back"
+				},
+				{
+					"phrase": "when-did-you-come-reply-3",
+					"outcome": "They ask if it's a holiday"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

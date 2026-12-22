@@ -1,0 +1,89 @@
+{
+	"id": "i-like",
+	"situation": "What I like",
+	"title": "I like singing",
+	"goal": "Say what you like to do.",
+	"setting": "A friend invites you to karaoke.",
+	"partner": "A friend",
+	"newWords": [
+		"xi3huan1-喜歡",
+		"chang4-唱",
+		"ge1-歌",
+		"ting1-聽"
+	],
+	"recallWords": [
+		"ni3-你",
+		"ma-嗎",
+		"wo3-我",
+		"bu4-不"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "i-like-1"
+		},
+		{
+			"who": "me",
+			"phrase": "i-like-2"
+		},
+		{
+			"who": "them",
+			"phrase": "i-like-3"
+		},
+		{
+			"who": "me",
+			"phrase": "i-like-4"
+		},
+		{
+			"who": "them",
+			"phrase": "i-like-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ting1-聽",
+				"text": "Listen for tīng (to listen). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "i-like-2",
+			"replies": [
+				{
+					"phrase": "i-like-3",
+					"outcome": "They ask what songs you like"
+				},
+				{
+					"phrase": "i-like-reply-2",
+					"outcome": "They can't sing either"
+				},
+				{
+					"phrase": "i-like-reply-3",
+					"outcome": "They love singing"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,90 @@
+{
+	"id": "feeling-sick",
+	"situation": "Daily life",
+	"title": "I feel sick",
+	"goal": "Say that you are sick.",
+	"setting": "A friend sees that you're not well.",
+	"partner": "A friend",
+	"newWords": [
+		"sheng1bing4-生病",
+		"bing4-病",
+		"bu4shu1fu2-不舒服",
+		"yi1yuan4-醫院",
+		"yao4-藥"
+	],
+	"recallWords": [
+		"ni3-你",
+		"zen3me-怎麼",
+		"le-了",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "feeling-sick-1"
+		},
+		{
+			"who": "me",
+			"phrase": "feeling-sick-2"
+		},
+		{
+			"who": "them",
+			"phrase": "feeling-sick-3"
+		},
+		{
+			"who": "me",
+			"phrase": "feeling-sick-4"
+		},
+		{
+			"who": "them",
+			"phrase": "feeling-sick-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "bu4shu1fu2-不舒服",
+				"text": "Listen for bù shūfú (to feel unwell). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "feeling-sick-2",
+			"replies": [
+				{
+					"phrase": "feeling-sick-3",
+					"outcome": "They ask about the hospital"
+				},
+				{
+					"phrase": "feeling-sick-reply-2",
+					"outcome": "They ask about medicine"
+				},
+				{
+					"phrase": "feeling-sick-reply-3",
+					"outcome": "They tell you to rest"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

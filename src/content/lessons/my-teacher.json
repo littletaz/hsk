@@ -1,0 +1,93 @@
+{
+	"id": "my-teacher",
+	"situation": "Family",
+	"title": "My teacher",
+	"goal": "Talk about your class and your teacher.",
+	"setting": "You take a Chinese class in Taipei.",
+	"partner": "Another student",
+	"newWords": [
+		"lao3shi1-老師",
+		"xue2xiao4-學校",
+		"tong2xue2-同學",
+		"ta1-她"
+	],
+	"recallWords": [
+		"shi4-是",
+		"ni3-你",
+		"de-的",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "my-teacher-1"
+		},
+		{
+			"who": "me",
+			"phrase": "my-teacher-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-teacher-3"
+		},
+		{
+			"who": "me",
+			"phrase": "my-teacher-4"
+		},
+		{
+			"who": "them",
+			"phrase": "my-teacher-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "lao3shi1-老師",
+				"text": "Listen for lǎoshī (teacher). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "my-teacher-2",
+			"replies": [
+				{
+					"phrase": "my-teacher-3",
+					"outcome": "They ask about your classmates"
+				},
+				{
+					"phrase": "my-teacher-reply-2",
+					"outcome": "You have the same teacher"
+				},
+				{
+					"phrase": "my-teacher-reply-3",
+					"outcome": "They ask if you like the school"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "my-teacher-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

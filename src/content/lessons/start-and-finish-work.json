@@ -1,0 +1,89 @@
+{
+	"id": "start-and-finish-work",
+	"situation": "My work",
+	"title": "Start and finish work",
+	"goal": "Talk about working hours.",
+	"setting": "A friend wants to have dinner with you.",
+	"partner": "A friend",
+	"newWords": [
+		"shang4ban1-上班",
+		"xia4ban1-下班",
+		"jin1tian1-今天",
+		"xian4zai4-現在"
+	],
+	"recallWords": [
+		"ni3-你",
+		"yao4-要",
+		"ma-嗎",
+		"dui4-對"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "start-and-finish-work-1"
+		},
+		{
+			"who": "me",
+			"phrase": "start-and-finish-work-2"
+		},
+		{
+			"who": "them",
+			"phrase": "start-and-finish-work-3"
+		},
+		{
+			"who": "me",
+			"phrase": "start-and-finish-work-4"
+		},
+		{
+			"who": "them",
+			"phrase": "start-and-finish-work-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xia4ban1-下班",
+				"text": "Listen for xiàbān (to finish work). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "start-and-finish-work-2",
+			"replies": [
+				{
+					"phrase": "start-and-finish-work-3",
+					"outcome": "They ask when you finish"
+				},
+				{
+					"phrase": "start-and-finish-work-reply-2",
+					"outcome": "They ask if you're busy"
+				},
+				{
+					"phrase": "start-and-finish-work-reply-3",
+					"outcome": "They've finished work"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

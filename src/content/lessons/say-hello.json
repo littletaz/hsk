@@ -1,0 +1,92 @@
+{
+	"id": "say-hello",
+	"situation": "Basics",
+	"title": "Say hello and goodbye",
+	"goal": "Greet someone, then leave politely.",
+	"setting": "You walk into a small shop.",
+	"partner": "The seller",
+	"newWords": [
+		"ni3hao3-你好",
+		"hao3-好",
+		"xie4xie-謝謝",
+		"zai4jian4-再見"
+	],
+	"recallWords": [],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "say-hello-1"
+		},
+		{
+			"who": "me",
+			"phrase": "say-hello-1"
+		},
+		{
+			"who": "them",
+			"phrase": "say-hello-3"
+		},
+		{
+			"who": "me",
+			"phrase": "ok-thanks"
+		},
+		{
+			"who": "them",
+			"phrase": "say-hello-5"
+		},
+		{
+			"who": "me",
+			"phrase": "say-hello-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xie4xie-謝謝",
+				"text": "Listen for xièxie (thank you). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "ok-thanks",
+			"replies": [
+				{
+					"phrase": "say-hello-5",
+					"outcome": "They say goodbye"
+				},
+				{
+					"phrase": "say-hello-reply-2",
+					"outcome": "They thank you"
+				},
+				{
+					"phrase": "say-hello-reply-3",
+					"outcome": "They say OK"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "say-hello-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

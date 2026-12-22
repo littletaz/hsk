@@ -1,0 +1,89 @@
+{
+	"id": "my-day",
+	"situation": "Daily life",
+	"title": "My day",
+	"goal": "Say what you do in a day.",
+	"setting": "A friend asks about your holiday.",
+	"partner": "A friend",
+	"newWords": [
+		"qi3chuang2-起床",
+		"bai2tian1-白天",
+		"mei3tian1-每天",
+		"chu1qu4-出去"
+	],
+	"recallWords": [
+		"ni3-你",
+		"ji3-幾",
+		"dian3-點",
+		"jiu3-九"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "my-day-1"
+		},
+		{
+			"who": "me",
+			"phrase": "my-day-2"
+		},
+		{
+			"who": "them",
+			"phrase": "my-day-3"
+		},
+		{
+			"who": "me",
+			"phrase": "my-day-4"
+		},
+		{
+			"who": "them",
+			"phrase": "my-day-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "qi3chuang2-起床",
+				"text": "Listen for qǐchuáng (to get up). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "my-day-2",
+			"replies": [
+				{
+					"phrase": "my-day-3",
+					"outcome": "They ask about your daytime"
+				},
+				{
+					"phrase": "my-day-reply-2",
+					"outcome": "They think it's late"
+				},
+				{
+					"phrase": "my-day-reply-3",
+					"outcome": "They get up early"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

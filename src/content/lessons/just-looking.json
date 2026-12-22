@@ -1,0 +1,94 @@
+{
+	"id": "just-looking",
+	"situation": "Getting around",
+	"title": "Just looking",
+	"goal": "Tell a seller you are only looking, then choose.",
+	"setting": "You enter a gift shop.",
+	"partner": "The seller",
+	"newWords": [
+		"kan4-看",
+		"dong1xi1-東西",
+		"na3ge-哪個",
+		"na3xie1-哪些",
+		"piao4liang4-漂亮"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"xiang3-想",
+		"mai3-買",
+		"shen2me-什麼"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "just-looking-1"
+		},
+		{
+			"who": "me",
+			"phrase": "just-looking-2"
+		},
+		{
+			"who": "them",
+			"phrase": "just-looking-3"
+		},
+		{
+			"who": "me",
+			"phrase": "just-looking-4"
+		},
+		{
+			"who": "them",
+			"phrase": "just-looking-5"
+		},
+		{
+			"who": "me",
+			"phrase": "just-looking-6"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "dong1xi1-東西",
+				"text": "Listen for dōngxī (thing). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "just-looking-2",
+			"replies": [
+				{
+					"phrase": "just-looking-3",
+					"outcome": "They let you look"
+				},
+				{
+					"phrase": "just-looking-reply-2",
+					"outcome": "They show you a cheap one"
+				},
+				{
+					"phrase": "just-looking-reply-3",
+					"outcome": "They ask if it's a gift"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

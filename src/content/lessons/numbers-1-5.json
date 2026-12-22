@@ -1,0 +1,90 @@
+{
+	"id": "numbers-1-5",
+	"situation": "Basics",
+	"title": "Count to five",
+	"goal": "Say how many you want, up to five.",
+	"setting": "You buy tea eggs at a convenience store.",
+	"partner": "The clerk",
+	"newWords": [
+		"yi1-一",
+		"er4-二",
+		"san1-三",
+		"si4-四",
+		"wu3-五"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"ma-嗎",
+		"bu4-不",
+		"shi4-是"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "numbers-1-5-1"
+		},
+		{
+			"who": "me",
+			"phrase": "numbers-1-5-2"
+		},
+		{
+			"who": "them",
+			"phrase": "numbers-1-5-3"
+		},
+		{
+			"who": "me",
+			"phrase": "numbers-1-5-4"
+		},
+		{
+			"who": "them",
+			"phrase": "numbers-1-5-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "yi1-一",
+				"text": "Listen for yī (one). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "numbers-1-5-2",
+			"replies": [
+				{
+					"phrase": "numbers-1-5-3",
+					"outcome": "They confirm four"
+				},
+				{
+					"phrase": "numbers-1-5-reply-2",
+					"outcome": "They only have three"
+				},
+				{
+					"phrase": "numbers-1-5-reply-3",
+					"outcome": "They ask if it's this one"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,100 @@
+{
+	"id": "bubble-tea",
+	"situation": "Ordering",
+	"title": "Order a bubble tea",
+	"goal": "Order your drink, then say how sweet and how cold.",
+	"setting": "You're at a tea stand in Taiwan.",
+	"partner": "The seller",
+	"newWords": [
+		"yao4-要",
+		"cha2-茶",
+		"ban4-半",
+		"shao3-少"
+	],
+	"recallWords": [
+		"hao3-好",
+		"mei2you3-沒有",
+		"xie4xie-謝謝"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "what-to-drink"
+		},
+		{
+			"who": "me",
+			"phrase": "order-bubble-tea"
+		},
+		{
+			"who": "them",
+			"phrase": "sweetness-ice"
+		},
+		{
+			"who": "me",
+			"phrase": "half-sugar-less-ice"
+		},
+		{
+			"who": "them",
+			"phrase": "sixty-dollars"
+		},
+		{
+			"who": "me",
+			"phrase": "ok-thanks"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "cha2-茶",
+				"text": "Listen for chá (tea). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "order-bubble-tea",
+			"replies": [
+				{
+					"phrase": "sweetness-ice",
+					"outcome": "They ask how sweet and how cold"
+				},
+				{
+					"phrase": "no-more-pearls",
+					"outcome": "They have run out of pearls"
+				},
+				{
+					"phrase": "medium-or-large",
+					"outcome": "They ask which cup size"
+				},
+				{
+					"phrase": "ok-wait",
+					"outcome": "They ask you to wait a moment"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "casual",
+			"phrase": "order-bubble-tea-casual"
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

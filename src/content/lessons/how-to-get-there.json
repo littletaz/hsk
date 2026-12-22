@@ -1,0 +1,89 @@
+{
+	"id": "how-to-get-there",
+	"situation": "Getting around",
+	"title": "How do I get there?",
+	"goal": "Say where you want to go and ask the way.",
+	"setting": "You want to visit a night market.",
+	"partner": "The hotel clerk",
+	"newWords": [
+		"qu4-去",
+		"xiang3-想",
+		"zen3me-怎麼",
+		"dao4-到"
+	],
+	"recallWords": [
+		"ni3-你",
+		"na3li3-哪裡",
+		"wo3-我",
+		"ke3yi3-可以"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "how-to-get-there-1"
+		},
+		{
+			"who": "me",
+			"phrase": "how-to-get-there-2"
+		},
+		{
+			"who": "them",
+			"phrase": "how-to-get-there-3"
+		},
+		{
+			"who": "me",
+			"phrase": "how-to-get-there-4"
+		},
+		{
+			"who": "them",
+			"phrase": "how-to-get-there-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "zen3me-怎麼",
+				"text": "Listen for zěnme (how). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "how-to-get-there-2",
+			"replies": [
+				{
+					"phrase": "how-to-get-there-3",
+					"outcome": "They tell you to take the bus"
+				},
+				{
+					"phrase": "how-to-get-there-reply-2",
+					"outcome": "It's close"
+				},
+				{
+					"phrase": "how-to-get-there-reply-3",
+					"outcome": "It's closed today"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"id": "brothers-and-sisters",
+	"situation": "Family",
+	"title": "Brothers and sisters",
+	"goal": "Say if you have brothers or sisters.",
+	"setting": "You look at photos with a friend.",
+	"partner": "A friend",
+	"newWords": [
+		"ge1ge-哥哥",
+		"jie3jie-姐姐",
+		"di4di-弟弟",
+		"mei4mei-妹妹"
+	],
+	"recallWords": [
+		"ni3-你",
+		"you3-有",
+		"ma-嗎",
+		"mei2you3-沒有"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "brothers-and-sisters-1"
+		},
+		{
+			"who": "me",
+			"phrase": "brothers-and-sisters-2"
+		},
+		{
+			"who": "them",
+			"phrase": "brothers-and-sisters-3"
+		},
+		{
+			"who": "me",
+			"phrase": "brothers-and-sisters-4"
+		},
+		{
+			"who": "them",
+			"phrase": "brothers-and-sisters-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "ge1ge-哥哥",
+				"text": "Listen for gēge (older brother). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "brothers-and-sisters-2",
+			"replies": [
+				{
+					"phrase": "brothers-and-sisters-3",
+					"outcome": "They have a sister and a brother"
+				},
+				{
+					"phrase": "brothers-and-sisters-reply-2",
+					"outcome": "They ask her age"
+				},
+				{
+					"phrase": "brothers-and-sisters-reply-3",
+					"outcome": "They have no younger sister"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

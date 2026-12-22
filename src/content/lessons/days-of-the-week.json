@@ -1,0 +1,89 @@
+{
+	"id": "days-of-the-week",
+	"situation": "Making plans",
+	"title": "Which day?",
+	"goal": "Talk about the days of the week.",
+	"setting": "You plan a trip with a friend.",
+	"partner": "A friend",
+	"newWords": [
+		"xing1qi2-星期",
+		"xing1qi2tian1-星期天",
+		"xiu1xi2-休息",
+		"xing1qi2liu4-星期六"
+	],
+	"recallWords": [
+		"jin1tian1-今天",
+		"ji3-幾",
+		"wu3-五",
+		"yao4-要"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "days-of-the-week-1"
+		},
+		{
+			"who": "them",
+			"phrase": "days-of-the-week-2"
+		},
+		{
+			"who": "me",
+			"phrase": "days-of-the-week-3"
+		},
+		{
+			"who": "them",
+			"phrase": "days-of-the-week-4"
+		},
+		{
+			"who": "me",
+			"phrase": "how-old-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "xing1qi2tian1-星期天",
+				"text": "Listen for xīngqítiān (Sunday). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "days-of-the-week-1",
+			"replies": [
+				{
+					"phrase": "days-of-the-week-2",
+					"outcome": "It's Friday"
+				},
+				{
+					"phrase": "days-of-the-week-reply-2",
+					"outcome": "It's Wednesday"
+				},
+				{
+					"phrase": "days-of-the-week-reply-3",
+					"outcome": "Tomorrow is Sunday"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

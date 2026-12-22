@@ -1,0 +1,5057 @@
+{
+	"me:要": {
+		"file": "yao4-要-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945221134
+	},
+	"me:我要一杯珍珠奶茶。": {
+		"file": "order-bubble-tea-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945221787
+	},
+	"me:茶": {
+		"file": "cha2-茶-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945222472
+	},
+	"me:半": {
+		"file": "ban4-半-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945223000
+	},
+	"me:半糖": {
+		"file": "half-sugar-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945223629
+	},
+	"me:少": {
+		"file": "shao3-少-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945224307
+	},
+	"me:少冰": {
+		"file": "less-ice-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945224985
+	},
+	"them:你好，要喝什麼？": {
+		"file": "what-to-drink-seller.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797945225620
+	},
+	"them:甜度冰塊？": {
+		"file": "sweetness-ice-seller.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797945226072
+	},
+	"me:半糖少冰。": {
+		"file": "half-sugar-less-ice-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945226688
+	},
+	"them:這樣六十塊。": {
+		"file": "sixty-dollars-seller.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797945227074
+	},
+	"me:好，謝謝！": {
+		"file": "ok-thanks-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945227642
+	},
+	"them:沒有珍珠了。": {
+		"file": "no-more-pearls-seller.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797945228085
+	},
+	"them:要中杯還是大杯？": {
+		"file": "medium-or-large-seller.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797945228503
+	},
+	"them:好，等一下喔。": {
+		"file": "ok-wait-seller.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797945228953
+	},
+	"me:一杯珍奶，半糖少冰。": {
+		"file": "order-bubble-tea-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797945229653
+	},
+	"me:事": {
+		"file": "shi4-事-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951710839
+	},
+	"me:怎麼了？你沒事吧？": {
+		"file": "are-you-ok-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951711588
+	},
+	"me:沒事": {
+		"file": "mei2shi4-沒事-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951712242
+	},
+	"me:知道": {
+		"file": "zhi1dao4-知道-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951712945
+	},
+	"me:我知道，你很忙。": {
+		"file": "are-you-ok-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951713681
+	},
+	"me:有點": {
+		"file": "you3dian3-有點-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951714341
+	},
+	"me:沒事，有點累。": {
+		"file": "are-you-ok-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951715029
+	},
+	"them:沒事，有點累。": {
+		"file": "are-you-ok-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951715587
+	},
+	"them:對，太忙了。": {
+		"file": "are-you-ok-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951715993
+	},
+	"them:我不知道怎麼說。": {
+		"file": "are-you-ok-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951716438
+	},
+	"them:我的手機不見了。": {
+		"file": "are-you-ok-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951717179
+	},
+	"me:問題": {
+		"file": "wen4ti2-問題-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951717714
+	},
+	"me:我有一個問題。": {
+		"file": "ask-a-question-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951718309
+	},
+	"me:問": {
+		"file": "wen4-問-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951718802
+	},
+	"me:你問吧。": {
+		"file": "ask-a-question-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951719420
+	},
+	"me:說話": {
+		"file": "shuo1hua4-說話-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951720111
+	},
+	"me:他們在說話。": {
+		"file": "ask-a-question-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951720796
+	},
+	"me:懂": {
+		"file": "dong3-懂-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951721274
+	},
+	"me:懂了，謝謝！": {
+		"file": "ask-a-question-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951721932
+	},
+	"them:你問吧。": {
+		"file": "ask-a-question-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951722324
+	},
+	"me:這是什麼字？": {
+		"file": "ask-a-question-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951722873
+	},
+	"them:是「開」，開門的「開」。": {
+		"file": "ask-a-question-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951723574
+	},
+	"them:等一下，我在忙。": {
+		"file": "ask-a-question-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951724297
+	},
+	"them:你可以問他。": {
+		"file": "ask-a-question-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951724824
+	},
+	"me:飛機": {
+		"file": "fei1ji1-飛機-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951725355
+	},
+	"me:請問，飛機幾點起飛？": {
+		"file": "at-the-airport-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951725930
+	},
+	"me:分鐘": {
+		"file": "fen1zhong1-分鐘-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951726429
+	},
+	"me:還有四十分鐘。": {
+		"file": "at-the-airport-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951726938
+	},
+	"me:分": {
+		"file": "fen1-分-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951727443
+	},
+	"me:八點十分": {
+		"file": "at-the-airport-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951728140
+	},
+	"me:第": {
+		"file": "di4-第-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951728577
+	},
+	"me:是第一航廈嗎？": {
+		"file": "at-the-airport-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951729240
+	},
+	"them:還有四十分鐘。": {
+		"file": "at-the-airport-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951729812
+	},
+	"them:對，第一航廈。": {
+		"file": "at-the-airport-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951730473
+	},
+	"them:飛機會晚一點到。": {
+		"file": "at-the-airport-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951731321
+	},
+	"them:九點二十分。": {
+		"file": "at-the-airport-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951731741
+	},
+	"me:飯店": {
+		"file": "fan4dian4-飯店-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951732236
+	},
+	"me:飯店在哪裡？": {
+		"file": "at-the-hotel-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951732717
+	},
+	"me:房間": {
+		"file": "fang2jian1-房間-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951733213
+	},
+	"me:你的房間在五樓。": {
+		"file": "at-the-hotel-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951733735
+	},
+	"me:住": {
+		"file": "sound-住-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951734264
+	},
+	"me:你好，住幾天？": {
+		"file": "at-the-hotel-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951734948
+	},
+	"me:天": {
+		"file": "tian1-天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951735418
+	},
+	"them:你好，住幾天？": {
+		"file": "at-the-hotel-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951736137
+	},
+	"me:三天。": {
+		"file": "at-the-hotel-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951736783
+	},
+	"them:你的房間在五樓。": {
+		"file": "at-the-hotel-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951737701
+	},
+	"me:房間裡有水嗎？": {
+		"file": "at-the-hotel-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951738311
+	},
+	"them:有，兩瓶。": {
+		"file": "at-the-hotel-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951739249
+	},
+	"them:房間還沒好。": {
+		"file": "at-the-hotel-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951739931
+	},
+	"them:請給我護照。": {
+		"file": "at-the-hotel-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951740595
+	},
+	"me:大學": {
+		"file": "da4xue2-大學-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951741242
+	},
+	"me:你讀哪間大學？": {
+		"file": "at-university-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951741855
+	},
+	"me:大學生": {
+		"file": "da4xue2sheng1-大學生-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951742448
+	},
+	"me:對，我是大學生。": {
+		"file": "at-university-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951743056
+	},
+	"me:學生": {
+		"file": "xue2sheng1-學生-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951743699
+	},
+	"me:你是學生嗎？": {
+		"file": "yes-no-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951744238
+	},
+	"me:讀書": {
+		"file": "du2shu1-讀書-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951744904
+	},
+	"me:我在台大讀書。": {
+		"file": "at-university-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951745533
+	},
+	"them:對，我是大學生。": {
+		"file": "at-university-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951745981
+	},
+	"them:我在台大讀書。": {
+		"file": "at-university-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951746392
+	},
+	"me:好厲害！": {
+		"file": "at-university-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951747042
+	},
+	"them:不是，我已經在上班了。": {
+		"file": "at-university-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951747762
+	},
+	"them:我是中學生。": {
+		"file": "at-university-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951748420
+	},
+	"me:麵包": {
+		"file": "mian4bao1-麵包-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951749105
+	},
+	"me:這些是什麼麵包？": {
+		"file": "bakery-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951749700
+	},
+	"me:賣": {
+		"file": "sound-賣-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951750350
+	},
+	"me:不好意思，我們不賣一半。": {
+		"file": "bakery-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951751035
+	},
+	"me:這些": {
+		"file": "zhe4xie1-這些-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951751581
+	},
+	"me:一些": {
+		"file": "yi4xie1-一些-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951752249
+	},
+	"me:我要買一些麵包。": {
+		"file": "bakery-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951752740
+	},
+	"me:一半": {
+		"file": "yi2ban4-一半-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951753348
+	},
+	"me:可以買一半嗎？": {
+		"file": "bakery-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951753940
+	},
+	"them:牛奶麵包，很好吃。": {
+		"file": "bakery-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951754573
+	},
+	"them:不好意思，我們不賣一半。": {
+		"file": "bakery-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951754997
+	},
+	"me:好，我要一個。": {
+		"file": "bakery-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951755472
+	},
+	"them:這些是昨天的。": {
+		"file": "bakery-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951756065
+	},
+	"them:這些不賣。": {
+		"file": "bakery-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951756547
+	},
+	"me:您": {
+		"file": "nin2-您-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951757110
+	},
+	"me:您好，請問找誰？": {
+		"file": "be-formal-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951757711
+	},
+	"me:先生": {
+		"file": "xian1sheng1-先生-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951758266
+	},
+	"me:我找王先生。": {
+		"file": "be-formal-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951758803
+	},
+	"me:小姐": {
+		"file": "xiao3jie3-小姐-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951759429
+	},
+	"me:請問，王小姐在嗎？": {
+		"file": "be-formal-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951760118
+	},
+	"me:女士": {
+		"file": "nv3shi4-女士-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951760601
+	},
+	"me:女士，您好。": {
+		"file": "be-formal-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951761194
+	},
+	"them:您好，請問找誰？": {
+		"file": "be-formal-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951761646
+	},
+	"them:請問您是？": {
+		"file": "be-formal-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951762046
+	},
+	"me:我是他的朋友。": {
+		"file": "be-formal-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951762606
+	},
+	"them:好的，請坐。": {
+		"file": "be-formal-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951763161
+	},
+	"them:王先生在那邊。": {
+		"file": "be-formal-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951763619
+	},
+	"them:王先生不在。": {
+		"file": "be-formal-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951764143
+	},
+	"me:對不起": {
+		"file": "dui4bu4qi3-對不起-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951764666
+	},
+	"me:對不起！": {
+		"file": "be-polite-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951765192
+	},
+	"me:沒關係": {
+		"file": "mei2guan1xi-沒關係-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951765723
+	},
+	"me:沒關係。": {
+		"file": "be-polite-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951766408
+	},
+	"me:請": {
+		"file": "qing3-請-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951766998
+	},
+	"me:請坐。": {
+		"file": "be-polite-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951767605
+	},
+	"me:不客氣": {
+		"file": "bu2ke4qi4-不客氣-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951768139
+	},
+	"me:不客氣。": {
+		"file": "be-polite-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951768737
+	},
+	"them:沒關係。": {
+		"file": "be-polite-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951769220
+	},
+	"them:謝謝你！": {
+		"file": "be-polite-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951769640
+	},
+	"them:你還好嗎？": {
+		"file": "be-polite-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951770066
+	},
+	"them:小心！": {
+		"file": "be-polite-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951770481
+	},
+	"me:不好意思。": {
+		"file": "be-polite-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951772534
+	},
+	"me:千": {
+		"file": "qian1-千-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951773239
+	},
+	"me:一千兩百塊。": {
+		"file": "big-prices-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951773863
+	},
+	"me:零": {
+		"file": "ling2-零-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951774522
+	},
+	"me:一百零五": {
+		"file": "big-prices-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951775206
+	},
+	"me:元": {
+		"file": "yuan2-元-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951775688
+	},
+	"me:一千元": {
+		"file": "big-prices-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951776373
+	},
+	"me:那些": {
+		"file": "na4xie1-那些-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951776973
+	},
+	"me:那些多少錢？": {
+		"file": "big-prices-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951777555
+	},
+	"them:一千兩百塊。": {
+		"file": "big-prices-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951777964
+	},
+	"me:這個呢？": {
+		"file": "big-prices-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951778495
+	},
+	"them:九百九十塊。": {
+		"file": "big-prices-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951778936
+	},
+	"me:好，我要這個。": {
+		"file": "big-prices-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951779412
+	},
+	"them:兩千塊。": {
+		"file": "big-prices-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951779874
+	},
+	"them:一千零五十塊。": {
+		"file": "big-prices-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951780429
+	},
+	"me:一千二。": {
+		"file": "big-prices-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951781085
+	},
+	"me:早餐": {
+		"file": "zao3can1-早餐-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951781733
+	},
+	"me:我要吃早餐。": {
+		"file": "breakfast-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951782377
+	},
+	"me:蛋": {
+		"file": "dan4-蛋-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951782842
+	},
+	"me:一個蛋餅。": {
+		"file": "breakfast-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951783438
+	},
+	"me:牛奶": {
+		"file": "niu2nai3-牛奶-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951784080
+	},
+	"me:熱牛奶。": {
+		"file": "breakfast-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951784758
+	},
+	"me:冷": {
+		"file": "leng3-冷-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951785214
+	},
+	"me:今天很冷。": {
+		"file": "breakfast-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951785852
+	},
+	"me:熱": {
+		"file": "re4-熱-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951786300
+	},
+	"them:早！吃什麼？": {
+		"file": "breakfast-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951786995
+	},
+	"them:喝什麼？": {
+		"file": "breakfast-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951787386
+	},
+	"them:好，請等一下。": {
+		"file": "breakfast-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951787930
+	},
+	"them:蛋餅要等一下喔。": {
+		"file": "breakfast-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951788335
+	},
+	"them:沒有蛋餅了。": {
+		"file": "breakfast-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951788791
+	},
+	"me:哥哥": {
+		"file": "ge1ge-哥哥-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951789310
+	},
+	"me:你有哥哥嗎？": {
+		"file": "brothers-and-sisters-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951789833
+	},
+	"me:姐姐": {
+		"file": "jie3jie-姐姐-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951790356
+	},
+	"me:我有一個姐姐，一個弟弟。": {
+		"file": "brothers-and-sisters-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951791046
+	},
+	"me:弟弟": {
+		"file": "di4di-弟弟-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951791590
+	},
+	"me:妹妹": {
+		"file": "mei4mei-妹妹-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951792220
+	},
+	"me:沒有，我有一個妹妹。": {
+		"file": "brothers-and-sisters-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951792811
+	},
+	"them:你有哥哥嗎？": {
+		"file": "brothers-and-sisters-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951793220
+	},
+	"them:我有一個姐姐，一個弟弟。": {
+		"file": "brothers-and-sisters-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951793764
+	},
+	"me:你姐姐也住台北嗎？": {
+		"file": "brothers-and-sisters-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951794332
+	},
+	"them:對，她也住台北。": {
+		"file": "brothers-and-sisters-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951794750
+	},
+	"them:你妹妹幾歲？": {
+		"file": "brothers-and-sisters-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951795155
+	},
+	"them:我沒有妹妹。": {
+		"file": "brothers-and-sisters-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951795606
+	},
+	"me:衣服": {
+		"file": "yi1fu2-衣服-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951796138
+	},
+	"me:這件衣服多少錢？": {
+		"file": "buy-clothes-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951796653
+	},
+	"me:件": {
+		"file": "jian4-件-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951797177
+	},
+	"me:這件可以試穿嗎？": {
+		"file": "buy-clothes-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951797765
+	},
+	"me:穿": {
+		"file": "chuan1-穿-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951798252
+	},
+	"me:小": {
+		"file": "sound-小-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951798916
+	},
+	"me:太小了，有大一點的嗎？": {
+		"file": "buy-clothes-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951799512
+	},
+	"me:大": {
+		"file": "da4-大-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951799979
+	},
+	"them:可以，這邊請。": {
+		"file": "buy-clothes-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951800515
+	},
+	"them:有，等一下喔。": {
+		"file": "buy-clothes-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951800947
+	},
+	"me:謝謝！": {
+		"file": "say-hello-reply-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951801419
+	},
+	"them:不好意思，不能試穿。": {
+		"file": "buy-clothes-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951802059
+	},
+	"them:這件是女生的。": {
+		"file": "buy-clothes-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951802502
+	},
+	"me:買": {
+		"file": "sound-買-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951802940
+	},
+	"me:要買什麼水果？": {
+		"file": "buy-fruit-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951803534
+	},
+	"me:水果": {
+		"file": "shui3guo3-水果-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951804180
+	},
+	"me:蘋果": {
+		"file": "ping2guo3-蘋果-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951804886
+	},
+	"me:蘋果多少錢？": {
+		"file": "buy-fruit-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951805560
+	},
+	"me:貴": {
+		"file": "gui4-貴-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951805987
+	},
+	"me:太貴了。": {
+		"file": "buy-fruit-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951806671
+	},
+	"me:便宜": {
+		"file": "pian2yi2-便宜-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951807299
+	},
+	"me:這個很便宜！": {
+		"file": "buy-fruit-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951807887
+	},
+	"them:要買什麼水果？": {
+		"file": "buy-fruit-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951808345
+	},
+	"them:三個一百。": {
+		"file": "buy-fruit-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951808770
+	},
+	"them:這個很便宜！": {
+		"file": "buy-fruit-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951809329
+	},
+	"them:一個五十。": {
+		"file": "buy-fruit-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951809792
+	},
+	"them:沒有蘋果了。": {
+		"file": "buy-fruit-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951810290
+	},
+	"me:算便宜一點啦！": {
+		"file": "buy-fruit-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951810815
+	},
+	"me:聽見": {
+		"file": "ting1jian4-聽見-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951811599
+	},
+	"me:我沒聽見。": {
+		"file": "can-you-hear-me-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951812199
+	},
+	"me:外": {
+		"file": "wai4-外-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951812677
+	},
+	"me:他是外國人。": {
+		"file": "can-you-hear-me-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951813306
+	},
+	"me:大聲": {
+		"file": "da4sheng1-大聲-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951813952
+	},
+	"me:聽不到，大聲一點！": {
+		"file": "can-you-hear-me-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951814640
+	},
+	"me:些": {
+		"file": "xie1-些-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951815281
+	},
+	"me:我想買些水果。": {
+		"file": "can-you-hear-me-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951815878
+	},
+	"me:喂，你聽得到嗎？": {
+		"file": "can-you-hear-me-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951817619
+	},
+	"them:聽不到，大聲一點！": {
+		"file": "can-you-hear-me-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951818151
+	},
+	"me:我在外面！": {
+		"file": "can-you-hear-me-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951818832
+	},
+	"them:好，我現在去找你。": {
+		"file": "can-you-hear-me-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951819402
+	},
+	"them:聽得到，你說吧。": {
+		"file": "can-you-hear-me-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951820032
+	},
+	"them:我晚點打給你。": {
+		"file": "can-you-hear-me-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951820517
+	},
+	"me:狗": {
+		"file": "gou3-狗-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951820994
+	},
+	"me:這隻狗叫什麼名字？": {
+		"file": "cats-and-dogs-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951821595
+	},
+	"me:貓": {
+		"file": "mao1-貓-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951822189
+	},
+	"me:你也喜歡貓嗎？": {
+		"file": "cats-and-dogs-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951822926
+	},
+	"me:隻": {
+		"file": "zhi1-隻-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951823394
+	},
+	"me:好聽": {
+		"file": "hao3ting1-好聽-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951824081
+	},
+	"me:名字很好聽！": {
+		"file": "cats-and-dogs-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951824684
+	},
+	"them:牠叫珍珠。": {
+		"file": "cats-and-dogs-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951825083
+	},
+	"them:你也喜歡貓嗎？": {
+		"file": "cats-and-dogs-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951825488
+	},
+	"me:我都喜歡。": {
+		"file": "cats-and-dogs-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951826170
+	},
+	"them:你喜歡狗嗎？": {
+		"file": "cats-and-dogs-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951826585
+	},
+	"them:牠還沒有名字。": {
+		"file": "cats-and-dogs-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951827058
+	},
+	"me:好可愛喔！": {
+		"file": "cats-and-dogs-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951827580
+	},
+	"me:孩子": {
+		"file": "hai2zi-孩子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951828284
+	},
+	"me:這是你的孩子嗎？": {
+		"file": "children-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951828760
+	},
+	"me:兒子": {
+		"file": "er2zi-兒子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951829295
+	},
+	"me:對，他是我兒子。": {
+		"file": "children-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951829899
+	},
+	"me:女兒": {
+		"file": "nv3er2-女兒-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951830407
+	},
+	"me:他五歲，女兒三歲。": {
+		"file": "children-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951831014
+	},
+	"me:小朋友": {
+		"file": "xiao3peng2you3-小朋友-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951831549
+	},
+	"me:小朋友，你幾歲？": {
+		"file": "children-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951832027
+	},
+	"them:對，他是我兒子。": {
+		"file": "children-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951832589
+	},
+	"them:他五歲，女兒三歲。": {
+		"file": "children-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951833125
+	},
+	"me:他們都好可愛！": {
+		"file": "children-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951833601
+	},
+	"them:對，她是我女兒。": {
+		"file": "children-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951834149
+	},
+	"them:不是，是我姐姐的孩子。": {
+		"file": "children-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951834727
+	},
+	"me:星期": {
+		"file": "xing1qi2-星期-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951835224
+	},
+	"me:今天星期幾？": {
+		"file": "days-of-the-week-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951835738
+	},
+	"me:星期天": {
+		"file": "xing1qi2tian1-星期天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951836266
+	},
+	"me:好，星期天休息。": {
+		"file": "days-of-the-week-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951836897
+	},
+	"me:休息": {
+		"file": "xiu1xi2-休息-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951837544
+	},
+	"me:星期六": {
+		"file": "xing1qi2liu4-星期六-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951838230
+	},
+	"me:星期六要去玩嗎？": {
+		"file": "days-of-the-week-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951838870
+	},
+	"them:今天星期五。": {
+		"file": "days-of-the-week-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951839450
+	},
+	"them:好，星期天休息。": {
+		"file": "days-of-the-week-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951839875
+	},
+	"me:太好了！": {
+		"file": "how-old-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951840546
+	},
+	"them:今天星期三。": {
+		"file": "days-of-the-week-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951840960
+	},
+	"them:明天星期天。": {
+		"file": "days-of-the-week-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951841393
+	},
+	"me:餃子": {
+		"file": "jiao3zi-餃子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951841873
+	},
+	"me:要吃餃子嗎？": {
+		"file": "dumplings-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951842370
+	},
+	"me:飯": {
+		"file": "fan4-飯-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951842985
+	},
+	"me:好，我要餃子和飯。": {
+		"file": "dumplings-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951843583
+	},
+	"me:和": {
+		"file": "he2-和-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951844213
+	},
+	"me:菜": {
+		"file": "cai4-菜-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951844685
+	},
+	"me:還要什麼菜嗎？": {
+		"file": "dumplings-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951845291
+	},
+	"them:要吃餃子嗎？": {
+		"file": "dumplings-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951845931
+	},
+	"them:還要什麼菜嗎？": {
+		"file": "dumplings-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951846479
+	},
+	"me:這個菜，謝謝。": {
+		"file": "dumplings-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951847147
+	},
+	"them:好！": {
+		"file": "say-hello-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951847715
+	},
+	"them:餃子要幾個？": {
+		"file": "dumplings-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951848166
+	},
+	"them:飯沒有了。": {
+		"file": "dumplings-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951848599
+	},
+	"me:十個水餃，謝謝。": {
+		"file": "dumplings-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951849244
+	},
+	"me:生病": {
+		"file": "sheng1bing4-生病-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951849839
+	},
+	"me:你怎麼了？生病了嗎？": {
+		"file": "feeling-sick-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951850651
+	},
+	"me:病": {
+		"file": "bing4-病-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951851180
+	},
+	"me:你的病好了嗎？": {
+		"file": "feeling-sick-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951851868
+	},
+	"me:不舒服": {
+		"file": "bu4shu1fu2-不舒服-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951852520
+	},
+	"me:我有點不舒服。": {
+		"file": "feeling-sick-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951853013
+	},
+	"me:醫院": {
+		"file": "yi1yuan4-醫院-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951853796
+	},
+	"me:要去醫院嗎？": {
+		"file": "feeling-sick-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951854481
+	},
+	"me:藥": {
+		"file": "yao4-藥-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951854914
+	},
+	"me:不用，我有藥。": {
+		"file": "feeling-sick-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951855599
+	},
+	"them:你怎麼了？生病了嗎？": {
+		"file": "feeling-sick-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951856188
+	},
+	"them:要去醫院嗎？": {
+		"file": "feeling-sick-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951856614
+	},
+	"them:好，多喝水。": {
+		"file": "feeling-sick-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951857339
+	},
+	"them:你有吃藥嗎？": {
+		"file": "feeling-sick-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951857770
+	},
+	"them:你在家休息吧。": {
+		"file": "feeling-sick-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951858194
+	},
+	"me:店": {
+		"file": "dian4-店-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951858625
+	},
+	"me:店裡有賣水果嗎？": {
+		"file": "find-a-shop-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951859232
+	},
+	"me:商店": {
+		"file": "shang1dian4-商店-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951859816
+	},
+	"me:那裡有很多商店。": {
+		"file": "find-a-shop-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951860508
+	},
+	"me:超市": {
+		"file": "chao1shi4-超市-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951861135
+	},
+	"me:請問，這附近有超市嗎？": {
+		"file": "find-a-shop-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951861730
+	},
+	"me:裡": {
+		"file": "li3-裡-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951862182
+	},
+	"me:有，在車站裡。": {
+		"file": "find-a-shop-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951862870
+	},
+	"them:有，在車站裡。": {
+		"file": "find-a-shop-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951863408
+	},
+	"them:有，很便宜。": {
+		"file": "find-a-shop-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951863885
+	},
+	"me:太好了，謝謝！": {
+		"file": "find-a-shop-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951864364
+	},
+	"them:有，在那家店後面。": {
+		"file": "find-a-shop-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951864830
+	},
+	"them:沒有，要坐車去。": {
+		"file": "find-a-shop-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951865531
+	},
+	"me:前面": {
+		"file": "qian2mian4-前面-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951866068
+	},
+	"me:在超商前面嗎？": {
+		"file": "front-back-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951866662
+	},
+	"me:後面": {
+		"file": "hou4mian4-後面-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951867256
+	},
+	"me:在超商後面。": {
+		"file": "front-back-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951867845
+	},
+	"me:這邊": {
+		"file": "zhe4bian1-這邊-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951868498
+	},
+	"me:請問，公車站在這邊嗎？": {
+		"file": "front-back-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951869166
+	},
+	"me:那邊": {
+		"file": "na4bian1-那邊-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951869694
+	},
+	"me:不是，在那邊。": {
+		"file": "front-back-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951870215
+	},
+	"them:不是，在那邊。": {
+		"file": "front-back-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951870798
+	},
+	"them:在超商後面。": {
+		"file": "front-back-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951871364
+	},
+	"me:好，謝謝你。": {
+		"file": "front-back-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951871879
+	},
+	"them:對，在前面。": {
+		"file": "front-back-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951872298
+	},
+	"them:在你後面。": {
+		"file": "front-back-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951872718
+	},
+	"me:上學": {
+		"file": "shang4xue2-上學-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951873313
+	},
+	"me:你兒子上學了嗎？": {
+		"file": "going-to-school-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951873807
+	},
+	"me:小學": {
+		"file": "xiao3xue2-小學-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951874528
+	},
+	"me:小學在哪裡？": {
+		"file": "going-to-school-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951875071
+	},
+	"me:小學生": {
+		"file": "xiao3xue2sheng1-小學生-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951875556
+	},
+	"me:對，他是小學生。": {
+		"file": "going-to-school-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951876145
+	},
+	"me:中學": {
+		"file": "zhong1xue2-中學-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951876881
+	},
+	"me:這裡有一間中學。": {
+		"file": "going-to-school-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951877435
+	},
+	"me:中學生": {
+		"file": "zhong1xue2sheng1-中學生-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951878077
+	},
+	"me:我弟弟是中學生。": {
+		"file": "going-to-school-example-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951878674
+	},
+	"them:對，他是小學生。": {
+		"file": "going-to-school-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951879246
+	},
+	"them:在我家後面。": {
+		"file": "going-to-school-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951879666
+	},
+	"them:他是中學生了。": {
+		"file": "going-to-school-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951880106
+	},
+	"them:他還小，才三歲。": {
+		"file": "going-to-school-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951880786
+	},
+	"me:最近": {
+		"file": "zui4jin4-最近-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951881391
+	},
+	"me:你最近怎麼樣？": {
+		"file": "how-are-you-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951881982
+	},
+	"me:怎麼樣": {
+		"file": "zen3meyang4-怎麼樣-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951882496
+	},
+	"me:忙": {
+		"file": "mang2-忙-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951883156
+	},
+	"me:我很忙。": {
+		"file": "how-are-you-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951883738
+	},
+	"me:不錯": {
+		"file": "bu2cuo4-不錯-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951884369
+	},
+	"me:不錯，你呢？": {
+		"file": "how-are-you-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951884973
+	},
+	"them:你最近怎麼樣？": {
+		"file": "how-are-you-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951885478
+	},
+	"them:我很忙。": {
+		"file": "how-are-you-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951885870
+	},
+	"me:在忙什麼？": {
+		"file": "how-are-you-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951886468
+	},
+	"them:買東西！": {
+		"file": "how-are-you-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951886929
+	},
+	"them:我也還不錯。": {
+		"file": "how-are-you-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951887350
+	},
+	"them:不太好。": {
+		"file": "how-are-you-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951887751
+	},
+	"me:還好啦。": {
+		"file": "how-are-you-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951888396
+	},
+	"me:小時": {
+		"file": "xiao3shi2-小時-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951888922
+	},
+	"me:坐火車要四個小時。": {
+		"file": "how-long-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951889517
+	},
+	"me:多久": {
+		"file": "duo1jiu3-多久-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951890087
+	},
+	"me:去台南要多久？": {
+		"file": "how-long-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951890735
+	},
+	"me:快": {
+		"file": "kuai4-快-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951891206
+	},
+	"me:高鐵很快，兩個小時。": {
+		"file": "how-long-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951891802
+	},
+	"me:慢": {
+		"file": "man4-慢-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951892441
+	},
+	"me:太慢了！": {
+		"file": "how-long-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951893115
+	},
+	"them:坐火車要四個小時。": {
+		"file": "how-long-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951893674
+	},
+	"them:高鐵很快，兩個小時。": {
+		"file": "how-long-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951894231
+	},
+	"me:好，那坐高鐵！": {
+		"file": "how-long-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951894762
+	},
+	"them:開車要四個小時。": {
+		"file": "how-long-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951895374
+	},
+	"them:我也不知道。": {
+		"file": "how-long-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951895828
+	},
+	"me:幾": {
+		"file": "ji3-幾-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951896260
+	},
+	"me:要幾個？": {
+		"file": "how-many-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951896952
+	},
+	"me:個": {
+		"file": "ge-個-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951897396
+	},
+	"me:兩": {
+		"file": "liang3-兩-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951897838
+	},
+	"me:兩個。": {
+		"file": "how-many-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951898524
+	},
+	"me:包子": {
+		"file": "bao1zi-包子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951899161
+	},
+	"me:我要包子。": {
+		"file": "how-many-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951899805
+	},
+	"them:要幾個？": {
+		"file": "how-many-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951900291
+	},
+	"them:四十塊。": {
+		"file": "how-many-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951900672
+	},
+	"me:好，謝謝。": {
+		"file": "numbers-1-5-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951901243
+	},
+	"them:包子沒有了。": {
+		"file": "how-many-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951901640
+	},
+	"them:要等五分鐘喔。": {
+		"file": "how-many-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951902138
+	},
+	"me:多少": {
+		"file": "duo1shao3-多少-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951902776
+	},
+	"me:這個多少錢？": {
+		"file": "how-much-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951903382
+	},
+	"me:錢": {
+		"file": "qian2-錢-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951904027
+	},
+	"me:塊": {
+		"file": "kuai4-塊-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951904661
+	},
+	"me:一百塊。": {
+		"file": "how-much-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951905340
+	},
+	"me:百": {
+		"file": "bai3-百-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951905967
+	},
+	"them:一百塊。": {
+		"file": "how-much-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951906385
+	},
+	"me:那個呢？": {
+		"file": "this-one-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951906921
+	},
+	"them:八十塊。": {
+		"file": "how-much-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951907348
+	},
+	"me:好，我要那個。": {
+		"file": "this-one-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951907999
+	},
+	"them:五十塊。": {
+		"file": "how-much-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951908475
+	},
+	"them:三百塊。": {
+		"file": "how-much-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951908889
+	},
+	"me:一共多少？": {
+		"file": "how-much-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951909414
+	},
+	"me:歲": {
+		"file": "sui4-歲-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951910053
+	},
+	"me:你今年幾歲？": {
+		"file": "how-old-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951910791
+	},
+	"me:今年": {
+		"file": "jin1nian2-今年-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951911259
+	},
+	"me:去年": {
+		"file": "qu4nian2-去年-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951911740
+	},
+	"me:你去年也有來台灣嗎？": {
+		"file": "how-old-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951912337
+	},
+	"me:明年": {
+		"file": "ming2nian2-明年-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951913036
+	},
+	"me:對，明年也想來。": {
+		"file": "how-old-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951913723
+	},
+	"me:年": {
+		"file": "nian2-年-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951914244
+	},
+	"me:我在台灣住了一年。": {
+		"file": "how-old-example-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951914761
+	},
+	"them:你今年幾歲？": {
+		"file": "how-old-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951915239
+	},
+	"me:三十歲。": {
+		"file": "how-old-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951915757
+	},
+	"them:你去年也有來台灣嗎？": {
+		"file": "how-old-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951916346
+	},
+	"them:太好了！": {
+		"file": "how-old-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951916851
+	},
+	"them:我女兒也三十歲！": {
+		"file": "how-old-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951917335
+	},
+	"them:你明年還會來嗎？": {
+		"file": "how-old-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951917756
+	},
+	"me:去": {
+		"file": "sound-去-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951918334
+	},
+	"me:你想去哪裡？": {
+		"file": "how-to-get-there-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951918867
+	},
+	"me:想": {
+		"file": "xiang3-想-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951919420
+	},
+	"me:怎麼": {
+		"file": "zen3me-怎麼-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951919928
+	},
+	"me:我想去夜市。怎麼去？": {
+		"file": "how-to-get-there-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951920730
+	},
+	"me:到": {
+		"file": "dao4-到-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951921311
+	},
+	"me:幾分鐘會到？": {
+		"file": "how-to-get-there-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951921953
+	},
+	"them:你想去哪裡？": {
+		"file": "how-to-get-there-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951922471
+	},
+	"them:你可以坐公車。": {
+		"file": "how-to-get-there-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951922890
+	},
+	"them:十分鐘。": {
+		"file": "how-to-get-there-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951923282
+	},
+	"them:在前面，不遠。": {
+		"file": "how-to-get-there-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951923731
+	},
+	"them:今天沒有夜市。": {
+		"file": "how-to-get-there-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951924148
+	},
+	"me:做": {
+		"file": "zuo4-做-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951924638
+	},
+	"me:晚餐做什麼？": {
+		"file": "i-cook-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951925262
+	},
+	"me:做飯": {
+		"file": "zuo4fan4-做飯-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951925909
+	},
+	"me:你會做飯嗎？": {
+		"file": "i-cook-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951926513
+	},
+	"me:晚餐": {
+		"file": "wan3can1-晚餐-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951927196
+	},
+	"me:雞肉": {
+		"file": "ji1rou4-雞肉-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951927782
+	},
+	"me:雞肉飯。": {
+		"file": "i-cook-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951928407
+	},
+	"them:你會做飯嗎？": {
+		"file": "i-cook-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951928857
+	},
+	"me:會，我喜歡做飯。": {
+		"file": "i-cook-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951929454
+	},
+	"them:晚餐做什麼？": {
+		"file": "i-cook-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951930094
+	},
+	"them:我也要吃！": {
+		"file": "i-cook-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951930537
+	},
+	"them:我不會做飯。": {
+		"file": "i-cook-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951931081
+	},
+	"them:可以去你家吃嗎？": {
+		"file": "i-cook-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951931494
+	},
+	"me:喜歡": {
+		"file": "xi3huan1-喜歡-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951931987
+	},
+	"me:你喜歡唱歌嗎？": {
+		"file": "i-like-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951932498
+	},
+	"me:唱": {
+		"file": "chang4-唱-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951933201
+	},
+	"me:歌": {
+		"file": "ge1-歌-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951933732
+	},
+	"me:聽": {
+		"file": "ting1-聽-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951934385
+	},
+	"me:我喜歡聽，不會唱。": {
+		"file": "i-like-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951935053
+	},
+	"them:你喜歡唱歌嗎？": {
+		"file": "i-like-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951935580
+	},
+	"them:你喜歡什麼歌？": {
+		"file": "i-like-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951936106
+	},
+	"me:台灣的歌。": {
+		"file": "i-like-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951936629
+	},
+	"them:我也喜歡！": {
+		"file": "i-like-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951937039
+	},
+	"them:沒關係，我也不會。": {
+		"file": "i-like-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951937677
+	},
+	"them:我很喜歡唱！": {
+		"file": "i-like-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951938206
+	},
+	"me:課": {
+		"file": "ke4-課-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951938725
+	},
+	"me:你今天有課嗎？": {
+		"file": "in-class-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951939422
+	},
+	"me:上課": {
+		"file": "shang4ke4-上課-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951940128
+	},
+	"me:有，我兩點上課。": {
+		"file": "in-class-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951940723
+	},
+	"me:下課": {
+		"file": "xia4ke4-下課-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951941417
+	},
+	"me:幾點下課？": {
+		"file": "in-class-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951942037
+	},
+	"me:見": {
+		"file": "jian4-見-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951942545
+	},
+	"me:好，四點見！": {
+		"file": "in-class-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951943190
+	},
+	"them:你今天有課嗎？": {
+		"file": "in-class-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951943607
+	},
+	"them:幾點下課？": {
+		"file": "in-class-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951944010
+	},
+	"me:四點。": {
+		"file": "in-class-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951944646
+	},
+	"them:好，四點見！": {
+		"file": "in-class-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951945233
+	},
+	"them:我也兩點上課！": {
+		"file": "in-class-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951945637
+	},
+	"them:我今天沒有課。": {
+		"file": "in-class-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951946069
+	},
+	"me:好吃": {
+		"file": "hao3chi1-好吃-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951946661
+	},
+	"me:好吃嗎？": {
+		"file": "its-tasty-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951947196
+	},
+	"me:很": {
+		"file": "hen3-很-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951947877
+	},
+	"me:很好吃！": {
+		"file": "its-tasty-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951948520
+	},
+	"me:太": {
+		"file": "tai4-太-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951949215
+	},
+	"me:不用，太多了！": {
+		"file": "its-tasty-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951949758
+	},
+	"me:了": {
+		"file": "le-了-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951950260
+	},
+	"them:好吃嗎？": {
+		"file": "its-tasty-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951950664
+	},
+	"them:還要飯嗎？": {
+		"file": "its-tasty-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951951064
+	},
+	"them:沒關係！": {
+		"file": "its-tasty-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951951472
+	},
+	"them:會太多嗎？": {
+		"file": "its-tasty-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951951950
+	},
+	"them:會太辣嗎？": {
+		"file": "its-tasty-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951952355
+	},
+	"me:超好吃！": {
+		"file": "its-tasty-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951953119
+	},
+	"me:看": {
+		"file": "kan4-看-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951953754
+	},
+	"me:我看一下，謝謝。": {
+		"file": "just-looking-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951954459
+	},
+	"me:東西": {
+		"file": "dong1xi1-東西-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951955060
+	},
+	"me:你好，想買什麼東西？": {
+		"file": "just-looking-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951955669
+	},
+	"me:哪個": {
+		"file": "na3ge-哪個-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951956273
+	},
+	"me:哪個？大的嗎？": {
+		"file": "just-looking-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951956892
+	},
+	"me:哪些": {
+		"file": "na3xie1-哪些-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951957598
+	},
+	"me:你要買哪些？": {
+		"file": "just-looking-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951958193
+	},
+	"me:漂亮": {
+		"file": "piao4liang4-漂亮-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951958728
+	},
+	"me:這個很漂亮。": {
+		"file": "just-looking-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951959339
+	},
+	"them:你好，想買什麼東西？": {
+		"file": "just-looking-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951960522
+	},
+	"them:好，慢慢看喔。": {
+		"file": "just-looking-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951961092
+	},
+	"them:哪個？大的嗎？": {
+		"file": "just-looking-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951961663
+	},
+	"me:對，我要這個。": {
+		"file": "just-looking-6-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951962177
+	},
+	"them:這個很便宜喔。": {
+		"file": "just-looking-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951962600
+	},
+	"them:是要送朋友的嗎？": {
+		"file": "just-looking-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951963018
+	},
+	"me:學": {
+		"file": "xue2-學-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951963501
+	},
+	"me:你在學中文嗎？": {
+		"file": "learn-chinese-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951964016
+	},
+	"me:學習": {
+		"file": "xue2xi2-學習-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951964625
+	},
+	"me:我想學習中文。": {
+		"file": "learn-chinese-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951965227
+	},
+	"me:寫": {
+		"file": "xie3-寫-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951965825
+	},
+	"me:你會寫字嗎？": {
+		"file": "learn-chinese-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951966354
+	},
+	"me:字": {
+		"file": "zi4-字-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951966834
+	},
+	"me:漢字": {
+		"file": "han4zi4-漢字-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951967440
+	},
+	"me:漢字很漂亮。": {
+		"file": "learn-chinese-example-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951968090
+	},
+	"them:你在學中文嗎？": {
+		"file": "learn-chinese-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951968612
+	},
+	"me:對，我會說一點。": {
+		"file": "learn-chinese-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951969298
+	},
+	"them:你會寫字嗎？": {
+		"file": "learn-chinese-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951969730
+	},
+	"me:不會，我只會說。": {
+		"file": "learn-chinese-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951970344
+	},
+	"them:沒關係，慢慢學。": {
+		"file": "learn-chinese-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951970895
+	},
+	"them:你的中文很好！": {
+		"file": "learn-chinese-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951971302
+	},
+	"them:你學多久了？": {
+		"file": "learn-chinese-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951971765
+	},
+	"me:加油！": {
+		"file": "learn-chinese-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951972290
+	},
+	"me:找": {
+		"file": "zhao3-找-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951972815
+	},
+	"me:我在找我的手機。": {
+		"file": "lost-phone-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951973330
+	},
+	"me:手機": {
+		"file": "shou3ji1-手機-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951973914
+	},
+	"me:看見": {
+		"file": "kan4jian4-看見-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951974417
+	},
+	"me:那張桌子。你有看見嗎？": {
+		"file": "lost-phone-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951975425
+	},
+	"me:誰": {
+		"file": "shei2-誰-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951976115
+	},
+	"me:有！這是誰的？": {
+		"file": "lost-phone-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951977001
+	},
+	"them:你剛剛坐哪裡？": {
+		"file": "lost-phone-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951977558
+	},
+	"them:有！這是誰的？": {
+		"file": "lost-phone-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951978214
+	},
+	"me:是我的，謝謝！": {
+		"file": "lost-phone-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951978795
+	},
+	"them:我沒看見。": {
+		"file": "lost-phone-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951979207
+	},
+	"them:是這個嗎？": {
+		"file": "lost-phone-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951979633
+	},
+	"me:中午": {
+		"file": "zhong1wu3-中午-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951980306
+	},
+	"me:中午要一起吃午餐嗎？": {
+		"file": "lunch-plan-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951980895
+	},
+	"me:午餐": {
+		"file": "wu3can1-午餐-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951981400
+	},
+	"me:上午": {
+		"file": "shang4wu3-上午-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951981985
+	},
+	"me:好，可是我上午很忙。": {
+		"file": "lunch-plan-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951982622
+	},
+	"me:下午": {
+		"file": "xia4wu3-下午-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951983122
+	},
+	"me:那下午一點呢？": {
+		"file": "lunch-plan-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951983707
+	},
+	"them:中午要一起吃午餐嗎？": {
+		"file": "lunch-plan-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951984336
+	},
+	"them:那下午一點呢？": {
+		"file": "lunch-plan-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951984865
+	},
+	"me:一點可以。": {
+		"file": "lunch-plan-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951985546
+	},
+	"them:好，一點見！": {
+		"file": "lunch-plan-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951986037
+	},
+	"them:那明天呢？": {
+		"file": "lunch-plan-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951986462
+	},
+	"them:你想吃什麼？": {
+		"file": "lunch-plan-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951986961
+	},
+	"me:起床": {
+		"file": "qi3chuang2-起床-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951987486
+	},
+	"me:你每天幾點起床？": {
+		"file": "my-day-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951988172
+	},
+	"me:白天": {
+		"file": "bai2tian1-白天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951988691
+	},
+	"me:白天都做什麼？": {
+		"file": "my-day-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951989294
+	},
+	"me:每天": {
+		"file": "mei3tian1-每天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951989998
+	},
+	"me:出去": {
+		"file": "chu1qu4-出去-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951990647
+	},
+	"me:出去玩，吃東西。": {
+		"file": "my-day-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951991318
+	},
+	"them:你每天幾點起床？": {
+		"file": "my-day-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951991758
+	},
+	"me:九點，有點晚。": {
+		"file": "my-day-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951992282
+	},
+	"them:白天都做什麼？": {
+		"file": "my-day-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951992726
+	},
+	"them:真好！": {
+		"file": "my-day-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951993110
+	},
+	"them:太晚了吧！": {
+		"file": "my-day-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951993529
+	},
+	"them:我六點起床。": {
+		"file": "my-day-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951994001
+	},
+	"me:男朋友": {
+		"file": "nan2peng2you3-男朋友-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951994556
+	},
+	"me:他是我男朋友。": {
+		"file": "my-friends-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951995072
+	},
+	"me:女朋友": {
+		"file": "nv3peng2you3-女朋友-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951995595
+	},
+	"me:她是你女朋友嗎？": {
+		"file": "my-friends-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951996185
+	},
+	"me:男": {
+		"file": "nan2-男-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951996673
+	},
+	"me:男廁在哪裡？": {
+		"file": "my-friends-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951997267
+	},
+	"me:女": {
+		"file": "nv3-女-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951997967
+	},
+	"me:女廁在那邊。": {
+		"file": "my-friends-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951998555
+	},
+	"them:她是你女朋友嗎？": {
+		"file": "my-friends-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797951999027
+	},
+	"me:不是，她是我朋友。": {
+		"file": "my-friends-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797951999564
+	},
+	"them:她叫什麼名字？": {
+		"file": "my-friends-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952000065
+	},
+	"me:她叫小美。": {
+		"file": "my-friends-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952000617
+	},
+	"them:很高興認識妳！": {
+		"file": "my-friends-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952001115
+	},
+	"them:她很漂亮。": {
+		"file": "my-friends-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952001642
+	},
+	"them:她也是法國人嗎？": {
+		"file": "my-friends-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952002164
+	},
+	"me:工作": {
+		"file": "gong1zuo4-工作-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952002723
+	},
+	"me:你做什麼工作？": {
+		"file": "my-job-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952003270
+	},
+	"me:公司": {
+		"file": "gong1si1-公司-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952003831
+	},
+	"me:你的公司在哪裡？": {
+		"file": "my-job-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952004443
+	},
+	"me:設計師": {
+		"file": "she4ji4shi1-設計師-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952004925
+	},
+	"me:我是設計師。": {
+		"file": "my-job-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952005562
+	},
+	"me:能": {
+		"file": "neng2-能-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952006051
+	},
+	"me:你明天能來嗎？": {
+		"file": "my-job-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952006656
+	},
+	"them:你做什麼工作？": {
+		"file": "my-job-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952007114
+	},
+	"them:你的公司在哪裡？": {
+		"file": "my-job-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952007672
+	},
+	"me:在巴黎。": {
+		"file": "where-live-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952008191
+	},
+	"them:真不錯！": {
+		"file": "my-job-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952008633
+	},
+	"them:我也是設計師！": {
+		"file": "my-job-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952009076
+	},
+	"them:工作忙嗎？": {
+		"file": "my-job-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952009503
+	},
+	"me:叫": {
+		"file": "jiao4-叫-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952010030
+	},
+	"me:你好，你叫什麼名字？": {
+		"file": "my-name-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952010716
+	},
+	"me:名字": {
+		"file": "ming2zi4-名字-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952011312
+	},
+	"me:認識": {
+		"file": "ren4shi4-認識-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952011905
+	},
+	"me:很高興認識你。": {
+		"file": "my-name-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952012496
+	},
+	"me:高興": {
+		"file": "gao1xing4-高興-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952012973
+	},
+	"them:你好，你叫什麼名字？": {
+		"file": "my-name-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952013583
+	},
+	"me:我叫小天。你呢？": {
+		"file": "my-name-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952014258
+	},
+	"them:我叫大明。": {
+		"file": "my-name-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952014746
+	},
+	"them:我也是！": {
+		"file": "yes-no-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952015172
+	},
+	"them:你的名字很好聽。": {
+		"file": "my-name-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952015790
+	},
+	"them:不好意思，再說一次？": {
+		"file": "my-name-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952016210
+	},
+	"me:爸爸": {
+		"file": "ba4ba-爸爸-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952016750
+	},
+	"me:三個，爸爸、媽媽和我。": {
+		"file": "my-parents-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952017428
+	},
+	"me:媽媽": {
+		"file": "ma1ma-媽媽-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952017975
+	},
+	"me:家人": {
+		"file": "jia1ren2-家人-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952018662
+	},
+	"me:你的家人也在台灣嗎？": {
+		"file": "my-parents-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952019465
+	},
+	"me:口": {
+		"file": "kou3-口-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952020157
+	},
+	"me:我家有三口人。": {
+		"file": "my-parents-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952020803
+	},
+	"them:你家有幾個人？": {
+		"file": "my-parents-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952021257
+	},
+	"them:你的家人也在台灣嗎？": {
+		"file": "my-parents-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952021812
+	},
+	"me:沒有，他們在法國。": {
+		"file": "my-parents-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952022309
+	},
+	"them:你想家嗎？": {
+		"file": "my-parents-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952022733
+	},
+	"them:我家有五個人。": {
+		"file": "my-parents-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952023148
+	},
+	"them:你爸爸做什麼工作？": {
+		"file": "my-parents-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952023661
+	},
+	"me:老師": {
+		"file": "lao3shi1-老師-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952024186
+	},
+	"me:她是你的老師嗎？": {
+		"file": "my-teacher-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952024711
+	},
+	"me:學校": {
+		"file": "xue2xiao4-學校-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952025396
+	},
+	"me:很多，學校裡也有法國人。": {
+		"file": "my-teacher-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952026014
+	},
+	"me:同學": {
+		"file": "tong2xue2-同學-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952026536
+	},
+	"me:你的同學多嗎？": {
+		"file": "my-teacher-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952027026
+	},
+	"me:她": {
+		"file": "ta1-她-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952027587
+	},
+	"them:她是你的老師嗎？": {
+		"file": "my-teacher-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952028125
+	},
+	"me:對，她很好。": {
+		"file": "my-teacher-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952028771
+	},
+	"them:你的同學多嗎？": {
+		"file": "my-teacher-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952029313
+	},
+	"them:真的嗎？": {
+		"file": "my-teacher-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952029696
+	},
+	"them:她也是我的老師！": {
+		"file": "my-teacher-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952030118
+	},
+	"them:你喜歡這個學校嗎？": {
+		"file": "my-teacher-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952030554
+	},
+	"me:真的假的？": {
+		"file": "my-teacher-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952031092
+	},
+	"me:時間": {
+		"file": "shi2jian1-時間-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952031566
+	},
+	"me:你現在有時間嗎？": {
+		"file": "new-project-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952032211
+	},
+	"me:新": {
+		"file": "xin1-新-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952032737
+	},
+	"me:你看，我的新電腦！": {
+		"file": "new-project-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952033373
+	},
+	"me:正在": {
+		"file": "zheng4zai4-正在-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952033903
+	},
+	"me:我正在講電話。": {
+		"file": "new-project-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952034512
+	},
+	"me:等": {
+		"file": "deng3-等-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952034983
+	},
+	"me:好，我等你。": {
+		"file": "start-and-finish-work-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952035722
+	},
+	"them:你現在有時間嗎？": {
+		"file": "new-project-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952036242
+	},
+	"them:好，我等你。": {
+		"file": "start-and-finish-work-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952036669
+	},
+	"me:好了，什麼事？": {
+		"file": "new-project-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952037454
+	},
+	"them:你看，我的新電腦！": {
+		"file": "new-project-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952038129
+	},
+	"them:沒關係，明天再說。": {
+		"file": "new-project-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952038549
+	},
+	"them:不好意思！": {
+		"file": "new-project-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952038958
+	},
+	"me:的": {
+		"file": "de-的-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952039433
+	},
+	"me:我的菜": {
+		"file": "no-onions-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952040085
+	},
+	"me:多": {
+		"file": "duo1-多-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952040556
+	},
+	"me:飯多一點。": {
+		"file": "no-onions-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952041169
+	},
+	"me:洋蔥": {
+		"file": "yang2cong1-洋蔥-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952041752
+	},
+	"me:這個有洋蔥嗎？": {
+		"file": "no-onions-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952042364
+	},
+	"me:放": {
+		"file": "fang4-放-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952042849
+	},
+	"me:可以不要放洋蔥嗎？": {
+		"file": "no-onions-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952043448
+	},
+	"them:有一點。": {
+		"file": "no-onions-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952044144
+	},
+	"them:可以。還要別的嗎？": {
+		"file": "no-onions-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952044988
+	},
+	"me:這樣就好，謝謝。": {
+		"file": "no-onions-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952045578
+	},
+	"them:沒有洋蔥。": {
+		"file": "no-onions-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952046207
+	},
+	"them:你不吃洋蔥嗎？": {
+		"file": "no-onions-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952046894
+	},
+	"me:不要": {
+		"file": "bu2yao4-不要-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952047535
+	},
+	"me:不要，謝謝。": {
+		"file": "not-want-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952048300
+	},
+	"me:可以": {
+		"file": "ke3yi3-可以-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952048990
+	},
+	"me:我可以看一下嗎？": {
+		"file": "not-want-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952049589
+	},
+	"me:一下": {
+		"file": "yi2xia4-一下-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952050122
+	},
+	"me:還": {
+		"file": "hai2-還-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952050704
+	},
+	"me:還要什麼嗎？": {
+		"file": "not-want-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952051295
+	},
+	"them:要袋子嗎？": {
+		"file": "not-want-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952051966
+	},
+	"them:還要什麼嗎？": {
+		"file": "not-want-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952052369
+	},
+	"them:可以，沒問題。": {
+		"file": "not-want-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952053015
+	},
+	"them:五十塊，謝謝。": {
+		"file": "not-want-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952053778
+	},
+	"them:請等一下。": {
+		"file": "not-want-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952054207
+	},
+	"me:不用，謝謝。": {
+		"file": "not-want-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952054770
+	},
+	"me:一": {
+		"file": "yi1-一-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952055257
+	},
+	"me:這個，一個。": {
+		"file": "numbers-1-5-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952055853
+	},
+	"me:二": {
+		"file": "er4-二-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952056328
+	},
+	"me:一、二、三！": {
+		"file": "numbers-1-5-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952056966
+	},
+	"me:三": {
+		"file": "san1-三-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952057449
+	},
+	"me:你好，要三個嗎？": {
+		"file": "numbers-1-5-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952058041
+	},
+	"me:四": {
+		"file": "sound-四-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952058687
+	},
+	"me:不是，四個。": {
+		"file": "numbers-1-5-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952059367
+	},
+	"me:五": {
+		"file": "wu3-五-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952059850
+	},
+	"me:五個，謝謝。": {
+		"file": "numbers-1-5-example-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952060521
+	},
+	"them:你好，要三個嗎？": {
+		"file": "numbers-1-5-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952061295
+	},
+	"them:四個，好。": {
+		"file": "numbers-1-5-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952061927
+	},
+	"them:好，謝謝。": {
+		"file": "numbers-1-5-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952062353
+	},
+	"them:只有三個喔。": {
+		"file": "numbers-1-5-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952062975
+	},
+	"them:這個嗎？": {
+		"file": "numbers-1-5-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952063376
+	},
+	"me:六": {
+		"file": "liu4-六-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952063850
+	},
+	"me:我是六號。": {
+		"file": "numbers-6-10-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952064552
+	},
+	"me:七": {
+		"file": "sound-七-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952065239
+	},
+	"me:七號": {
+		"file": "numbers-6-10-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952065883
+	},
+	"me:八": {
+		"file": "ba1-八-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952066355
+	},
+	"me:八號！": {
+		"file": "numbers-6-10-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952067009
+	},
+	"me:九": {
+		"file": "jiu3-九-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952067503
+	},
+	"me:九號": {
+		"file": "numbers-6-10-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952068218
+	},
+	"me:十": {
+		"file": "sound-十-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952068909
+	},
+	"me:十號！": {
+		"file": "numbers-6-10-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952069563
+	},
+	"them:八號！": {
+		"file": "numbers-6-10-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952069986
+	},
+	"them:六號，請等一下。": {
+		"file": "numbers-6-10-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952070428
+	},
+	"them:十號！": {
+		"file": "numbers-6-10-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952070900
+	},
+	"them:六號，好了！": {
+		"file": "numbers-6-10-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952071368
+	},
+	"them:你是十號。": {
+		"file": "numbers-6-10-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952071795
+	},
+	"me:吃": {
+		"file": "sound-吃-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952072416
+	},
+	"me:你好，要吃什麼？": {
+		"file": "order-noodles-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952073103
+	},
+	"me:喝": {
+		"file": "he1-喝-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952073758
+	},
+	"me:要喝什麼嗎？": {
+		"file": "order-noodles-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952074362
+	},
+	"me:麵": {
+		"file": "mian4-麵-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952074835
+	},
+	"me:我要一碗牛肉麵。": {
+		"file": "order-noodles-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952075428
+	},
+	"me:水": {
+		"file": "shui3-水-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952076083
+	},
+	"me:有水嗎？": {
+		"file": "order-noodles-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952076772
+	},
+	"them:你好，要吃什麼？": {
+		"file": "order-noodles-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952077433
+	},
+	"them:要喝什麼嗎？": {
+		"file": "order-noodles-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952077868
+	},
+	"them:有，在那裡。": {
+		"file": "this-one-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952078292
+	},
+	"them:牛肉麵沒有了。": {
+		"file": "order-noodles-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952078705
+	},
+	"them:要大碗的嗎？": {
+		"file": "order-noodles-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952079233
+	},
+	"me:喂": {
+		"file": "wei2-喂-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952079760
+	},
+	"me:喂，你好。": {
+		"file": "phone-call-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952080337
+	},
+	"me:電話": {
+		"file": "dian4hua4-電話-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952080967
+	},
+	"me:他在講電話。": {
+		"file": "phone-call-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952081474
+	},
+	"me:打電話": {
+		"file": "da3dian4hua4-打電話-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952082146
+	},
+	"me:我要打電話。": {
+		"file": "phone-call-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952082697
+	},
+	"me:給": {
+		"file": "gei3-給-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952083141
+	},
+	"me:可以請他打給我嗎？": {
+		"file": "phone-call-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952083731
+	},
+	"them:喂，你好。": {
+		"file": "phone-call-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952084134
+	},
+	"me:你好，王先生在嗎？": {
+		"file": "phone-call-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952084731
+	},
+	"them:他在講電話。": {
+		"file": "phone-call-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952085201
+	},
+	"them:好，您的電話是多少？": {
+		"file": "phone-call-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952085867
+	},
+	"them:他今天不在。": {
+		"file": "phone-call-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952086283
+	},
+	"me:玩": {
+		"file": "wan2-玩-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952086794
+	},
+	"me:你在玩什麼？": {
+		"file": "play-games-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952087269
+	},
+	"me:好玩": {
+		"file": "hao3wan2-好玩-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952087802
+	},
+	"me:好玩嗎？": {
+		"file": "play-games-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952088407
+	},
+	"me:真": {
+		"file": "zhen1-真-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952089049
+	},
+	"me:真的很好玩！": {
+		"file": "play-games-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952089717
+	},
+	"me:電腦": {
+		"file": "dian4nao3-電腦-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952090241
+	},
+	"me:電腦遊戲。你要玩嗎？": {
+		"file": "play-games-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952090928
+	},
+	"them:電腦遊戲。你要玩嗎？": {
+		"file": "play-games-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952091505
+	},
+	"them:真的很好玩！": {
+		"file": "play-games-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952091946
+	},
+	"me:我也想玩！": {
+		"file": "play-games-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952092467
+	},
+	"them:這個不好玩。": {
+		"file": "play-games-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952092883
+	},
+	"them:等一下，我在忙！": {
+		"file": "play-games-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952093441
+	},
+	"me:好好玩喔！": {
+		"file": "play-games-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952094046
+	},
+	"me:書": {
+		"file": "shu1-書-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952094527
+	},
+	"me:這本書好看嗎？": {
+		"file": "read-books-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952095008
+	},
+	"me:書店": {
+		"file": "shu1dian4-書店-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952095722
+	},
+	"me:我喜歡這家書店。": {
+		"file": "read-books-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952096323
+	},
+	"me:本": {
+		"file": "ben3-本-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952096786
+	},
+	"me:讀": {
+		"file": "du2-讀-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952097214
+	},
+	"me:很好看，也很好讀。": {
+		"file": "read-books-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952097871
+	},
+	"them:很好看，也很好讀。": {
+		"file": "read-books-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952098631
+	},
+	"me:好，我買這本。": {
+		"file": "read-books-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952099174
+	},
+	"them:三百塊，謝謝。": {
+		"file": "read-books-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952099735
+	},
+	"them:我還沒讀。": {
+		"file": "read-books-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952100201
+	},
+	"them:這本很難。": {
+		"file": "read-books-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952100723
+	},
+	"me:你好": {
+		"file": "sound-你好-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952101289
+	},
+	"me:你好！": {
+		"file": "say-hello-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952101832
+	},
+	"me:好": {
+		"file": "hao3-好-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952102443
+	},
+	"me:這個好嗎？": {
+		"file": "say-hello-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952103048
+	},
+	"me:謝謝": {
+		"file": "sound-謝謝-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952103636
+	},
+	"me:再見": {
+		"file": "zai4jian4-再見-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952104246
+	},
+	"me:再見！": {
+		"file": "say-hello-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952104745
+	},
+	"them:你好！": {
+		"file": "say-hello-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952105444
+	},
+	"them:這個好嗎？": {
+		"file": "say-hello-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952105986
+	},
+	"them:再見！": {
+		"file": "say-hello-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952106333
+	},
+	"them:謝謝！": {
+		"file": "say-hello-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952106727
+	},
+	"me:掰掰！": {
+		"file": "say-hello-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952107267
+	},
+	"me:醫生": {
+		"file": "yi1sheng1-醫生-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952107775
+	},
+	"me:醫生，我頭痛。": {
+		"file": "see-a-doctor-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952108368
+	},
+	"me:看病": {
+		"file": "kan4bing4-看病-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952109011
+	},
+	"me:我想去看病。": {
+		"file": "see-a-doctor-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952109801
+	},
+	"me:頭": {
+		"file": "tou2-頭-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952110397
+	},
+	"me:痛": {
+		"file": "tong4-痛-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952110878
+	},
+	"them:痛幾天了？": {
+		"file": "see-a-doctor-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952111284
+	},
+	"me:兩天了。": {
+		"file": "see-a-doctor-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952111901
+	},
+	"them:這個藥，一天吃三次。": {
+		"file": "see-a-doctor-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952112465
+	},
+	"me:好，謝謝醫生。": {
+		"file": "see-a-doctor-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952112952
+	},
+	"them:這裡也痛嗎？": {
+		"file": "see-a-doctor-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952113481
+	},
+	"them:有吃藥嗎？": {
+		"file": "see-a-doctor-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952113897
+	},
+	"me:下次": {
+		"file": "xia4ci4-下次-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952114540
+	},
+	"me:下次什麼時候來？": {
+		"file": "see-you-next-time-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952115145
+	},
+	"me:照片": {
+		"file": "zhao4pian4-照片-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952115932
+	},
+	"me:明年！我們拍張照片吧。": {
+		"file": "see-you-next-time-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952116980
+	},
+	"me:拍": {
+		"file": "pai1-拍-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952117670
+	},
+	"me:開心": {
+		"file": "kai1xin1-開心-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952118148
+	},
+	"me:對，我玩得很開心。": {
+		"file": "see-you-next-time-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952118760
+	},
+	"them:你明天要回法國了嗎？": {
+		"file": "see-you-next-time-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952119331
+	},
+	"them:下次什麼時候來？": {
+		"file": "see-you-next-time-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952119909
+	},
+	"them:好，一、二、三！": {
+		"file": "see-you-next-time-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952120464
+	},
+	"them:我也想去法國！": {
+		"file": "where-from-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952120882
+	},
+	"them:你的飛機幾點？": {
+		"file": "see-you-next-time-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952121355
+	},
+	"me:累": {
+		"file": "lei4-累-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952121808
+	},
+	"me:你累了嗎？": {
+		"file": "so-tired-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952122480
+	},
+	"me:睡覺": {
+		"file": "sound-睡覺-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952123080
+	},
+	"me:對，我想睡覺。": {
+		"file": "so-tired-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952123688
+	},
+	"me:睡": {
+		"file": "shui4-睡-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952124173
+	},
+	"me:回家早點睡！": {
+		"file": "so-tired-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952124841
+	},
+	"me:回": {
+		"file": "hui2-回-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952125438
+	},
+	"me:那你先回家吧。": {
+		"file": "so-tired-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952126071
+	},
+	"me:吧": {
+		"file": "ba-吧-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952126645
+	},
+	"them:你累了嗎？": {
+		"file": "so-tired-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952127041
+	},
+	"them:那你先回家吧。": {
+		"file": "so-tired-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952127468
+	},
+	"me:好，再見！": {
+		"file": "so-tired-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952128155
+	},
+	"them:回家早點睡！": {
+		"file": "so-tired-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952128762
+	},
+	"them:你可以睡這裡。": {
+		"file": "so-tired-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952129192
+	},
+	"them:我還不想睡。": {
+		"file": "so-tired-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952129624
+	},
+	"me:媽": {
+		"file": "sound-媽-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952130087
+	},
+	"me:麻": {
+		"file": "sound-麻-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952130773
+	},
+	"me:馬": {
+		"file": "sound-馬-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952131351
+	},
+	"me:罵": {
+		"file": "sound-罵-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952132005
+	},
+	"me:湯": {
+		"file": "sound-湯-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952132710
+	},
+	"me:糖": {
+		"file": "sound-糖-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952133392
+	},
+	"me:躺": {
+		"file": "sound-躺-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952134032
+	},
+	"me:燙": {
+		"file": "sound-燙-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952134631
+	},
+	"me:不是": {
+		"file": "sound-不是-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952135326
+	},
+	"me:一個": {
+		"file": "sound-一個-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952136010
+	},
+	"me:水餃": {
+		"file": "sound-水餃-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952136608
+	},
+	"me:會": {
+		"file": "hui4-會-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952137050
+	},
+	"me:你會說中文嗎？": {
+		"file": "speak-chinese-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952137645
+	},
+	"me:說": {
+		"file": "shuo1-說-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952138257
+	},
+	"me:中文": {
+		"file": "zhong1wen2-中文-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952139019
+	},
+	"me:一點": {
+		"file": "yi4dian3-一點-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952139692
+	},
+	"me:會一點。": {
+		"file": "speak-chinese-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952140178
+	},
+	"me:再": {
+		"file": "zai4-再-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952140646
+	},
+	"me:不好意思，請再說一次。": {
+		"file": "speak-chinese-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952141259
+	},
+	"them:你會說中文嗎？": {
+		"file": "speak-chinese-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952141829
+	},
+	"them:你是哪國人？": {
+		"file": "speak-chinese-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952142231
+	},
+	"them:好，沒關係。": {
+		"file": "speak-chinese-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952142671
+	},
+	"them:你說什麼？": {
+		"file": "speak-chinese-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952143064
+	},
+	"them:你會說英文嗎？": {
+		"file": "speak-chinese-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952143507
+	},
+	"me:蛤？": {
+		"file": "speak-chinese-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952144045
+	},
+	"me:上班": {
+		"file": "shang4ban1-上班-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952144764
+	},
+	"me:你今天要上班嗎？": {
+		"file": "start-and-finish-work-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952145450
+	},
+	"me:下班": {
+		"file": "xia4ban1-下班-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952146064
+	},
+	"me:你幾點下班？": {
+		"file": "start-and-finish-work-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952146665
+	},
+	"me:今天": {
+		"file": "jin1tian1-今天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952147383
+	},
+	"me:現在": {
+		"file": "xian4zai4-現在-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952148076
+	},
+	"me:對，我現在在上班。": {
+		"file": "start-and-finish-work-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952148856
+	},
+	"them:你今天要上班嗎？": {
+		"file": "start-and-finish-work-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952149271
+	},
+	"them:你幾點下班？": {
+		"file": "start-and-finish-work-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952149740
+	},
+	"me:六點。": {
+		"file": "start-and-finish-work-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952150258
+	},
+	"them:今天忙嗎？": {
+		"file": "start-and-finish-work-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952150677
+	},
+	"them:我下班了！": {
+		"file": "start-and-finish-work-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952151105
+	},
+	"me:人": {
+		"file": "ren2-人-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952151593
+	},
+	"me:兩個人。": {
+		"file": "table-for-two-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952152268
+	},
+	"me:坐": {
+		"file": "zuo4-坐-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952152935
+	},
+	"me:坐這裡可以嗎？": {
+		"file": "table-for-two-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952153524
+	},
+	"me:桌子": {
+		"file": "zhuo1zi-桌子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952154201
+	},
+	"me:這張桌子很大。": {
+		"file": "table-for-two-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952154824
+	},
+	"me:椅子": {
+		"file": "yi3zi-椅子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952155433
+	},
+	"me:可以。還要一張椅子。": {
+		"file": "table-for-two-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952156465
+	},
+	"me:杯子": {
+		"file": "bei1zi-杯子-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952157116
+	},
+	"me:我要一個杯子。": {
+		"file": "table-for-two-example-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952157706
+	},
+	"them:你好，幾位？": {
+		"file": "table-for-two-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952158259
+	},
+	"them:坐這裡可以嗎？": {
+		"file": "table-for-two-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952158660
+	},
+	"them:好，沒問題。": {
+		"file": "table-for-two-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952159103
+	},
+	"them:要等十分鐘。": {
+		"file": "table-for-two-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952159593
+	},
+	"them:不好意思，沒有位子了。": {
+		"file": "table-for-two-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952160153
+	},
+	"me:計程車": {
+		"file": "ji4cheng2che1-計程車-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952160650
+	},
+	"me:我想坐計程車。": {
+		"file": "take-a-taxi-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952161150
+	},
+	"me:車": {
+		"file": "che1-車-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952161747
+	},
+	"me:到台北車站。": {
+		"file": "take-a-taxi-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952162447
+	},
+	"me:開": {
+		"file": "kai1-開-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952162935
+	},
+	"me:沒關係。請開慢一點。": {
+		"file": "take-a-taxi-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952163637
+	},
+	"me:開車": {
+		"file": "kai1che1-開車-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952164325
+	},
+	"me:我不會開車。": {
+		"file": "take-a-taxi-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952164815
+	},
+	"me:站": {
+		"file": "zhan4-站-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952165293
+	},
+	"them:你好，去哪裡？": {
+		"file": "take-a-taxi-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952165903
+	},
+	"them:好，車有點多。": {
+		"file": "take-a-taxi-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952166363
+	},
+	"them:車站的哪一邊？": {
+		"file": "take-a-taxi-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952166784
+	},
+	"them:你趕時間嗎？": {
+		"file": "take-a-taxi-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952167307
+	},
+	"me:火車": {
+		"file": "huo3che1-火車-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952167994
+	},
+	"me:我要一張火車票。": {
+		"file": "take-the-train-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952168552
+	},
+	"me:點": {
+		"file": "dian3-點-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952168993
+	},
+	"me:你要幾點的？": {
+		"file": "take-the-train-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952169601
+	},
+	"me:早": {
+		"file": "zao3-早-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952170090
+	},
+	"me:有。早一點到喔。": {
+		"file": "take-the-train-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952170875
+	},
+	"me:晚": {
+		"file": "wan3-晚-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952171392
+	},
+	"me:太晚了！": {
+		"file": "take-the-train-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952172060
+	},
+	"me:票": {
+		"file": "piao4-票-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952172557
+	},
+	"them:你要幾點的？": {
+		"file": "take-the-train-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952173240
+	},
+	"me:八點的有嗎？": {
+		"file": "take-the-train-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952173856
+	},
+	"them:有。早一點到喔。": {
+		"file": "take-the-train-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952174689
+	},
+	"them:你要去哪裡？": {
+		"file": "take-the-train-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952175172
+	},
+	"them:今天沒有票了。": {
+		"file": "take-the-train-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952175699
+	},
+	"me:有": {
+		"file": "you3-有-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952176330
+	},
+	"me:你好，有這個嗎？": {
+		"file": "this-one-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952176806
+	},
+	"me:沒有": {
+		"file": "mei2you3-沒有-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952177433
+	},
+	"me:沒有，不好意思。": {
+		"file": "this-one-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952178075
+	},
+	"me:這個": {
+		"file": "zhe4ge-這個-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952178659
+	},
+	"me:那個": {
+		"file": "na4ge-那個-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952179182
+	},
+	"them:沒有，不好意思。": {
+		"file": "this-one-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952179770
+	},
+	"them:有！": {
+		"file": "this-one-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952180254
+	},
+	"them:有，請等一下。": {
+		"file": "this-one-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952180698
+	},
+	"me:這": {
+		"file": "zhe4-這-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952181245
+	},
+	"me:你好，這是什麼？": {
+		"file": "this-that-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952181800
+	},
+	"me:那": {
+		"file": "na4-那-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952182511
+	},
+	"me:那也是茶嗎？": {
+		"file": "this-that-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952183317
+	},
+	"me:什麼": {
+		"file": "shen2me-什麼-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952183829
+	},
+	"me:對": {
+		"file": "dui4-對-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952184256
+	},
+	"me:對，也是茶。": {
+		"file": "this-that-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952184922
+	},
+	"them:這是茶。": {
+		"file": "this-that-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952185321
+	},
+	"them:對，也是茶。": {
+		"file": "this-that-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952185867
+	},
+	"them:這是水。": {
+		"file": "this-that-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952186298
+	},
+	"them:這是蛋。": {
+		"file": "this-that-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952186813
+	},
+	"me:對啊。": {
+		"file": "this-that-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952187446
+	},
+	"me:明天": {
+		"file": "ming2tian1-明天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952188026
+	},
+	"me:你明天有事嗎？": {
+		"file": "tomorrow-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952188598
+	},
+	"me:一起": {
+		"file": "yi4qi3-一起-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952189097
+	},
+	"me:一起吃飯吧！": {
+		"file": "tomorrow-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952189621
+	},
+	"me:早上": {
+		"file": "zao3shang4-早上-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952190216
+	},
+	"me:早上有事，晚上可以。": {
+		"file": "tomorrow-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952190897
+	},
+	"me:晚上": {
+		"file": "wan3shang4-晚上-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952191588
+	},
+	"them:你明天有事嗎？": {
+		"file": "tomorrow-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952192257
+	},
+	"them:一起吃飯吧！": {
+		"file": "tomorrow-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952192819
+	},
+	"me:好，幾點？": {
+		"file": "tomorrow-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952193362
+	},
+	"them:七點，好嗎？": {
+		"file": "tomorrow-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952194044
+	},
+	"them:晚上我要上班。": {
+		"file": "tomorrow-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952194568
+	},
+	"them:那下午呢？": {
+		"file": "tomorrow-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952195091
+	},
+	"me:上": {
+		"file": "shang4-上-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952195783
+	},
+	"me:請上車。": {
+		"file": "up-or-down-example-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952196283
+	},
+	"me:下": {
+		"file": "xia4-下-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952196760
+	},
+	"me:下樓，在一樓。": {
+		"file": "up-or-down-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952197363
+	},
+	"me:外面": {
+		"file": "wai4mian4-外面-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952198130
+	},
+	"me:計程車在外面嗎？": {
+		"file": "up-or-down-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952198830
+	},
+	"me:出口": {
+		"file": "chu1kou3-出口-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952199456
+	},
+	"me:請問，出口在哪裡？": {
+		"file": "up-or-down-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952200059
+	},
+	"them:下樓，在一樓。": {
+		"file": "up-or-down-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952200656
+	},
+	"me:謝謝你！": {
+		"file": "be-polite-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952201285
+	},
+	"them:上樓，在三樓。": {
+		"file": "up-or-down-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952201965
+	},
+	"them:這裡就是出口。": {
+		"file": "up-or-down-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952202462
+	},
+	"me:電影": {
+		"file": "dian4ying3-電影-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952203123
+	},
+	"me:你喜歡看電影嗎？": {
+		"file": "watch-a-movie-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952203620
+	},
+	"me:好看": {
+		"file": "hao3kan4-好看-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952204173
+	},
+	"me:這部電影好看嗎？": {
+		"file": "watch-a-movie-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952204766
+	},
+	"me:非常": {
+		"file": "fei1chang2-非常-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952205399
+	},
+	"me:非常喜歡！": {
+		"file": "watch-a-movie-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952206104
+	},
+	"me:電影院": {
+		"file": "dian4ying3yuan4-電影院-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952206629
+	},
+	"me:電影院在哪裡？": {
+		"file": "watch-a-movie-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952207323
+	},
+	"them:你喜歡看電影嗎？": {
+		"file": "watch-a-movie-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952207869
+	},
+	"them:這部電影好看嗎？": {
+		"file": "watch-a-movie-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952208523
+	},
+	"me:我還沒看。": {
+		"file": "watch-a-movie-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952209018
+	},
+	"them:我們去看，好嗎？": {
+		"file": "watch-a-movie-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952209607
+	},
+	"them:你想去電影院嗎？": {
+		"file": "watch-a-movie-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952210021
+	},
+	"them:我不喜歡看電影。": {
+		"file": "watch-a-movie-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952210598
+	},
+	"me:我們": {
+		"file": "wo3men-我們-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952211090
+	},
+	"me:我們去夜市。": {
+		"file": "we-and-they-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952211571
+	},
+	"me:你們": {
+		"file": "ni3men-你們-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952212169
+	},
+	"me:你們要去哪裡？": {
+		"file": "we-and-they-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952212767
+	},
+	"me:他們": {
+		"file": "ta1men-他們-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952213441
+	},
+	"me:他們也去嗎？": {
+		"file": "we-and-they-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952214131
+	},
+	"me:都": {
+		"file": "dou1-都-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952214664
+	},
+	"me:對，我們都去。": {
+		"file": "we-and-they-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952215214
+	},
+	"them:你們要去哪裡？": {
+		"file": "we-and-they-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952215623
+	},
+	"them:他們也去嗎？": {
+		"file": "we-and-they-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952216066
+	},
+	"them:我也想去！": {
+		"file": "we-and-they-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952216456
+	},
+	"them:你們怎麼去？": {
+		"file": "we-and-they-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952216929
+	},
+	"me:天氣": {
+		"file": "tian1qi4-天氣-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952217543
+	},
+	"me:今天天氣好熱。": {
+		"file": "weather-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952218208
+	},
+	"me:下雨": {
+		"file": "xia4yu3-下雨-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952218851
+	},
+	"me:對，下午會下雨。": {
+		"file": "weather-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952219447
+	},
+	"me:雨": {
+		"file": "yu3-雨-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952220014
+	},
+	"me:雨很大。": {
+		"file": "weather-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952220669
+	},
+	"me:雪": {
+		"file": "xue3-雪-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952221309
+	},
+	"me:台北不下雪。": {
+		"file": "weather-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952221998
+	},
+	"me:雨傘": {
+		"file": "yu3san3-雨傘-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952222578
+	},
+	"me:我沒帶雨傘。": {
+		"file": "weather-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952223107
+	},
+	"them:對，下午會下雨。": {
+		"file": "weather-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952223698
+	},
+	"them:我有，借你。": {
+		"file": "weather-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952224242
+	},
+	"me:太好了，謝謝你！": {
+		"file": "weather-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952224723
+	},
+	"them:明天會冷一點。": {
+		"file": "weather-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952225263
+	},
+	"them:法國也很熱嗎？": {
+		"file": "weather-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952225845
+	},
+	"me:熱死了！": {
+		"file": "weather-casual-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952226401
+	},
+	"me:月": {
+		"file": "yue4-月-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952226833
+	},
+	"me:請問幾月幾號？": {
+		"file": "what-date-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952227433
+	},
+	"me:號": {
+		"file": "hao4-號-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952227859
+	},
+	"me:日": {
+		"file": "ri4-日-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952228648
+	},
+	"me:五月一日": {
+		"file": "what-date-example-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952229336
+	},
+	"me:生日": {
+		"file": "sheng1ri4-生日-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952229990
+	},
+	"me:四位，是我朋友的生日。": {
+		"file": "what-date-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952230640
+	},
+	"them:請問幾月幾號？": {
+		"file": "what-date-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952231432
+	},
+	"me:五月八號。": {
+		"file": "what-date-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952232093
+	},
+	"them:好，請問幾位？": {
+		"file": "what-date-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952232646
+	},
+	"them:好，沒問題！": {
+		"file": "what-date-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952233093
+	},
+	"them:八號沒位子了。": {
+		"file": "what-date-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952233481
+	},
+	"them:請問幾點？": {
+		"file": "what-date-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952233895
+	},
+	"me:電視": {
+		"file": "dian4shi4-電視-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952234413
+	},
+	"me:你覺得台灣的電視好看嗎？": {
+		"file": "what-do-you-think-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952234946
+	},
+	"me:覺得": {
+		"file": "jue2de-覺得-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952235466
+	},
+	"me:有的": {
+		"file": "you3de-有的-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952236159
+	},
+	"me:有的很好看。": {
+		"file": "what-do-you-think-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952236802
+	},
+	"me:有些": {
+		"file": "you3xie1-有些-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952237386
+	},
+	"me:有些人不喜歡。": {
+		"file": "what-do-you-think-example-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952237886
+	},
+	"them:你覺得台灣的電視好看嗎？": {
+		"file": "what-do-you-think-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952238455
+	},
+	"them:有的很難看！": {
+		"file": "what-do-you-think-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952238896
+	},
+	"me:我喜歡這個。": {
+		"file": "what-do-you-think-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952239383
+	},
+	"them:我也喜歡。": {
+		"file": "what-do-you-think-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952239857
+	},
+	"them:我不太看電視。": {
+		"file": "what-do-you-think-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952240343
+	},
+	"them:你想看什麼？": {
+		"file": "what-do-you-think-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952240901
+	},
+	"me:來": {
+		"file": "lai2-來-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952241376
+	},
+	"me:你什麼時候來的？": {
+		"file": "when-did-you-come-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952241980
+	},
+	"me:時候": {
+		"file": "shi2hou4-時候-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952242580
+	},
+	"me:昨天": {
+		"file": "zuo2tian1-昨天-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952243216
+	},
+	"me:昨天來的。": {
+		"file": "when-did-you-come-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952243856
+	},
+	"me:台灣": {
+		"file": "tai2wan1-台灣-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952244539
+	},
+	"me:你喜歡台灣嗎？": {
+		"file": "when-did-you-come-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952245147
+	},
+	"me:愛": {
+		"file": "ai4-愛-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952245741
+	},
+	"me:我愛台灣！": {
+		"file": "when-did-you-come-example-5-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952246351
+	},
+	"them:你什麼時候來的？": {
+		"file": "when-did-you-come-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952246893
+	},
+	"them:你喜歡台灣嗎？": {
+		"file": "when-did-you-come-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952247316
+	},
+	"me:很喜歡，人都很好。": {
+		"file": "when-did-you-come-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952247926
+	},
+	"them:謝謝！玩得開心喔！": {
+		"file": "when-did-you-come-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952248734
+	},
+	"them:你什麼時候回去？": {
+		"file": "when-did-you-come-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952249189
+	},
+	"them:你是來玩的嗎？": {
+		"file": "when-did-you-come-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952249640
+	},
+	"me:國": {
+		"file": "guo2-國-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952250141
+	},
+	"me:你是哪國人？": {
+		"file": "speak-chinese-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952250828
+	},
+	"me:哪": {
+		"file": "na3-哪-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952251480
+	},
+	"me:法國": {
+		"file": "fa4guo2-法國-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952252069
+	},
+	"me:我是法國人。你呢？": {
+		"file": "where-from-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952252765
+	},
+	"me:也": {
+		"file": "ye3-也-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952253458
+	},
+	"me:你也住台北嗎？": {
+		"file": "where-from-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952254112
+	},
+	"me:呢": {
+		"file": "ne-呢-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952254684
+	},
+	"me:中國": {
+		"file": "zhong1guo2-中國-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952255293
+	},
+	"me:我也想去中國。": {
+		"file": "where-from-example-6-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952256072
+	},
+	"them:我是台灣人。": {
+		"file": "where-from-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952256487
+	},
+	"them:對，住很久了。": {
+		"file": "where-from-5-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952256959
+	},
+	"them:法國很漂亮。": {
+		"file": "where-from-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952257373
+	},
+	"me:請問": {
+		"file": "qing3wen4-請問-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952257886
+	},
+	"me:請問，廁所在哪裡？": {
+		"file": "where-is-it-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952258527
+	},
+	"me:在": {
+		"file": "zai4-在-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952259054
+	},
+	"me:哪裡": {
+		"file": "na3li3-哪裡-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952259742
+	},
+	"me:那裡": {
+		"file": "na4li3-那裡-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952260435
+	},
+	"me:在那裡。": {
+		"file": "where-is-it-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952261030
+	},
+	"me:這裡": {
+		"file": "zhe4li3-這裡-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952261677
+	},
+	"me:對，從這裡直走。": {
+		"file": "where-is-it-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952262367
+	},
+	"them:在那裡。": {
+		"file": "where-is-it-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952262757
+	},
+	"me:那裡嗎？": {
+		"file": "where-is-it-3-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952263247
+	},
+	"them:對，從這裡直走。": {
+		"file": "where-is-it-4-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952263796
+	},
+	"them:這裡沒有廁所。": {
+		"file": "where-is-it-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952264294
+	},
+	"them:我不知道。": {
+		"file": "where-is-it-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952264667
+	},
+	"me:家": {
+		"file": "jia1-家-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952265146
+	},
+	"me:你家在哪裡？": {
+		"file": "where-live-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952265740
+	},
+	"me:大家": {
+		"file": "da4jia1-大家-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952266395
+	},
+	"me:大家好！": {
+		"file": "where-live-example-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952267082
+	},
+	"me:他": {
+		"file": "ta1-他-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952267726
+	},
+	"me:對。這是我朋友，他住台北。": {
+		"file": "where-live-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952268353
+	},
+	"me:朋友": {
+		"file": "peng2you3-朋友-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952269015
+	},
+	"them:你家在哪裡？": {
+		"file": "where-live-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952269449
+	},
+	"them:你一個人住嗎？": {
+		"file": "where-live-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952269948
+	},
+	"them:巴黎很貴嗎？": {
+		"file": "where-live-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952270462
+	},
+	"them:我朋友也住巴黎。": {
+		"file": "where-live-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952270889
+	},
+	"me:我": {
+		"file": "wo3-我-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952271447
+	},
+	"me:是，我是學生。": {
+		"file": "yes-no-4-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952272002
+	},
+	"me:你": {
+		"file": "ni3-你-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952272515
+	},
+	"me:你是老師嗎？": {
+		"file": "yes-no-1-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952272989
+	},
+	"me:是": {
+		"file": "shi4-是-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952273628
+	},
+	"me:不": {
+		"file": "bu4-不-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952274091
+	},
+	"me:不是。": {
+		"file": "yes-no-2-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952274782
+	},
+	"me:嗎": {
+		"file": "ma-嗎-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797952275364
+	},
+	"them:你是老師嗎？": {
+		"file": "yes-no-1-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952276006
+	},
+	"them:你是學生嗎？": {
+		"file": "yes-no-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952276642
+	},
+	"them:我不是。": {
+		"file": "yes-no-reply-2-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952277249
+	},
+	"them:我是老師。": {
+		"file": "yes-no-reply-3-them.mp3",
+		"voice": "zh-TW-YunJheNeural",
+		"made": 1797952277651
+	}
+}

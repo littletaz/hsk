@@ -1,0 +1,89 @@
+{
+	"id": "ask-a-question",
+	"situation": "My work",
+	"title": "I have a question",
+	"goal": "Ask for help at work.",
+	"setting": "You start a project with a colleague.",
+	"partner": "A colleague",
+	"newWords": [
+		"wen4ti2-問題",
+		"wen4-問",
+		"shuo1hua4-說話",
+		"dong3-懂"
+	],
+	"recallWords": [
+		"wo3-我",
+		"you3-有",
+		"yi1-一",
+		"ge-個"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "ask-a-question-1"
+		},
+		{
+			"who": "them",
+			"phrase": "ask-a-question-2"
+		},
+		{
+			"who": "me",
+			"phrase": "ask-a-question-3"
+		},
+		{
+			"who": "them",
+			"phrase": "ask-a-question-4"
+		},
+		{
+			"who": "me",
+			"phrase": "ask-a-question-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "wen4ti2-問題",
+				"text": "Listen for wèntí (question). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "ask-a-question-1",
+			"replies": [
+				{
+					"phrase": "ask-a-question-2",
+					"outcome": "They let you ask"
+				},
+				{
+					"phrase": "ask-a-question-reply-2",
+					"outcome": "They're busy"
+				},
+				{
+					"phrase": "ask-a-question-reply-3",
+					"outcome": "They send you to someone else"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

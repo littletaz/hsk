@@ -1,0 +1,89 @@
+{
+	"id": "this-one",
+	"situation": "Basics",
+	"title": "Do you have this?",
+	"goal": "Ask for an item and understand yes or no.",
+	"setting": "You look for something in a small shop.",
+	"partner": "The seller",
+	"newWords": [
+		"you3-有",
+		"mei2you3-沒有",
+		"zhe4ge-這個",
+		"na4ge-那個"
+	],
+	"recallWords": [
+		"ni3hao3-你好",
+		"ma-嗎",
+		"bu4-不",
+		"hao3-好"
+	],
+	"dialogue": [
+		{
+			"who": "me",
+			"phrase": "this-one-1"
+		},
+		{
+			"who": "them",
+			"phrase": "this-one-2"
+		},
+		{
+			"who": "me",
+			"phrase": "this-one-3"
+		},
+		{
+			"who": "them",
+			"phrase": "this-one-4"
+		},
+		{
+			"who": "me",
+			"phrase": "this-one-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "mei2you3-沒有",
+				"text": "Listen for méiyǒu (to not have). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "this-one-1",
+			"replies": [
+				{
+					"phrase": "this-one-2",
+					"outcome": "They don't have it"
+				},
+				{
+					"phrase": "this-one-reply-2",
+					"outcome": "They have it, you wait"
+				},
+				{
+					"phrase": "this-one-reply-3",
+					"outcome": "They have it, over there"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}

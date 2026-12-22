@@ -1,0 +1,89 @@
+{
+	"id": "new-project",
+	"situation": "My work",
+	"title": "Do you have time?",
+	"goal": "Find a time to talk.",
+	"setting": "A colleague wants to show you something.",
+	"partner": "A colleague",
+	"newWords": [
+		"shi2jian1-時間",
+		"xin1-新",
+		"zheng4zai4-正在",
+		"deng3-等"
+	],
+	"recallWords": [
+		"ni3-你",
+		"xian4zai4-現在",
+		"you3-有",
+		"ma-嗎"
+	],
+	"dialogue": [
+		{
+			"who": "them",
+			"phrase": "new-project-1"
+		},
+		{
+			"who": "me",
+			"phrase": "new-project-2"
+		},
+		{
+			"who": "them",
+			"phrase": "start-and-finish-work-5"
+		},
+		{
+			"who": "me",
+			"phrase": "new-project-4"
+		},
+		{
+			"who": "them",
+			"phrase": "new-project-5"
+		}
+	],
+	"steps": [
+		{
+			"type": "scene",
+			"mission": {
+				"word": "shi2jian1-時間",
+				"text": "Listen for shíjiān (time). Who says it?"
+			}
+		},
+		{
+			"type": "words"
+		},
+		{
+			"type": "listen"
+		},
+		{
+			"type": "replies",
+			"after": "new-project-2",
+			"replies": [
+				{
+					"phrase": "start-and-finish-work-5",
+					"outcome": "They will wait"
+				},
+				{
+					"phrase": "new-project-reply-2",
+					"outcome": "They'll talk tomorrow"
+				},
+				{
+					"phrase": "new-project-reply-3",
+					"outcome": "They apologise"
+				}
+			]
+		},
+		{
+			"type": "roleplay"
+		},
+		{
+			"type": "scene",
+			"recall": true
+		},
+		{
+			"type": "done"
+		}
+	],
+	"review": {
+		"verdict": "approved",
+		"date": "2026-12-22"
+	}
+}
