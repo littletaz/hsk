@@ -9,7 +9,8 @@
 			"to want"
 		],
 		"picture": "want",
-		"phrase": "order-bubble-tea"
+		"phrase": "order-bubble-tea",
+		"emoji": "🫴"
 	},
 	{
 		"id": "cha2-茶",
@@ -21,7 +22,8 @@
 			"tea"
 		],
 		"picture": "tea",
-		"phrase": "order-bubble-tea"
+		"phrase": "order-bubble-tea",
+		"emoji": "🍵"
 	},
 	{
 		"id": "ban4-半",
@@ -33,7 +35,8 @@
 			"half"
 		],
 		"picture": "half",
-		"phrase": "half-sugar"
+		"phrase": "half-sugar",
+		"emoji": "🌓"
 	},
 	{
 		"id": "shao3-少",
@@ -47,7 +50,8 @@
 			"less"
 		],
 		"picture": "few",
-		"phrase": "less-ice"
+		"phrase": "less-ice",
+		"emoji": "🤏"
 	},
 	{
 		"id": "wo3-我",

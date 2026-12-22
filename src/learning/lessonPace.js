@@ -29,6 +29,12 @@ const countUnits = (lesson, step) => UNITS[step.type](lesson, step)
 
 
 
+export const getReviewMinutes = wordCount => (
+  Math.ceil(wordCount * (SECONDS_PER_UNIT.listen + SECONDS_PER_UNIT.roleplay) / 60)
+)
+
+
+
 export function getPace(lesson, stepIndex = 0, unitsDone = 0) {
   const units = lesson.steps.map(step => countUnits(lesson, step))
   const seconds = lesson.steps.map((step, i) => {

@@ -38,6 +38,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import SoundButton from '../components/SoundButton.vue'
 import WordPicture from '../components/WordPicture.vue'
+import { isAmbiguous } from '../learning/quizItem.js'
 import { shuffle } from '../learning/shuffle.js'
 import { useSpeech } from './useSpeech.js'
 
@@ -48,14 +49,16 @@ const MAX_CHOICES = 4
 const props = defineProps({
   title: { type: String, required: true },
   hint: { type: String, required: true },
-  // { id, text, pinyin, label, picture? }
+  // { id, text, pinyin, label, senses?, picture? }
   items: { type: Array, required: true },
+  // Extra wrong answers. The quiz never asks them.
+  distractors: { type: Array, default: () => [] },
   // Who speaks the items: "me" or "them".
   who: { type: String, default: 'me' },
   // The learner's own line. It plays once, then stays on screen as the context.
   prelude: { type: Object, default: null },
 })
-const emit = defineEmits(['correct', 'progress', 'done'])
+const emit = defineEmits(['correct', 'miss', 'progress', 'done'])
 
 const { playing, say } = useSpeech()
 const queue = ref(shuffle(props.items))
@@ -70,8 +73,12 @@ let timer = null
 
 function pickChoices() {
   const right = queue.value[0]
-  const others = shuffle(props.items.filter(item => item.id !== right.id))
-  return shuffle([right, ...others.slice(0, MAX_CHOICES - 1)])
+  const picked = [right]
+  for (const item of [...shuffle(props.items), ...shuffle(props.distractors)]) {
+    if (picked.length === MAX_CHOICES) break
+    if (!picked.some(other => other.id === item.id || isAmbiguous(other, item))) picked.push(item)
+  }
+  return shuffle(picked)
 }
 
 
@@ -95,6 +102,7 @@ async function start() {
 function answer(choice) {
   if (choice.id !== current.value.id) {
     wrongIds.value.push(choice.id)
+    emit('miss', current.value.id)
     say(current.value.text, { slow: true, who: props.who })
     return
   }

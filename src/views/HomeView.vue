@@ -2,19 +2,32 @@
   <main class="home-view">
     <h1 class="home-view__logo" lang="zh-Hant" aria-label="HSK Wall">字牆</h1>
 
+    <RouterLink v-if="dueCount" class="button" :to="{ name: 'review' }">
+      Review {{ dueCount }} {{ dueCount > 1 ? 'words' : 'word' }} · {{ getReviewMinutes(dueCount) }} min
+    </RouterLink>
+
     <article class="home-view__lesson">
-      <p class="home-view__situation">Lesson {{ getLessonNumber(lesson.id) }} / {{ lessons.length }} · {{ lesson.situation }} · about {{ minutesLeft }} min</p>
+      <p class="home-view__situation">
+        Lesson {{ getLessonNumber(lesson.id) }} / {{ lessons.length }} · about {{ minutesLeft }} min
+      </p>
       <h2>{{ lesson.title }}</h2>
       <p>{{ lesson.goal }}</p>
       <div v-if="words.length" class="home-view__cards">
         <HanziCard v-for="word in words" :key="word.id" :word="word" :state="getWordState(word.id)" />
       </div>
-      <RouterLink class="button" :to="{ name: 'lesson', params: { id: lesson.id } }">
+      <RouterLink
+        class="button"
+        :class="{ 'button--plain': dueCount }"
+        :to="{ name: 'lesson', params: { id: lesson.id } }"
+      >
         Start the lesson
       </RouterLink>
     </article>
 
-    <RouterLink class="button button--plain" :to="{ name: 'lessons' }">All lessons</RouterLink>
+    <nav class="home-view__links">
+      <RouterLink class="button button--plain" :to="{ name: 'lessons' }">All lessons</RouterLink>
+      <RouterLink class="button button--plain" :to="{ name: 'phrases' }">Phrases</RouterLink>
+    </nav>
     <a class="button button--link" href="wall.html">Explore the wall</a>
   </main>
 </template>
@@ -23,9 +36,11 @@
 import HanziCard from '../components/HanziCard.vue'
 import { getLessonNumber, getWord, lessons } from '../content/contentStore.js'
 import { getCurrentLesson } from '../learning/currentLesson.js'
-import { getPace } from '../learning/lessonPace.js'
+import { getPace, getReviewMinutes } from '../learning/lessonPace.js'
 import { getWordState } from '../learning/progressStore.js'
+import { getDueWords } from '../learning/reviewSchedule.js'
 
+const dueCount = getDueWords().length
 const lesson = getCurrentLesson()
 const { minutesLeft } = getPace(lesson)
 const words = lesson.newWords.map(getWord)
@@ -47,8 +62,17 @@ const words = lesson.newWords.map(getWord)
     text-align: center;
   }
 
+  // Small phone with the browser bars visible.
+  @media (max-height: 600px) {
+    gap: 10px;
+
+    &__logo {
+      font-size: 34px;
+    }
+  }
+
   &__lesson {
-    padding: 20px;
+    padding: 14px 18px;
     border: 5px solid var(--ink);
     border-radius: 32px;
     background: var(--surface);
@@ -64,6 +88,12 @@ const words = lesson.newWords.map(getWord)
     margin-top: 16px;
   }
 
+  &__links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
   &__situation {
     margin-bottom: 4px;
     color: var(--ink-soft);
@@ -73,7 +103,7 @@ const words = lesson.newWords.map(getWord)
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
-    margin-top: 20px;
+    margin-top: 12px;
   }
 }
 </style>

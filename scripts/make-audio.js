@@ -64,6 +64,7 @@ function collectClips() {
       for (const { phrase } of step.replies ?? []) add(phrases.get(phrase), 'them')
     }
   }
+  for (const id of readJson(new URL('pocket.json', CONTENT))) add(phrases.get(id), 'me')
   return [...clips.values()]
 }
 

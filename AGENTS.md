@@ -29,3 +29,4 @@ Judge every idea as a language teacher does, the ideas of the user included.
   are new characters. `course.json` holds the order of the lessons.
 - Keep a dialogue as short as the one in `bubble-tea.json`: 6 lines maximum, one short sentence
   or question per line. The learner follows only a few words at this length.
+- `pocket.json` lists the survival phrases of the phrasebook. The other phrases come from the lessons.

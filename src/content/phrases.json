@@ -6684,5 +6684,137 @@
 			"ji3-幾",
 			"dian3-點"
 		]
+	},
+	{
+		"id": "pocket-dont-understand",
+		"trad": "我聽不懂。",
+		"pinyin": "Wǒ tīng bù dǒng.",
+		"en": "I don't understand.",
+		"words": []
+	},
+	{
+		"id": "pocket-speak-slower",
+		"trad": "請說慢一點。",
+		"pinyin": "Qǐng shuō màn yìdiǎn.",
+		"en": "Please speak more slowly.",
+		"words": [],
+		"keywords": "slow"
+	},
+	{
+		"id": "pocket-write-it-down",
+		"trad": "可以寫下來嗎？",
+		"pinyin": "Kěyǐ xiě xiàlái ma?",
+		"en": "Can you write it down?",
+		"words": []
+	},
+	{
+		"id": "pocket-help-me",
+		"trad": "可以幫我一下嗎？",
+		"pinyin": "Kěyǐ bāng wǒ yíxià ma?",
+		"en": "Can you help me?",
+		"words": []
+	},
+	{
+		"id": "pocket-bill-please",
+		"trad": "結帳，謝謝。",
+		"pinyin": "Jiézhàng, xièxie.",
+		"en": "The bill, please.",
+		"words": [],
+		"keywords": "check pay restaurant"
+	},
+	{
+		"id": "pocket-pay-by-card",
+		"trad": "可以刷卡嗎？",
+		"pinyin": "Kěyǐ shuākǎ ma?",
+		"en": "Can I pay by card?",
+		"words": [],
+		"keywords": "credit visa"
+	},
+	{
+		"id": "pocket-eat-in",
+		"trad": "我要內用。",
+		"pinyin": "Wǒ yào nèiyòng.",
+		"en": "To eat in, please.",
+		"words": [],
+		"keywords": "here restaurant"
+	},
+	{
+		"id": "pocket-take-away",
+		"trad": "我要外帶。",
+		"pinyin": "Wǒ yào wàidài.",
+		"en": "To take away, please.",
+		"words": [],
+		"keywords": "takeaway takeout to go"
+	},
+	{
+		"id": "pocket-not-spicy",
+		"trad": "不要辣，謝謝。",
+		"pinyin": "Búyào là, xièxie.",
+		"en": "Not spicy, please.",
+		"words": [],
+		"keywords": "hot chili"
+	},
+	{
+		"id": "pocket-peanut-allergy",
+		"trad": "我對花生過敏。",
+		"pinyin": "Wǒ duì huāshēng guòmǐn.",
+		"en": "I'm allergic to peanuts.",
+		"words": [],
+		"keywords": "allergy"
+	},
+	{
+		"id": "pocket-go-here",
+		"trad": "我要去這裡。",
+		"pinyin": "Wǒ yào qù zhèlǐ.",
+		"en": "I want to go here.",
+		"words": [],
+		"keywords": "map address taxi"
+	},
+	{
+		"id": "pocket-stop-here",
+		"trad": "這裡停就好，謝謝。",
+		"pinyin": "Zhèlǐ tíng jiù hǎo, xièxie.",
+		"en": "Please stop here.",
+		"words": [],
+		"keywords": "taxi"
+	},
+	{
+		"id": "pocket-im-lost",
+		"trad": "我迷路了。",
+		"pinyin": "Wǒ mílù le.",
+		"en": "I'm lost.",
+		"words": []
+	},
+	{
+		"id": "pocket-wifi",
+		"trad": "這裡有 Wi-Fi 嗎？",
+		"pinyin": "Zhèlǐ yǒu Wi-Fi ma?",
+		"en": "Is there Wi-Fi here?",
+		"words": [],
+		"keywords": "internet"
+	},
+	{
+		"id": "pocket-take-photos",
+		"trad": "這裡可以拍照嗎？",
+		"pinyin": "Zhèlǐ kěyǐ pāizhào ma?",
+		"en": "Can I take photos here?",
+		"words": [],
+		"keywords": "picture camera"
+	},
+	{
+		"id": "pocket-call-ambulance",
+		"trad": "請叫救護車！",
+		"pinyin": "Qǐng jiào jiùhùchē!",
+		"en": "Please call an ambulance!",
+		"words": [],
+		"keywords": "emergency hospital 119"
+	},
+	{
+		"id": "pocket-call-police",
+		"trad": "請幫我報警！",
+		"pinyin": "Qǐng bāng wǒ bàojǐng!",
+		"en": "Please call the police!",
+		"words": [],
+		"keywords": "emergency stolen 110"
 	}
 ]

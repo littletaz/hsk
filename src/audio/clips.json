@@ -5053,5 +5053,90 @@
 		"file": "yes-no-reply-3-them.mp3",
 		"voice": "zh-TW-YunJheNeural",
 		"made": 1797952277651
+	},
+	"me:我聽不懂。": {
+		"file": "pocket-dont-understand-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956434673
+	},
+	"me:請說慢一點。": {
+		"file": "pocket-speak-slower-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956435384
+	},
+	"me:可以寫下來嗎？": {
+		"file": "pocket-write-it-down-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956436067
+	},
+	"me:可以幫我一下嗎？": {
+		"file": "pocket-help-me-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956436718
+	},
+	"me:結帳，謝謝。": {
+		"file": "pocket-bill-please-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956437311
+	},
+	"me:可以刷卡嗎？": {
+		"file": "pocket-pay-by-card-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956437830
+	},
+	"me:我要內用。": {
+		"file": "pocket-eat-in-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956438525
+	},
+	"me:我要外帶。": {
+		"file": "pocket-take-away-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956439207
+	},
+	"me:不要辣，謝謝。": {
+		"file": "pocket-not-spicy-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956439783
+	},
+	"me:我對花生過敏。": {
+		"file": "pocket-peanut-allergy-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956440363
+	},
+	"me:我要去這裡。": {
+		"file": "pocket-go-here-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956440840
+	},
+	"me:這裡停就好，謝謝。": {
+		"file": "pocket-stop-here-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956441425
+	},
+	"me:我迷路了。": {
+		"file": "pocket-im-lost-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956441971
+	},
+	"me:這裡有 Wi-Fi 嗎？": {
+		"file": "pocket-wifi-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956442476
+	},
+	"me:這裡可以拍照嗎？": {
+		"file": "pocket-take-photos-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956443056
+	},
+	"me:請叫救護車！": {
+		"file": "pocket-call-ambulance-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956443633
+	},
+	"me:請幫我報警！": {
+		"file": "pocket-call-police-me.mp3",
+		"voice": "zh-TW-HsiaoChen:DragonLatestNeural",
+		"made": 1797956444128
 	}
 }

@@ -35,6 +35,7 @@ const wordIds = indexIds(words, 'words')
 const phraseIds = indexIds(phrases, 'phrases')
 
 expectIds(course, indexIds(lessons, 'lessons'), 'course')
+expectIds(readJson('pocket.json'), phraseIds, 'pocket')
 for (const word of words) expectIds(word.phrase ? [word.phrase] : [], phraseIds, word.id)
 for (const phrase of phrases) expectIds(phrase.words, wordIds, phrase.id)
 for (const lesson of lessons) {

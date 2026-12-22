@@ -13,15 +13,10 @@
 import ChoiceQuiz from './ChoiceQuiz.vue'
 import { getWord } from '../content/contentStore.js'
 import { markWord, SKILLS } from '../learning/progressStore.js'
+import { toQuizItem } from '../learning/quizItem.js'
 
 const props = defineProps({ lesson: { type: Object, required: true } })
 defineEmits(['progress', 'done'])
 
-const items = props.lesson.newWords.map(getWord).map(word => ({
-  id: word.id,
-  text: word.trad,
-  pinyin: word.pinyin,
-  label: word.emoji ? `${word.emoji} ${word.senses[0]}` : word.senses[0],
-  picture: word.picture,
-}))
+const items = props.lesson.newWords.map(getWord).map(toQuizItem)
 </script>
